@@ -1,5 +1,5 @@
 [
-  [";lagEngl03si_2_14","char.n..chas",22858,"2026-11-26"],
+  [";lagEngl03si_2_14","char.n..chas",22858,"2026-11-29"],
   ["char.n-with-caron--&#x0148;","dirTchInf/dirUcd/McshUcdU0100.last.html#idU0100U0148"],
   ["char.n-with-tilde--ñ","dirTchInf/dirUcd/McshUcdU0080.last.html#idU0080U00F1"],
   ["char.ne-呢-21602","dirLag/McshLag000021.last.html#idLZhonsylb213"],
@@ -22848,7 +22848,7 @@
   ["characterName@schema.org","dirStn/McshStn000023.last.html#idScmocharacterName"],
   ["character_algo//JavaScript","dirTchInf/McshTchInf000010.last.html#idLJsgnalgChar"],
   ["characteristic-of-Mcs!⇒Mcsattr","dirCor/McshCor000002.last.html#idMcsatt"],
-  ["characteristic-of-cnptMind","dirLag/McshLag000003.last.html#idInfHmnBrn001McptAttr"],
+  ["characteristic-of-Mindcnpt!⇒Mindcnptattr","dirLag/McshLag000003.last.html#idInfHmnBrn001McptAttr"],
   ["characteristic-of-entity!⇒Enttattr","dirCor/McshCor000003.last.html#idEntatt"],
   ["characteristic-products@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-characteristic-products"],
   ["characteristics-ancillary-activities@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-characteristics-ancillary-activities"],

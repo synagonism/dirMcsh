@@ -1,5 +1,5 @@
 [
-  [";lagEngl19es_2","stdRfc..t",1332,"2026-11-28"],
+  [";lagEngl19es_2","stdRfc..t",1332,"2026-11-29"],
   ["steak!⇒meatSteak","dirHlth/McshHlth000013.last.html#idFoodHmn148"],
   ["steal!~verbEnglC.steal'1","dirLag/McshLag000024.last.html#idLEnglverbC_115"],
   ["steal.TurkVerb!=çalmak","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
@@ -326,6 +326,7 @@
   ["structure-of-Mcs!⇒Mcssrtr","dirCor/McshCor000002.last.html#idMcssrtr"],
   ["structure-of-McshExml!⇒McshExmlsrtr","dirCor/McshCor000015.last.html#idMcshExmlsrtr"],
   ["structure-of-McsmgrAAj!⇒McsmgrAAjsrtr","dirCor/McshCor000002.last.html#idMcsmAajsrtr"],
+  ["structure-of-Mindcnpt!⇒CptMindsrtr","dirLag/McshLag000003.last.html#idInfHmnBrn001Mcptsrtr"],
   ["structure-of-MoleProtein!⇒MoleProteinsrtr","dirOgm/McshOgm000006.last.html#idPrtnOgmsrtr"],
   ["structure-of-MtrlAtom!⇒MtrlAtomsrtr","dirNtr/McshNtr000003.last.html#idAtmsrtr"],
   ["structure-of-MtrlMole!⇒MtrlMolsrtr","dirNtr/McshNtr000004.last.html#idMolsrtr"],
@@ -405,7 +406,6 @@
   ["structure-of-choroid!⇒Choroidsrtr","dirHlth/McshHlth000019.last.html#idSysNrvsatt052srtr"],
   ["structure-of-chromosome!⇒Chromosomesrtr","dirHlth/McshHlth000004.last.html#idCellHmnatt016srtr"],
   ["structure-of-ciliary_body!⇒Ciliary_bodysrtr","dirHlth/McshHlth000019.last.html#idSysNrvsatt053srtr"],
-  ["structure-of-cnptMind!⇒CptMindsrtr","dirLag/McshLag000003.last.html#idInfHmnBrn001Mcptsrtr"],
   ["structure-of-corium!⇒Coriumsrtr","dirHlth/McshHlth000002.last.html#idBdyHmn458srtr"],
   ["structure-of-epidermis!⇒Epidermissrtr","dirHlth/McshHlth000002.last.html#idOgnHmn011epdmssrtr"],
   ["structure-of-epidermis_cortex!⇒Epidermis_cortexsrtr","dirHlth/McshHlth000002.last.html#idBdyHmn456srtr"],

@@ -9,4 +9,7 @@ dirStn/
 dirStnlaw/
 dirTch/
 dirTchInf/
+dirTchInf/dirUcd/
 dirTchPrgm/
+dirWrdidx/
+dirWrdidx/dirLagElln/
