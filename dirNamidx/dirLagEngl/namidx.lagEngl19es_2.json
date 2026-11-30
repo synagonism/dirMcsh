@@ -1,5 +1,5 @@
 [
-  [";lagEngl19es_2","stdRfc..t",1331,"2026-11-30"],
+  [";lagEngl19es_2","stdRfc..t",1330,"2026-11-30"],
   ["steak!⇒meatSteak","dirHlth/McshHlth000013.last.html#idFoodHmn148"],
   ["steal!~verbEnglC.steal'1","dirLag/McshLag000024.last.html#idLEnglverbC_115"],
   ["steal.TurkVerb!=çalmak","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
@@ -326,7 +326,6 @@
   ["structure-of-Mcs!⇒Mcssrtr","dirCor/McshCor000002.last.html#idMcssrtr"],
   ["structure-of-McshExml!⇒McshExmlsrtr","dirCor/McshCor000015.last.html#idMcshExmlsrtr"],
   ["structure-of-McsmgrAAj!⇒McsmgrAAjsrtr","dirCor/McshCor000002.last.html#idMcsmAajsrtr"],
-  ["structure-of-Mindcnpt!⇒CptMindsrtr","dirLag/McshLag000003.last.html#idInfHmnBrn001Mcptsrtr"],
   ["structure-of-MoleProtein!⇒MoleProteinsrtr","dirOgm/McshOgm000006.last.html#idPrtnOgmsrtr"],
   ["structure-of-MtrlAtom!⇒MtrlAtomsrtr","dirNtr/McshNtr000003.last.html#idAtmsrtr"],
   ["structure-of-MtrlMole!⇒MtrlMolsrtr","dirNtr/McshNtr000004.last.html#idMolsrtr"],
