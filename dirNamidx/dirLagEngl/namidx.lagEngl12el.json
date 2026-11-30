@@ -1,5 +1,5 @@
 [
-  [";lagEngl12el","L|l",36087,"2026-11-28"],
+  [";lagEngl12el","L|l",36088,"2026-11-30"],
   ["L!=language!⇒Ogsmlago","dirLag/McshLag000005.last.html#idOverview"],
   ["LAK!=Laos-Kip-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
   ["LAU1@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrLAU1"],
@@ -35305,6 +35305,7 @@
   ["limply!~Engladve","dirLag/McshLag000011.last.html#idLEngladve_234"],
   ["line!=gǔn-丨!⇒Zhonradi002","dirLag/McshLag000018.last.html#idLZhoncharrdcl002"],
   ["line!=yáo-爻!⇒Zhonradi103","dirLag/McshLag000018.last.html#idLZhoncharrdcl103"],
+  ["line-menu--of-Mcshvm!⇒Mhvmline","dirTchInf/McshTchInf000009.last.html#idLMcshvmmenuEditInsrLine"],
   ["line-of-insurance-business@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-line-of-insurance-business"],
   ["line@schema.org","dirStn/McshStn000023.last.html#idScmoline"],
   ["linear-algebra!⇒mathAlgebraLinear","dirEdu/McshEdu000005.last.html#idSMath005Linr"],
@@ -35914,7 +35915,7 @@
   ["logo-word--of-Hnmdlago!⇒word","dirLag/McshLag000007.last.html#idLHnmdwrd"],
   ["logo-word--of-Sngulagu!⇒Sngu_word","dirLag/McshLag000010.last.html#idL0014wrd"],
   ["logo-word--of-lagoZhon!⇒Zhon_word","dirLag/McshLag000021.last.html#idLZhonwrd"],
-  ["logo-worldview!⇒worldviewLogo","dirLag/McshLag000003.last.html#idWldv007"],
+  ["logo-worldview!⇒BrninfwviewLogo","dirLag/McshLag000003.last.html#idWldv007"],
   ["logo-written--of-Zhonlago!⇒textZhon","dirLag/McshLag000018.last.html#idLZhontxt"],
   ["logo@foaf","dirTchInf/McshTchInf000039.last.html#idFoaflogo"],
   ["logo@schema.org","dirStn/McshStn000023.last.html#idScmologo"],
