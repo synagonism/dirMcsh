@@ -1,5 +1,5 @@
 [
-  [";lagEngl11kei","K|k",2210,"2026-11-29"],
+  [";lagEngl11kei","K|k",2211,"2026-12-01"],
   ["K!=1000!=Kilo!=thousand","dirCor/McshCor000010.last.html#idQntNbr1000"],
   ["K-kilo=x1000","dirCor/McshCor000010.last.html#idQntRlvMlplKilo"],
   ["K12-education","dirStn/McshStn000042.last.html#idSctrEduBasc"],
@@ -615,6 +615,7 @@
   ["Khmrlago!=SoctKhma'29_language","dirStn/McshStn000050.last.html#idLKhmr"],
   ["Khmrlago'04_input!⇒Khmrinptview","dirStn/McshStn000050.last.html#idLKhmrinpt"],
   ["Khmrlago'05_output!⇒Khmrlogo","dirStn/McshStn000050.last.html#idLKhmrotpt"],
+  ["Khmrlago'13_last","dirStn/McshStn000050.last.html#idLKhmr"],
   ["Khmrlago'Semuview!⇒KhmrviewSemu","dirStn/McshStn000050.last.html#idLKhmript3"],
   ["Khmrlago'alphabet","dirStn/McshStn000050.last.html#idLKhmrunitLttrAlfa"],
   ["Khmrlago'conjunction!⇒Khmrconj","dirStn/McshStn000050.last.html#idLKhmrconj"],

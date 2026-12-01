@@ -1,5 +1,5 @@
 [
-  [";lagEngl21yxu","U|u",7237,"2026-11-29"],
+  [";lagEngl21yxu","U|u",7239,"2026-12-01"],
   ["U+0000..U+007F|0..127-Basic-Latin!⇒Ucbk000000_000127","dirTchInf/dirUcd/McshUcdU0000.last.html#idOverview"],
   ["U+0080..U+00FF|128..255|..&#x00FF;-Latin-1-Supplement!⇒Ucbk000128_000255","dirTchInf/dirUcd/McshUcdU0080.last.html#idOverview"],
   ["U+0100..U+017F|256..383|&#x0100;..&#x017F;-Latin-Extended-A!⇒Ucbk000256_000383","dirTchInf/dirUcd/McshUcdU0100.last.html#idOverview"],
@@ -6670,6 +6670,7 @@
   ["Urdulago","dirLag/McshLag000037.last.html#idLUrdu"],
   ["Urdulago'04_input!⇒Urduinptview","dirLag/McshLag000037.last.html#idLUrduinpt"],
   ["Urdulago'05_output!⇒Urdulogo","dirLag/McshLag000037.last.html#idLUrduotpt"],
+  ["Urdulago'13_last","dirLag/McshLag000037.last.html#idLUrdu"],
   ["Urdulago'Semuview!⇒UrduviewSemu","dirLag/McshLag000037.last.html#idLUrduipt3"],
   ["Urdulago'adjective!⇒Urduadje","dirLag/McshLag000037.last.html#idLUrduadje"],
   ["Urdulago'adverb!⇒Urduadve","dirLag/McshLag000037.last.html#idLUrduadve"],
@@ -7162,6 +7163,7 @@
   ["urine-cavity","dirHlth/McshHlth000002.last.html#idOgnHmn026att011"],
   ["urineHumn","dirOgm/McshOgm000005.last.html#idSysMolsHmn022"],
   ["urineHumn'07_structure!⇒urineHumnsrtr","dirOgm/McshOgm000005.last.html#idSysMolsHmn022srtr"],
+  ["urineHumn'17_last","dirOgm/McshOgm000005.last.html#idSysMolsHmn022"],
   ["urineHumn'doing!⇒urineHumndoing","dirOgm/McshOgm000005.last.html#idSysMolsHmn022dong"],
   ["urineHumn'structure!⇒urineHumnsrtr","dirOgm/McshOgm000005.last.html#idSysMolsHmn022srtr"],
   ["urineHumn:generic","dirOgm/McshOgm000005.last.html#idSysMolsHmn022gntr"],

@@ -1,5 +1,5 @@
 [
-  [";lagEngl03si_3","chas..d",2481,"2026-11-30"],
+  [";lagEngl03si_3","chas..d",2482,"2026-12-01"],
   ["chasan!~nounEnglC1.chasan'1","dirLag/McshLag000024.last.html#idLEnglnounC1_37"],
   ["chatbot-AI@cig","dirEdu/dirHitp/HitpEdu000.last.html#idCigTaE2Aichatbotdef"],
   ["chatbot-techLlm!⇒Llmchatbot","dirTchInf/McshTchInf000038.last.html#idTchLlmChbt"],
@@ -733,6 +733,7 @@
   ["cmprPhysical","dirTchInf/McshTchInf000003.last.html#idCmrPhcl"],
   ["cmprPone","dirTchInf/McshTchInf000003.last.html#idCmrPhone"],
   ["cmprPone'15_health_issue","dirTchInf/McshTchInf000003.last.html#idCmrPhonehlth"],
+  ["cmprPone'18_last","dirTchInf/McshTchInf000003.last.html#idCmrPhone"],
   ["cmprPone'SAR!⇒Sar","dirTchInf/McshTchInf000003.last.html#idCmrPhoneSar"],
   ["cmprPone'health_issue","dirTchInf/McshTchInf000003.last.html#idCmrPhonehlth"],
   ["cmprPone'health_issue'sar!⇒Sar","dirTchInf/McshTchInf000003.last.html#idCmrPhoneSar"],
@@ -2314,7 +2315,7 @@
   ["cryptogame-plant-028!⇒plantSpore","dirOgm/McshOgm000010.last.html#idPlnt028"],
   ["cryptographic-token!⇒Agntasset","dirTchInf/McshTchInf000015.last.html#idAlgntevu"],
   ["cryptography","dirEdu/McshEdu000005.last.html#idSMath026"],
-  ["cryptography'20_last","dirEdu/McshEdu000005.last.html#idSMath026"],
+  ["cryptography'29_last","dirEdu/McshEdu000005.last.html#idSMath026"],
   ["cryptography'evoluting!⇒Cryptographyevolg","dirEdu/McshEdu000005.last.html#idSMath026evog"],
   ["cryptography'generic_specific_tree","dirEdu/McshEdu000005.last.html#idSMath026gstr"],
   ["cryptography.Agntchain_net!⇒AgntCrypto","dirTchInf/McshTchInf000015.last.html#idAlgntchncrpt"],
