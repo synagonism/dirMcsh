@@ -1,5 +1,5 @@
 [
-  [";lagEngl11kei","K|k",2220,"2026-12-01"],
+  [";lagEngl11kei","K|k",2219,"2026-12-01"],
   ["K!=1000!=Kilo!=thousand","dirCor/McshCor000010.last.html#idQntNbr1000"],
   ["K-kilo=x1000","dirCor/McshCor000010.last.html#idQntRlvMlplKilo"],
   ["K12-education","dirStn/McshStn000042.last.html#idSctrEduBasc"],
@@ -1313,7 +1313,6 @@
   ["Knlglago.conceptNo(logo)!⇒Lgkglago","dirTchInf/McshTchInf000039.last.html#idLKnlg002"],
   ["Knlglago.conceptual_graphs!⇒lagoCgaf","dirTchInf/McshTchInf000039.last.html#idLKnlg017"],
   ["Knlglago.controlled_natural_language!⇒lagoCdnl","dirTchInf/McshTchInf000039.last.html#idLKnlg003"],
-  ["Knlglago.controlled_natural_language_018!⇒lagoCdnl","dirTchInf/McshTchInf000039.last.html#idLKnlg003"],
   ["Knlglago.description_logic!⇒lagoDlgc","dirTchInf/McshTchInf000039.last.html#idLKnlg018"],
   ["Knlglago.first_order_logic!⇒lagoFolc","dirTchInf/McshTchInf000039.last.html#idLKnlg015"],
   ["Knlglago.frame_logic!⇒lagoFlgc","dirTchInf/McshTchInf000039.last.html#idLKnlg019"],
