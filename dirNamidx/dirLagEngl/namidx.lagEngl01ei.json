@@ -1,5 +1,5 @@
 [
-  [";lagEngl01ei","A|a",9814,"2026-12-01"],
+  [";lagEngl01ei","A|a",9815,"2026-12-02"],
   ["AA!=artificial-agent!⇒techAA","dirTchInf/McshTchInf000002.last.html#idTchInf024"],
   ["AA@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrAA"],
   ["AAGR@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrAAGR"],
@@ -8469,6 +8469,7 @@
   ["arch-of-graph!⇒Grphline","dirEdu/McshEdu000003.last.html#idSMathgraphline"],
   ["archeon-Ogsm-004!⇒OgsmArcheon","dirOgm/McshOgm000007.last.html#idOgm004"],
   ["archeonHumn","dirHlth/McshHlth000002.last.html#idBdyHmnarcn"],
+  ["archetype!⇒Modelarcho","dirCor/McshCor000012.last.html#idMdlatt001"],
   ["archetype'code!⇒Pgmlarcho_code","dirTchInf/McshTchInf000006.last.html#idLPrgmarchcd"],
   ["archetype'domain!⇒Pgmgarchdomain","dirTchInf/McshTchInf000006.last.html#idLPrgmarchdmn"],
   ["archetype--Mcsattr!⇒McsattArcho","dirCor/McshCor000002.last.html#idMcsrft"],

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mcsh.relation
-    (McshCor000005.2-2-0.2026-11-26)</title>
+    (McshCor000005.2-3-0.2026-12-02)</title>
   <meta name="keywords" content="relation, relation, modelConceptSenso, Hitp_Mcs, synagonism">
   <link rel="stylesheet" href="/dirMcshmgr/mMcsh2.css">
 </head>
@@ -1710,7 +1710,7 @@
   </section>
 
   <section id="idRlnMpgarch">
-  <h3 id="idRlnMpgarchH3">04_input of RltnMapping (<a class="clsPreview" href="../dirCor/McshCor000012.last.html#idMdlatt001">link</a>)
+  <h3 id="idRlnMpgarchH3">04_input (archetype) of RltnMapping (<a class="clsPreview" href="../dirCor/McshCor000012.last.html#idMdlatt001">link</a>)
     </h3>
   </section>
 
@@ -1724,8 +1724,10 @@
     </h3>
   <p id="idRlnMpgmthddsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· info on how this mapping-rel is done.
+    <br>· info on how this mapping-relation is done.
     <br>· mapping-method is <a class="clsPreview" href="../dirLag/McshLag000003.last.html#idInfHmnBrn008">a-method (= info on how to do)</a> of <a class="clsPreview" href="../dirCor/McshCor000012.last.html#idMdlatt010">mapping</a>.
+    <br>· encoding-method is the-mapping-method of archetype to model.
+    <br>· decoding-method is the-mapping-method of model to archetype.
     <a class="clsHide" href="#idRlnMpgmthddsn"></a></p>
   <p id="idRlnMpgmthdnam">name::
     <br>* McshEngl.RltnMapping'06_method!⇒Mappingmethod,
@@ -1738,11 +1740,59 @@
     <br>* McshEngl.model'05_mapping_method!⇒Mappingmethod,
     <br>* McshEngl.model'mapping_method!⇒Mappingmethod,
     <a class="clsHide" href="#idRlnMpgmthdnam"></a></p>
+
+  <section id="idRlnMpgmthdgstr">
+  <h4 id="idRlnMpgmthdgstrH4">GENERIC-SPECIFIC-TREE of Mappingmethod
+    </h4>
+  <p id="idRlnMpgmthdgstrdsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <a class="clsHide" href="#idRlnMpgmthdgstrdsn"></a></p>
+  <p id="idRlnMpgmthdgstrnam">name::
+    <br>* McshEngl.Mappingmethod'generic_specific_tree,
+    <a class="clsHide" href="#idRlnMpgmthdgstrnam"></a></p>
   <p id="idRlnMpgmthdgntr">generic-tree::
     <br>* McshEngl.Mappingmethod:generic,
     <br>===
+    <br>* method!@McshLag000003.last.html#idInfHmnBrn008,
     <br>* ...entity:generic,
     <a class="clsHide" href="#idRlnMpgmthdgntr"></a></p>
+  <p id="idRlnMpgmthdsptr">specific-tree::
+    <br>* McshEngl.Mappingmethod.specific,
+    <br>===
+    <br>* Mappingmethod.encoding_method!@McshCor000005.last.html#idRlnMpgmthd001,
+    <br>* Mappingmethod.decoding_method!@McshCor000005.last.html#idRlnMpgmthd002,
+    <a class="clsHide" href="#idRlnMpgmthdsptr"></a></p>
+  </section>
+
+  <section id="idRlnMpgmthd001">
+  <h4 id="idRlnMpgmthd001H4">Mappingmethod.encoding_method
+    </h4>
+  <p id="idRlnMpgmthd001dsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <br>· encoding-method is the-mapping-method of archetype to model.
+    <a class="clsHide" href="#idRlnMpgmthd001dsn"></a></p>
+  <p id="idRlnMpgmthd001nam">name::
+    <br>* McshEngl.Mappingmethod.encoding_method!⇒MapgmthdEnco,
+    <br>* McshEngl.MapgmthdEnco!=Mappingmethod.encoding_method,
+    <br>* McshEngl.Mappingmethod.001_encoding_method!⇒MapgmthdEnco,
+    <br>* McshEngl.encoding-method!⇒MapgmthdEnco,
+    <a class="clsHide" href="#idRlnMpgmthd001nam"></a></p>
+  </section>
+
+  <section id="idRlnMpgmthd002">
+  <h4 id="idRlnMpgmthd002H4">Mappingmethod.decoding_method
+    </h4>
+  <p id="idRlnMpgmthd002dsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <br>· decoding-method is the-mapping-method of model to archetype.
+    <a class="clsHide" href="#idRlnMpgmthd002dsn"></a></p>
+  <p id="idRlnMpgmthd002nam">name::
+    <br>* McshEngl.Mappingmethod.decoding_method!⇒MapgmthdDeco,
+    <br>* McshEngl.MapgmthdDeco!=Mappingmethod.decoding_method,
+    <br>* McshEngl.Mappingmethod.002_decoding_method!⇒MapgmthdDeco,
+    <br>* McshEngl.decoding-method!⇒MapgmthdDeco,
+    <a class="clsHide" href="#idRlnMpgmthd002nam"></a></p>
+  </section>
   </section>
 
   <section id="idRlnMpgiplr">
@@ -1753,9 +1803,70 @@
     <br>· the-entity (human or machine) that does this mapping.
     <a class="clsHide" href="#idRlnMpgiplrdsn"></a></p>
   <p id="idRlnMpgiplrnam">name::
-    <br>* McshEngl.RltnMapping'07_implementor,
-    <br>* McshEngl.RltnMapping'implementor,
+    <br>* McshEngl.RltnMapping'07_implementor!⇒Mapgimplr,
+    <br>* McshEngl.Mapgimplr!=RltnMapping'07_implementor,
+    <br>* McshEngl.RltnMapping'implementor!⇒Mapgimplr,
+    <br>* McshEngl.mapping-implementor!⇒Mapgimplr,
     <a class="clsHide" href="#idRlnMpgiplrnam"></a></p>
+
+  <section id="idRlnMpgiplrgstr">
+  <h4 id="idRlnMpgiplrgstrH4">GENERIC-SPECIFIC-TREE of Mapgimplr
+    </h4>
+  <p id="idRlnMpgiplrgstrdsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <a class="clsHide" href="#idRlnMpgiplrgstrdsn"></a></p>
+  <p id="idRlnMpgiplrgstrnam">name::
+    <br>* McshEngl.Mapgimplr'generic_specific_tree,
+    <a class="clsHide" href="#idRlnMpgiplrgstrnam"></a></p>
+  <p id="idRlnMpgiplrgntr">generic-tree::
+    <br>* McshEngl.Mapgimplr:generic,
+    <br>===
+    <br>* entity.human_or_machine!@McshCor000003.last.html#idEnt003,
+    <br>* ...entity:generic,
+    <a class="clsHide" href="#idRlnMpgiplrgntr"></a></p>
+  <p id="idRlnMpgiplrsptr">specific-tree::
+    <br>* McshEngl.Mapgimplr.specific,
+    <br>===
+    <br>* Mapgimplr.encoder!@McshCor000005.last.html#idRlnMpgiplr001,
+    <br>* Mapgimplr.decoder!@McshCor000005.last.html#idRlnMpgiplr002,
+    <a class="clsHide" href="#idRlnMpgiplrsptr"></a></p>
+  </section>
+
+  <section id="idRlnMpgiplr001">
+  <h4 id="idRlnMpgiplr001H4">Mapgimplr.encoder
+    </h4>
+  <p id="idRlnMpgiplr001dsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <br>· encoder is the-mapping-implementor that does the-encoding of archetype to model.
+    <a class="clsHide" href="#idRlnMpgiplr001dsn"></a></p>
+  <p id="idRlnMpgiplr001nam">name::
+    <br>* McshEngl.Mapgimplr.encoder!⇒Mapgencoder,
+    <br>* McshEngl.Mapgencoder!=Mapgimplr.encoder,
+    <br>* McshEngl.Mapgimplr.001_encoder!⇒Mapgencoder,
+    <br>* McshEngl.encoder!⇒Mapgencoder,
+    <a class="clsHide" href="#idRlnMpgiplr001nam"></a></p>
+  </section>
+
+  <section id="idRlnMpgiplr002">
+  <h4 id="idRlnMpgiplr002H4">Mapgimplr.decoder
+    </h4>
+  <p id="idRlnMpgiplr002dsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <br>· decoder is the-mapping-implementor that does the-decoding of model to archetype.
+    <a class="clsHide" href="#idRlnMpgiplr002dsn"></a></p>
+  <p id="idRlnMpgiplr002nam">name::
+    <br>* McshEngl.Mapgimplr.decoder!⇒Mapgdecoder,
+    <br>* McshEngl.Mapgdecoder!=Mapgimplr.decoder,
+    <br>* McshEngl.Mapgimplr.002_decoder!⇒Mapgdecoder,
+    <br>* McshEngl.decoder-of-mapping!⇒Mapgdecoder,
+    <br>* McshEngl.model'06_decoder!⇒Mapgdecoder,
+    <br>* McshEngl.modeler!=model'06_decoder,
+    <br>* McshEngl.Mappingmethod'decoder!⇒Mapgdecoder,
+    <br>* McshEngl.model'decoder!⇒Mapgdecoder,
+    <br>* McshEngl.model'att019_specs_division_on.decoder!⇒Mapgdecoder,
+    <br>* McshEngl.model'specs_division_on.decoder!⇒Mapgdecoder,
+    <a class="clsHide" href="#idRlnMpgiplr002nam"></a></p>
+  </section>
   </section>
 
   <section id="idRlnMpgipln">
@@ -1763,12 +1874,67 @@
     </h3>
   <p id="idRlnMpgiplndsn">description::
     <br>× Mcsh-creation: {2026-11-19}
-    <br>· the-process of doing this mapping.
+    <br>· the-encoding and decoding processes of Rltnmapping.
     <a class="clsHide" href="#idRlnMpgiplndsn"></a></p>
   <p id="idRlnMpgiplnnam">name::
-    <br>* McshEngl.RltnMapping'08_implementation,
-    <br>* McshEngl.RltnMapping'implementation,
+    <br>* McshEngl.RltnMapping'08_implementation!⇒Mapgimplg,
+    <br>* McshEngl.Mapgimplg!=RltnMapping'08_implementation,
+    <br>* McshEngl.RltnMapping'implementation!⇒Mapgimplg,
+    <br>* McshEngl.mapping-impling!⇒Mapgimplg,
     <a class="clsHide" href="#idRlnMpgiplnnam"></a></p>
+
+  <section id="idRlnMpgiplngstr">
+  <h4 id="idRlnMpgiplngstrH4">GENERIC-SPECIFIC-TREE of Mapgimplg
+    </h4>
+  <p id="idRlnMpgiplngstrdsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <a class="clsHide" href="#idRlnMpgiplngstrdsn"></a></p>
+  <p id="idRlnMpgiplngstrnam">name::
+    <br>* McshEngl.Mapgimplg'generic_specific_tree,
+    <a class="clsHide" href="#idRlnMpgiplngstrnam"></a></p>
+  <p id="idRlnMpgiplngntr">generic-tree::
+    <br>* McshEngl.Mapgimplg:generic,
+    <br>===
+    <br>* doing!@McshCor000004.last.html#idOverview,
+    <br>* ...entity:generic,
+    <a class="clsHide" href="#idRlnMpgiplngntr"></a></p>
+  <p id="idRlnMpgiplnsptr">specific-tree::
+    <br>* McshEngl.Mapgimplg.specific,
+    <br>===
+    <br>* Mapgimplg.encoding!@McshCor000005.last.html#idRlnMpgipln001,
+    <br>* Mapgimplg.decoding!@McshCor000005.last.html#idRlnMpgipln002,
+    <a class="clsHide" href="#idRlnMpgiplnsptr"></a></p>
+  </section>
+
+  <section id="idRlnMpgipln001">
+  <h4 id="idRlnMpgipln001H4">Mapgimplg.encoding
+    </h4>
+  <p id="idRlnMpgipln001dsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <br>· encoding is the-mapping-implementation from archetype to model.
+    <a class="clsHide" href="#idRlnMpgipln001dsn"></a></p>
+  <p id="idRlnMpgipln001nam">name::
+    <br>* McshEngl.Mapgimplg.encoding!⇒Mapgencoding,
+    <br>* McshEngl.Mapgimplg.encoding,
+    <br>* McshEngl.Mapgimplg.001_encoding!⇒Mapgencoding,
+    <br>* McshEngl.encoding-of-mapping!⇒Mapgencoding,
+    <a class="clsHide" href="#idRlnMpgipln001nam"></a></p>
+  </section>
+
+  <section id="idRlnMpgipln002">
+  <h4 id="idRlnMpgipln002H4">Mapgimplg.decoding
+    </h4>
+  <p id="idRlnMpgipln002dsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <br>· decoding is the-mapping-implementation from model to archetype.
+    <a class="clsHide" href="#idRlnMpgipln002dsn"></a></p>
+  <p id="idRlnMpgipln002nam">name::
+    <br>* McshEngl.Mapgimplg.decoding!⇒Mapgdecoding,
+    <br>* McshEngl.Mapgdecoding!=Mapgimplg.decoding,
+    <br>* McshEngl.Mapgimplg.002_decoding!⇒Mapgdecoding,
+    <br>* McshEngl.decoding-of-mapping!⇒Mapgdecoding,
+    <a class="clsHide" href="#idRlnMpgipln002nam"></a></p>
+  </section>
   </section>
 
   <section id="idRlnMpgmdlt">
@@ -1777,19 +1943,26 @@
   <p id="idRlnMpgmdltdsn">description::
     <br>× Mcsh-creation: {2026-11-20}
     <br>· modality is the-entity used to create the-output|model, visual, oral, haptic, ...
+    <br>===
+    <br>· The entity we use to construct a model: information, matter, both.
+    <br>[Humn1959Sinagu-{2012-11-23}]
     <a class="clsHide" href="#idRlnMpgmdltdsn"></a></p>
   <p id="idRlnMpgmdltnam">name::
     <br>* McshEngl.RltnMapping'09_modality,
     <br>* McshEngl.RltnMapping'modality,
+    <br>* McshEngl.model'08_medium,
+    <br>* McshEngl.model'att004_medium,
+    <br>* McshEngl.model'medium,
     <a class="clsHide" href="#idRlnMpgmdltnam"></a></p>
   </section>
 
   <section id="idRlnMpgdong">
-  <h3 id="idRlnMpgdongH3">DOING of RltnMapping (<a class="clsPreview" href="../dirCor/McshCor000012.last.html#idMdlatt010">link</a>)
+  <h3 id="idRlnMpgdongH3">DOING of RltnMapping
     </h3>
   <p id="idRlnMpgdongdsn">description::
     <br>× Mcsh-creation: {2026-11-16}
-    <br>· 
+    <br>
+    <br>* <a class="clsPreview" href="../dirCor/McshCor000012.last.html#idMdlatt010">model-creating</a>,
     <a class="clsHide" href="#idRlnMpgdongdsn"></a></p>
   <p id="idRlnMpgdongnam">name::
     <br>* McshEngl.RltnMapping'doing,
@@ -1814,13 +1987,16 @@
   <p id="idRlnMpgsptr">specific-tree::
     <br>* McshEngl.RltnMapping.specific,
     <br>===
-    <br>* RltnMapping.Ogsmlago!@McshLag000005.last.html#idOverview,
-    <br>* RltnMapping.MathFn!@McshEdu000005.last.html#idSMathfn,
+    <br>* RltnMapping.encoding_relation!@McshCor000005.last.html#idRlnMpg001,
+    <br>* RltnMapping.decoding_relation!@McshCor000005.last.html#idRlnMpg002,
     <br>===
-    <br>* true,
-    <br>* false,
+    <br>* RltnMapping.false!@McshCor000005.last.html#idRlnMpgFals,
+    <br>* RltnMapping.true!@McshCor000005.last.html#idRlnMpgTrue,
     <br>* right,
     <br>* wrong,
+    <br>===
+    <br>* RltnMapping.Ogsmlago!@McshLag000005.last.html#idOverview,
+    <br>* RltnMapping.MathFn!@McshEdu000005.last.html#idSMathfn,
     <br>===
     <br>* graphical,
     <br>* textual,
@@ -1840,10 +2016,10 @@
     <br>· _SntxZhon: 你 真 好！ _SntxSubj:[Nǐ] _SntxSbjc:[zhēn hǎo]! !=You are so nice!
     <a class="clsHide" href="#idRlnMpgTruedsn"></a></p>
   <p id="idRlnMpgTruenam">name::
-    <br>* McshEngl.RltnMappingTrue,
+    <br>* McshEngl.RltnMapping.true!⇒RltnMappingTrue,
+    <br>* McshEngl.RltnMappingTrue!=RltnMapping.true,
     <br>* McshEngl.AdveEngl.really!⇒RltnMappingTrue,
     <br>* McshEngl.really!~AdveEngl!⇒RltnMappingTrue,
-    <br>* McshEngl.RltnMapping.true!⇒RltnMappingTrue,
     <br>* McshEngl.AdjeEngl.true!⇒RltnMappingTrue,
     <br>* McshEngl.true!~AdjeEngl!⇒RltnMappingTrue,
     <br>* McshEngl.AdveEngl.truly!⇒RltnMappingTrue,
@@ -1869,19 +2045,49 @@
     <br>· <span class="clsColorRed">false</span> is a-mapping-relation that does-not-correctly-maps the-archetype.
     <a class="clsHide" href="#idRlnMpgFalsdsn"></a></p>
   <p id="idRlnMpgFalsnam">name::
-    <br>* McshEngl.RltnMappingFalse,
+    <br>* McshEngl.RltnMapping.false!⇒RltnMappingFalse,
+    <br>* McshEngl.RltnMappingFalse!=RltnMapping.false,
     <br>* McshEngl.AdjeEngl.false!⇒RltnMappingFalse,
     <br>* McshEngl.false!~AdjeEngl!⇒RltnMappingFalse,
     <br>* McshEngl.falsity!⇒RltnMappingFalse,
     <br>* McshEngl.AdjeEngl.incorrect!⇒RltnMappingFalse,
     <br>* McshEngl.incorrect!~AdjeEngl!⇒RltnMappingFalse,
-    <br>* McshEngl.RltnMapping.false!⇒RltnMappingFalse,
     <br>* McshEngl.RltnMappingFalse'09_last_inherited,
     <br>====== lagoGreek:
     <br>* McshElln.επίθετο.λάθος!-ος-ος-ος!⇒RltnMappingFalse,
     <br>* McshElln.λάθος!-ος-ος-ος!~AdjeElln!⇒RltnMappingFalse,
     <br>* McshElln.σφάλμα!το!⇒RltnMappingFalse,
     <a class="clsHide" href="#idRlnMpgFalsnam"></a></p>
+  </section>
+
+  <section id="idRlnMpg001">
+  <h3 id="idRlnMpg001H3">RltnMapping.encoding_relation
+    </h3>
+  <p id="idRlnMpg001dsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <br>· encoding-relation is a-mapping-relation that maps the-archetype to the-model.
+    <a class="clsHide" href="#idRlnMpg001dsn"></a></p>
+  <p id="idRlnMpg001nam">name::
+    <br>* McshEngl.RltnMapping.encoding_relation!⇒RltnEncoding,
+    <br>* McshEngl.RltnEncoding!=RltnMapping.encoding_relation,
+    <br>* McshEngl.RltnMapping.001_encoding_relation!⇒RltnEncoding,
+    <br>* McshEngl.encoding-relation!⇒RltnEncoding,
+    <a class="clsHide" href="#idRlnMpg001nam"></a></p>
+  </section>
+
+  <section id="idRlnMpg002">
+  <h3 id="idRlnMpg002H3">RltnMapping.decoding_relation
+    </h3>
+  <p id="idRlnMpg002dsn">description::
+    <br>× Mcsh-creation: {2026-12-02}
+    <br>· decoding-relation is a-mapping-relation that maps the-model to the-archetype.
+    <a class="clsHide" href="#idRlnMpg002dsn"></a></p>
+  <p id="idRlnMpg002nam">name::
+    <br>* McshEngl.RltnMapping.decoding_relation!⇒RltnDecoding,
+    <br>* McshEngl.RltnDecoding!=RltnMapping.decoding_relation,
+    <br>* McshEngl.RltnMapping.002_decoding_relation!⇒RltnDecoding,
+    <br>* McshEngl.decoding-relation!⇒RltnDecoding,
+    <a class="clsHide" href="#idRlnMpg002nam"></a></p>
   </section>
   </section>
 
