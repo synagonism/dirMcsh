@@ -52,8 +52,8 @@
     <br>* McshEngl.lagoHmcs!⇒Mcshlago,
     <br>* McshEngl.lagMcsHitp!⇒Mcshlago,
     <br>* McshEngl.lagoMcsh!⇒Mcshlago, {2025-01-27}
-    <br>* McshEngl.Mcshlago'16_last_inherited,
-    <br>* McshEngl.Mcshlago'18_last_own,
+    <br>* McshEngl.Mcshlago'17_last_inherited,
+    <br>* McshEngl.Mcshlago'19_last_own,
     <a class="clsHide" href="#idName"></a></p>
   <p id="idAttr">attribute::
     <br>===
@@ -3208,6 +3208,7 @@
     <br>· NN_last_inherited is the-highest number of the-space it inherits (its chain, or the-joined numbering of the-generics of a-join); NN_last_own the-highest of its own numbered attributes.
     <br>· double-click: on Main'NN_last_inherited it lists ONLY the-inherited attributes; on Main'NN_last_own all, own and inherited, then the-unnumbered ones.
     <br>· the-TOC shows the-same: "21_mind_name (LAST_INHERITED) of X" and "25_relation_to_logo (LAST_OWN) of X" in the-titles (inheritMcsh --fix-lastinh).
+    <br>· a-join keeps the-own numbers its author wrote, so they can be BELOW its last inherited (INH-JOINOWN): it shows both, "10_decoding_unit_system (LAST_OWN) of modelSyst" and "19_environment (LAST_INHERITED) of modelSyst", and its other own attributes inside the-inherited ones have "(OWN)": "09_decoding_unit (OWN) of modelSyst" {2026-12-02}; a-concept that is NOT such a-join has no (OWN): its own ones run from (LAST_INHERITED) to (LAST_OWN).
     <br>· example: <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdotpt">Hnmdlogo</a> inherits up to 19_environment and its own attributes go up to 29: Hnmdlogo'19_last_inherited, Hnmdlogo'29_last_own.
     <br>· it writes:
     <br>1. missing: Main'NN_last_inherited, Main'NN_last_own, as the-last English names of the-name:: of the-concept, before the-other-language blocks (====== lagoSinagu: …),
@@ -3384,7 +3385,12 @@
     <br>
     <br>· it changes the-word of an-attribute in its generic, and with it in every specific that inherits it with the-same word; the-numbers stay.
     <br>· use: click an-attribute "NN_x of G", the-command; it asks "the new name of this attribute (here and in its specifics); old: x — NN_x of G", with the-old name to edit {2026-12-02}; it shows the-plan (the-titles old → new), then writes.
-    <br>· it refuses when: the-line is NOT an-attribute "x of M"; the-new word is NOT a-name (spaces between words yes, no , ! &lt; &gt; ' "); the-attribute is inherited: "is inherited from G'NN_x: rename it there" (the-word belongs to the-generic, renamed in one specific only it breaks the-match).
+    <br>· from any specific {2026-12-02}: on an-inherited attribute it asks "rename: inherited from G'NN_x — where?":
+    <br>1. from the generic (offered ONLY when its word is the-same as the-generic's): renamed from where the-word starts, up the-chain: on "09_mapping_unit (name) of Hnmdlogo" the-plan starts "from its origin 09_mapping_unit of modelSyst" and renames modelSyst and every specific with that word (Brainconcept, Brninfwview, Hnmdlogo, AlfaviewText, SpchviewSpeech),
+    <br>2. this concept and its specifics: the-new word only from here down, the-same number (Hnmdlogo, AlfaviewText, SpchviewSpeech); the-clicked one keeps the-old word as a-name (Hnmdlogo'mapping_unit), because an-attribute matches its generic's by its words: without it, 09_name of Hnmdlogo would count as own.
+    <br>· a-name line the-rename makes twice (X'old!⇒M renamed where X'new!⇒M was) is written once.
+    <br>· it refuses when: the-line is NOT an-attribute "x of M"; the-new word is NOT a-name (spaces between words yes, no , ! &lt; &gt; ' ").
+    <br>· a-numbered title gets the-new word with "_" for space and "-" (INH-HYPHEN): "09_mapping unit" → "09_mapping_unit".
     <br>· it renames the-clicked attribute and every attribute:
     <br>1. in a-concept whose chain has G,
     <br>2. that matches it (inherited from it),
@@ -4948,6 +4954,7 @@
   <p id="idLMcshmngrvldgMcshruleMiscnam">name::
     <br>* McshEngl.Mvrl.misc!⇒MvrlMisc,
     <br>* McshEngl.MvrlMisc!=Mvrl.misc,
+    <br>* McshEngl.MvrlMisc'19_last_inherited,
     <a class="clsHide" href="#idLMcshmngrvldgMcshruleMiscnam"></a></p>
 
   <section id="idLMcshmngrvldgMcshruleWMisce01">
@@ -5033,6 +5040,7 @@
   <p id="idLMcshmngrvldgMcshruleSectnam">name::
     <br>* McshEngl.Mvrl.sect_concept!⇒MvrlSect,
     <br>* McshEngl.MvrlSect!=Mvrl.sect_concept,
+    <br>* McshEngl.MvrlSect'19_last_inherited,
     <a class="clsHide" href="#idLMcshmngrvldgMcshruleSectnam"></a></p>
 
   <section id="idLMcshmngrvldgMcshruleW01">
@@ -5267,12 +5275,12 @@
   </section>
 
   <section id="idOverviewLsti">
-  <h1 id="idOverviewLstiH1">16_Language_Creation_Society (LAST_INHERITED) of Mcshlago (<a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLntrlNLcs">link</a>)
+  <h1 id="idOverviewLstiH1">17_Language_Creation_Society (LAST_INHERITED) of Mcshlago (<a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLntrlNLcs">link</a>)
     </h1>
   </section>
 
   <section id="idLMcshwv">
-  <h1 id="idLMcshwvH1">17_worldview of Mcshlago
+  <h1 id="idLMcshwvH1">18_worldview of Mcshlago
     </h1>
   <p id="idLMcshwvdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
@@ -5284,8 +5292,8 @@
     <br>· the-dirMcsh contains subject-subdirectories (dirCor, dirLag, dirTch, dirTchInf, ...), the-dirNamidx (with the-indexes of the-Mcsh-names) and the-dirManager (with misc helpers).
     <a class="clsHide" href="#idLMcshwvdsn"></a></p>
   <p id="idLMcshwvnam">name::
-    <br>* McshEngl.Mcshlago'17_worldview!⇒Mcshwv,
-    <br>* McshEngl.Mcshwv!=Mcshlago'17_worldview,
+    <br>* McshEngl.Mcshlago'18_worldview!⇒Mcshwv,
+    <br>* McshEngl.Mcshwv!=Mcshlago'18_worldview,
     <br>* McshEngl.worldview-of-Mcsh!⇒Mcshwv,
     <br>* McshEngl.Mcsh'worldview!⇒Mcshwv,
     <br>* McshEngl.Mcsh--world-view!⇒Mcshwv,
@@ -5791,7 +5799,7 @@
   </section>
 
   <section id="idLMcshsite">
-  <h1 id="idLMcshsiteH1">18_Mcsh_site (LAST_OWN) of Mcshlago
+  <h1 id="idLMcshsiteH1">19_Mcsh_site (LAST_OWN) of Mcshlago
     </h1>
   <p id="idLMcshsitedsn">description::
     <br>× Mcsh-creation: {2025-05-24}
@@ -5799,8 +5807,8 @@
     <br>· it contains the-dirMcshmgr and the-dirMcsh with the-worldviews.
     <a class="clsHide" href="#idLMcshsitedsn"></a></p>
   <p id="idLMcshsitenam">name::
-    <br>* McshEngl.Mcshlago'18_Mcsh_site!⇒Mcshsite,
-    <br>* McshEngl.Mcshsite!=Mcshlago'18_Mcsh_site,
+    <br>* McshEngl.Mcshlago'19_Mcsh_site!⇒Mcshsite,
+    <br>* McshEngl.Mcshsite!=Mcshlago'19_Mcsh_site,
     <br>* McshEngl.website-with--Mcsh-worldviews!⇒Mcshsite,
     <br>* McshEngl.Mcshlago'Mcsh_site!⇒Mcshsite,
     <br>* McshEngl.Mcsh-site!⇒Mcshsite,
