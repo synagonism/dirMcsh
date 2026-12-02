@@ -1,5 +1,5 @@
 [
-  [";lagEngl04di","D|d",8105,"2026-12-02"],
+  [";lagEngl04di","D|d",8107,"2026-12-02"],
   ["D-app!⇒Agntdapp","dirTchInf/McshTchInf000015.last.html#idDapp"],
   ["D-ledger!⇒Agntchain","dirTchInf/McshTchInf000015.last.html#idAlgntchn"],
   ["D-stroke-Bitcoin-network!⇒AgntBtcn","dirTchInf/McshTchInf000017.last.html#idOverview"],
@@ -4825,6 +4825,8 @@
   ["decoder-of-mapping!⇒Mapgdecoder","dirCor/McshCor000005.last.html#idRlnMpgiplr002"],
   ["decodes!~verbEnglB1.decode'2","dirLag/McshLag000024.last.html#idLEnglverbB1_47"],
   ["decoding!~verbEnglB1.decode'4","dirLag/McshLag000024.last.html#idLEnglverbB1_47"],
+  ["decoding-evaluation!⇒Modelevaln","dirCor/McshCor000005.last.html#idRlnMpgatt003"],
+  ["decoding-evaluation--of-model!⇒Modelevaln","dirCor/McshCor000005.last.html#idRlnMpgatt003"],
   ["decoding-mapping-relation--of-Hnmdlago!⇒HnmdmapgrltnDecoding","dirLag/McshLag000007.last.html#idLHnmdmprnDecd"],
   ["decoding-method!⇒MapgmthdDeco","dirCor/McshCor000005.last.html#idRlnMpgmthd002"],
   ["decoding-of-Hnmdlago!⇒FctgUnderstanding","dirLag/McshLag000007.last.html#idLHnmddongDcdg"],

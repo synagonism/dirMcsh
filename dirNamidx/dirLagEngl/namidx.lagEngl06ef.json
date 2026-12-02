@@ -1,5 +1,5 @@
 [
-  [";lagEngl06ef","F|f",4799,"2026-12-01"],
+  [";lagEngl06ef","F|f",4800,"2026-12-02"],
   ["F-logic-language!⇒lagoFlgc","dirTchInf/McshTchInf000039.last.html#idLKnlg019"],
   ["F9-Fluorine-ChmcElry!⇒ChmcElrF9","dirNtr/McshNtr000007.last.html#idChmElrFluorine"],
   ["FAI-friendly-AI","dirTchInf/McshTchInf000036.last.html#idTechAiFrdl"],
@@ -1163,6 +1163,7 @@
   ["Fluorine-F9-ChmcElry!⇒ChmcElrF9","dirNtr/McshNtr000007.last.html#idChmElrFluorine"],
   ["Fluorine-atom!⇒atomFluorine","dirNtr/McshNtr000007.last.html#idAtmFluorine"],
   ["Fm100-Fermium-ChmcElry!⇒ChmcElrFm100","dirNtr/McshNtr000007.last.html#idChmElrFermium"],
+  ["Fmmn--Mcsh--validation-rule!⇒MvrlFmmn","dirTchInf/McshTchInf000009.last.html#idLMcshmngrvldgMcshruleFmmn"],
   ["Fmmn-of-Mcs!⇒Mcsfmmn","dirCor/McshCor000002.last.html#idMcsattNamDzrMain001"],
   ["Focal_points_of_interaction@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrFocal_points_of_interaction"],
   ["Focus-group@bookPpm","dirStn/dirHitp/HitpStnEcon001.last.html#idNameFocus-groupdsn"],
