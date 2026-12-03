@@ -1,5 +1,5 @@
 [
-  [";lagEngl19es_2","stdRfc..t",1338,"2026-12-02"],
+  [";lagEngl19es_2","stdRfc..t",1338,"2026-12-03"],
   ["steak!⇒meatSteak","dirHlth/McshHlth000013.last.html#idFoodHmn148"],
   ["steal!~verbEnglC.steal'1","dirLag/McshLag000024.last.html#idLEnglverbC_115"],
   ["steal.TurkVerb!=çalmak","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
@@ -431,7 +431,7 @@
   ["structure-of-metabolism!⇒Metabolismsrtr","dirHlth/McshHlth000002.last.html#idBdyHmn144srtr"],
   ["structure-of-midbrain!⇒Midbrainsrtr","dirHlth/McshHlth000003.last.html#idBrnHmnatt002srtr"],
   ["structure-of-middle_ear!⇒Middle_earsrtr","dirHlth/McshHlth000019.last.html#idSysNrvsatt063srtr"],
-  ["structure-of-model!⇒Modelsrtr","dirCor/McshCor000012.last.html#idMdlsrtr"],
+  ["structure-of-model!⇒Mapgmodelsrtr","dirCor/McshCor000012.last.html#idMdlsrtr"],
   ["structure-of-muscleSkeletal!⇒MuscleSkeletalsrtr","dirHlth/McshHlth000005.last.html#idMsclHmn002srtr"],
   ["structure-of-muscleSmooth!⇒MuscleSmoothsrtr","dirHlth/McshHlth000005.last.html#idMsclHmn003srtr"],
   ["structure-of-nephron!⇒Nephronsrtr","dirHlth/McshHlth000002.last.html#idOgnHmn026att014srtr"],
