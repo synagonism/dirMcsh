@@ -1,5 +1,5 @@
 [
-  [";lagEngl09ai","I|i",2964,"2026-12-02"],
+  [";lagEngl09ai","I|i",2964,"2026-12-03"],
   ["I","dirLag/McshLag000007.last.html#idLHnmdprsnA2"],
   ["I!~nounEnglC1.I'1","dirLag/McshLag000024.last.html#idLEnglnounC1_252"],
   ["I!~pronEnglExophoric","dirLag/McshLag000011.last.html#idLEnglpronExfcI"],
@@ -1771,6 +1771,7 @@
   ["identity-linking-the-opening-and-the-closing-balance-sheet@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-identity-linking-the-opening-and-the-closing-balance-sheet"],
   ["ideogram!⇒Hnmdcptg","dirLag/McshLag000007.last.html#idLHnmduntCpgm"],
   ["ideographic-Hnmdlago!⇒Cptglago","dirLag/McshLag000007.last.html#idLHnmd0033"],
+  ["ideographic-language!⇒Cptglago","dirLag/McshLag000007.last.html#idLHnmd0033"],
   ["ie!~ConjEngl!⇒RltnExplanation","dirCor/McshCor000005.last.html#idRlnExpl"],
   ["if!~ConjEngl!⇒RltnCondition","dirCor/McshCor000005.last.html#idRlnCdn"],
   ["if!~Englconj","dirLag/McshLag000011.last.html#idLEnglConjIf"],
@@ -2252,7 +2253,6 @@
   ["infoMemory","dirLag/McshLag000003.last.html#idInfHmnBrn001Memr"],
   ["infoMemory'20_last_inherited","dirLag/McshLag000003.last.html#idInfHmnBrn001Memr"],
   ["infoMindBio!⇒BiobraininfoInsd","dirLag/McshLag000002.last.html#idInfBrnBioInsd"],
-  ["infoMindSenso","dirLag/McshLag000007.last.html#idLHnmdipt2info"],
   ["infoPreconcept!⇒preconcept","dirLag/McshLag000003.last.html#idInfHmnBrn001Pcpt"],
   ["infoSemo!⇒Hnmdsemuinfo","dirLag/McshLag000007.last.html#idLHnmdsmsinf"],
   ["infoSensation!⇒sensation","dirLag/McshLag000003.last.html#idInfHmnBrn001Sstn"],
