@@ -1,5 +1,5 @@
 [
-  [";lagEngl20ti","T|t",4736,"2026-12-03"],
+  [";lagEngl20ti","T|t",4735,"2026-12-05"],
   ["T!=1000^4!=Tera!=trillion","dirCor/McshCor000010.last.html#idQntNbrK41"],
   ["T-account@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-T-account"],
   ["T-tera=x1000^4","dirCor/McshCor000010.last.html#idQntRlvMlplTera"],
@@ -883,7 +883,6 @@
   ["Treesyst'level!⇒TresysLevel","dirCor/McshCor000011.last.html#idSys002nodeLvl"],
   ["Treesyst'node!⇒Tresysnode","dirCor/McshCor000011.last.html#idSys002node"],
   ["Treesyst'node_relation!⇒Tresysndrltn","dirCor/McshCor000011.last.html#idSys002ndrn"],
-  ["Treesyst'part!⇒Tresysnode","dirCor/McshCor000011.last.html#idSys002node"],
   ["Treesyst'root_level","dirCor/McshCor000011.last.html#idSys002nodeRoot"],
   ["Treesyst'size!⇒Tresyssize","dirCor/McshCor000011.last.html#idSys002size"],
   ["Treesyst'structure!⇒Tresyssrtr","dirCor/McshCor000011.last.html#idSys002srtr"],
