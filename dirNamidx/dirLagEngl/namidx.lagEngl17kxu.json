@@ -1,5 +1,5 @@
 [
-  [";lagEngl17kxu","Q|q",411,"2026-12-05"],
+  [";lagEngl17kxu","Q|q",413,"2026-12-06"],
   ["QA!=question-answering-system!⇒techQa","dirTchInf/McshTchInf000036.last.html#idTchNlp008"],
   ["QAPage@schema.org","dirStn/McshStn000023.last.html#idScmoQAPage"],
   ["QAR!=Qatar-Riyal-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
@@ -119,9 +119,11 @@
   ["quantitySms.two!⇒attSemoNumberTwo","dirCor/McshCor000010.last.html#idQntSms2"],
   ["quanto!=ActgMeasuring'04_abstract_measure","dirCor/McshCor000010.last.html#idOverview"],
   ["quanto!@McshCor000010.last.html","dirCor/McshCor000010.last.html#idOverview"],
+  ["quanto'01_attribute","dirCor/McshCor000010.last.html#idAttribute"],
   ["quanto'adverb!⇒AdveQuantity","dirCor/McshCor000010.last.html#idQntadve"],
   ["quanto'att001_relation_to_measure!⇒quanto_att001_relation_to_measure","dirCor/McshCor000010.last.html#idQntatt001"],
   ["quanto'att002_quantifier!⇒quantifier","dirCor/McshCor000010.last.html#idQntatt002"],
+  ["quanto'attribute","dirCor/McshCor000010.last.html#idAttribute"],
   ["quanto'evoluting!⇒Quantoevolg","dirCor/McshCor000010.last.html#idQntevog"],
   ["quanto'generic_specific_tree","dirCor/McshCor000010.last.html#idQntgstr"],
   ["quanto'info_resource","dirCor/McshCor000010.last.html#idQntirsc"],

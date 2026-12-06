@@ -44,6 +44,7 @@
     <br>* McshEngl.Ogsm'att008_disease!⇒DissOgsm,
     <br>* McshEngl.Ogsm'disease_att008!⇒DissOgsm,
     <br>* McshEngl.DissOgsm'07_last_inherited,
+    <br>* McshEngl.DissOgsm'08_last_own,
     <br>====== lagoChinese:
     <br>* McshZhon.jíbìng-疾病!⇒DissOgsm,
     <br>* McshZhon.疾病-jíbìng!⇒DissOgsm,
@@ -56,7 +57,13 @@
     <br>* McshElln.νόσος-οργανισμού!η!⇒DissOgsm,
     <br>* McshElln.πάθηση-οργανισμού!η!⇒DissOgsm,
     <a class="clsHide" href="#idName"></a></p>
-  <p id="idAttr">attribute::
+  </section>
+
+  <section id="idAttribute">
+  <h1 id="idAttributeH1">01_attribute of DissOgsm
+    </h1>
+  <p id="idAttributedsn">description::
+    <br>× Mcsh-creation: {2026-12-06}
     <br>===
     <br>* DissOgsm'attributeChain,
     <br>===
@@ -73,11 +80,15 @@
     <br>* DissOgsm;;parent,
     <br>===
     <br>* DissOgsm;child,
-    <a class="clsHide" href="#idAttr"></a></p>
+    <a class="clsHide" href="#idAttributedsn"></a></p>
+  <p id="idAttributenam">name::
+    <br>* McshEngl.DissOgsm'01_attribute,
+    <br>* McshEngl.DissOgsm'attribute,
+    <a class="clsHide" href="#idAttributenam"></a></p>
   </section>
 
   <section id="idDssOgmeft">
-  <h1 id="idDssOgmeftH1">01_symptom of DissOgsm
+  <h1 id="idDssOgmeftH1">03_symptom of DissOgsm
     </h1>
   <p id="idDssOgmeftdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
@@ -87,12 +98,12 @@
     <br>* McshEngl.DissOgsm'effect,
     <br>* McshEngl.DissOgsm'symptom,
     <br>* McshEngl.symptom-of-DissOgsm,
-    <br>* McshEngl.DissOgsm'01_symptom,
+    <br>* McshEngl.DissOgsm'03_symptom,
     <a class="clsHide" href="#idDssOgmeftnam"></a></p>
   </section>
 
   <section id="idDssOgmcas">
-  <h1 id="idDssOgmcasH1">02_cause of DissOgsm
+  <h1 id="idDssOgmcasH1">04_cause of DissOgsm
     </h1>
   <p id="idDssOgmcasdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
@@ -101,12 +112,12 @@
   <p id="idDssOgmcasnam">name::
     <br>* McshEngl.cause-of-DissOgsm,
     <br>* McshEngl.DissOgsm'cause,
-    <br>* McshEngl.DissOgsm'02_cause,
+    <br>* McshEngl.DissOgsm'04_cause,
     <a class="clsHide" href="#idDssOgmcasnam"></a></p>
   </section>
 
   <section id="idDssOgmdgns">
-  <h1 id="idDssOgmdgnsH1">03_diagnosis of DissOgsm
+  <h1 id="idDssOgmdgnsH1">05_diagnosis of DissOgsm
     </h1>
   <p id="idDssOgmdgnsdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
@@ -115,25 +126,26 @@
   <p id="idDssOgmdgnsnam">name::
     <br>* McshEngl.DissOgsm'diagnosis,
     <br>* McshEngl.diagnosis-of-DissOgsm, /daignósis/,
-    <br>* McshEngl.DissOgsm'03_diagnosis,
+    <br>* McshEngl.DissOgsm'05_diagnosis,
     <br>====== lagoGreek:
     <br>* McshElln.διάγνωση-πάθησης-οργανισμού!=DissOgsm'diagnosis,
     <a class="clsHide" href="#idDssOgmdgnsnam"></a></p>
   </section>
 
   <section id="idDssOgmthrp">
-  <h1 id="idDssOgmthrpH1">04_therapy of DissOgsm
+  <h1 id="idDssOgmthrpH1">06_therapy of DissOgsm
     </h1>
   <p id="idDssOgmthrpdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· therapy-of-organism is any entity used to bring wellness in a-organism.
     <a class="clsHide" href="#idDssOgmthrpdsn"></a></p>
   <p id="idDssOgmthrpnam">name::
-    <br>* McshEngl.DissOgsm'04_therapy!⇒ThrpOgsm,
-    <br>* McshEngl.ThrpOgsm!=DissOgsm'04_therapy,
+    <br>* McshEngl.DissOgsm'06_therapy!⇒ThrpOgsm,
+    <br>* McshEngl.ThrpOgsm!=DissOgsm'06_therapy,
     <br>* McshEngl.DissOgsm'therapy!⇒ThrpOgsm,
     <br>* McshEngl.DissOgsm'treatment!⇒ThrpOgsm,
     <br>* McshEngl.therapy-of-organism!⇒ThrpOgsm,
+    <br>* McshEngl.ThrpOgsm'02_last_inherited,
     <br>====== lagoGreek:
     <br>* McshElln.θεραπεία-οργανισμού!⇒ThrpOgsm,
     <a class="clsHide" href="#idDssOgmthrpnam"></a></p>
@@ -163,7 +175,7 @@
   </section>
 
   <section id="idDssOgmprtn">
-  <h1 id="idDssOgmprtnH1">05_protection of DissOgsm
+  <h1 id="idDssOgmprtnH1">07_protection of DissOgsm
     </h1>
   <p id="idDssOgmprtndsn">description::
     <br>× Mcsh-creation: {2026-10-04}
@@ -171,12 +183,12 @@
     <a class="clsHide" href="#idDssOgmprtndsn"></a></p>
   <p id="idDssOgmprtnnam">name::
     <br>* McshEngl.DissOgsm'protection,
-    <br>* McshEngl.DissOgsm'05_protection,
+    <br>* McshEngl.DissOgsm'07_protection,
     <a class="clsHide" href="#idDssOgmprtnnam"></a></p>
   </section>
 
   <section id="idDssOgmfood">
-  <h1 id="idDssOgmfoodH1">06_food of DissOgsm
+  <h1 id="idDssOgmfoodH1">08_food of DissOgsm
     </h1>
   <p id="idDssOgmfooddsn">description::
     <br>× Mcsh-creation: {2026-10-04}
@@ -184,12 +196,12 @@
     <a class="clsHide" href="#idDssOgmfooddsn"></a></p>
   <p id="idDssOgmfoodnam">name::
     <br>* McshEngl.DissOgsm'food,
-    <br>* McshEngl.DissOgsm'06_food,
+    <br>* McshEngl.DissOgsm'08_food,
     <a class="clsHide" href="#idDssOgmfoodnam"></a></p>
   </section>
 
   <section id="idDssHmn008">
-  <h1 id="idDssHmn008H1">07_stats (LAST_INHERITED) of DissOgsm
+  <h1 id="idDssHmn008H1">09_stats (LAST_INHERITED) of DissOgsm
     </h1>
   <p id="idDssHmn008dsn">description::
     <br>× Mcsh-creation: {2026-05-17}
@@ -197,7 +209,7 @@
     <a class="clsHide" href="#idDssHmn008dsn"></a></p>
   <p id="idDssHmn008nam">name::
     <br>* McshEngl.DissOgsm'stats,
-    <br>* McshEngl.DissOgsm'07_stats,
+    <br>* McshEngl.DissOgsm'09_stats,
     <a class="clsHide" href="#idDssHmn008nam"></a></p>
   </section>
 
@@ -298,14 +310,14 @@
     <a class="clsHide" href="#idDssPlntnam"></a></p>
 
   <section id="idDssPlntatt001">
-  <h2 id="idDssPlntatt001H2">01_symptom of DissPlnt
+  <h2 id="idDssPlntatt001H2">03_symptom of DissPlnt
     </h2>
   <p id="idDssPlntatt001dsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· symptom-of-plant-disease is an-effect of the-plant-disease.
     <a class="clsHide" href="#idDssPlntatt001dsn"></a></p>
   <p id="idDssPlntatt001nam">name::
-    <br>* McshEngl.DissPlnt'01_symptom,
+    <br>* McshEngl.DissPlnt'03_symptom,
     <br>* McshEngl.DissPlnt'symptom,
     <br>* McshEngl.DissPlnt'att001_symptom,
     <br>* McshEngl.DissPlnt'symptom_att001,
@@ -313,14 +325,14 @@
   </section>
 
   <section id="idDssPlntatt002">
-  <h2 id="idDssPlntatt002H2">02_cause of DissPlnt
+  <h2 id="idDssPlntatt002H2">04_cause of DissPlnt
     </h2>
   <p id="idDssPlntatt002dsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· cause-of-plant-disease is a-cause of the-plant-disease.
     <a class="clsHide" href="#idDssPlntatt002dsn"></a></p>
   <p id="idDssPlntatt002nam">name::
-    <br>* McshEngl.DissPlnt'02_cause,
+    <br>* McshEngl.DissPlnt'04_cause,
     <br>* McshEngl.DissPlnt'cause,
     <br>* McshEngl.DissPlnt'att002_cause,
     <br>* McshEngl.DissPlnt'cause_att002,
@@ -328,14 +340,14 @@
   </section>
 
   <section id="idDssPlntatt003">
-  <h2 id="idDssPlntatt003H2">03_diagnosis of DissPlnt
+  <h2 id="idDssPlntatt003H2">05_diagnosis of DissPlnt
     </h2>
   <p id="idDssPlntatt003dsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· diagnosis-of-plant-disease is a-diagnosis of the-plant-disease.
     <a class="clsHide" href="#idDssPlntatt003dsn"></a></p>
   <p id="idDssPlntatt003nam">name::
-    <br>* McshEngl.DissPlnt'03_diagnosis,
+    <br>* McshEngl.DissPlnt'05_diagnosis,
     <br>* McshEngl.DissPlnt'diagnosis,
     <br>* McshEngl.DissPlnt'att003_diagnosis,
     <br>* McshEngl.DissPlnt'diagnosis_att003,
@@ -343,15 +355,15 @@
   </section>
 
   <section id="idDssPlntatt004">
-  <h2 id="idDssPlntatt004H2">04_therapy of DissPlnt
+  <h2 id="idDssPlntatt004H2">06_therapy of DissPlnt
     </h2>
   <p id="idDssPlntatt004dsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· therapy-of-plant-disease is a-therapy of the-plant-disease.
     <a class="clsHide" href="#idDssPlntatt004dsn"></a></p>
   <p id="idDssPlntatt004nam">name::
-    <br>* McshEngl.DissPlnt'04_therapy!⇒ThrpPlnt,
-    <br>* McshEngl.ThrpPlnt!=DissPlnt'04_therapy,
+    <br>* McshEngl.DissPlnt'06_therapy!⇒ThrpPlnt,
+    <br>* McshEngl.ThrpPlnt!=DissPlnt'06_therapy,
     <br>* McshEngl.DissPlnt'therapy!⇒ThrpPlnt,
     <br>* McshEngl.DissPlnt'att004_therapy!⇒ThrpPlnt,
     <br>* McshEngl.DissPlnt'therapy_att004!⇒ThrpPlnt,
@@ -424,14 +436,14 @@
   </section>
 
   <section id="idDssPlntatt005">
-  <h2 id="idDssPlntatt005H2">05_protection of DissPlnt
+  <h2 id="idDssPlntatt005H2">07_protection of DissPlnt
     </h2>
   <p id="idDssPlntatt005dsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· protection of plant-disease from disease is any entity used to prevent the occurrence of a disease in a plant-disease or to reduce the risk of disease in a plant-disease.
     <a class="clsHide" href="#idDssPlntatt005dsn"></a></p>
   <p id="idDssPlntatt005nam">name::
-    <br>* McshEngl.DissPlnt'05_protection,
+    <br>* McshEngl.DissPlnt'07_protection,
     <br>* McshEngl.DissPlnt'protection,
     <br>* McshEngl.DissPlnt'att005_protection,
     <br>* McshEngl.DissPlnt'protection_att005,
@@ -439,14 +451,14 @@
   </section>
 
   <section id="idDssPlntatt006">
-  <h2 id="idDssPlntatt006H2">06_food of DissPlnt
+  <h2 id="idDssPlntatt006H2">08_food of DissPlnt
     </h2>
   <p id="idDssPlntatt006dsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· food of plant-disease is any substance consumed by a plant related to the disease.
     <a class="clsHide" href="#idDssPlntatt006dsn"></a></p>
   <p id="idDssPlntatt006nam">name::
-    <br>* McshEngl.DissPlnt'06_food,
+    <br>* McshEngl.DissPlnt'08_food,
     <br>* McshEngl.DissPlnt'food,
     <br>* McshEngl.DissPlnt'att006_food,
     <br>* McshEngl.DissPlnt'food_att006,
@@ -454,14 +466,14 @@
   </section>
 
   <section id="idDssPlntatt007">
-  <h2 id="idDssPlntatt007H2">07_stats (LAST_INHERITED) of DissPlnt
+  <h2 id="idDssPlntatt007H2">09_stats (LAST_INHERITED) of DissPlnt
     </h2>
   <p id="idDssPlntatt007dsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· stats of plant-disease is any statistical data related to a plant-disease.
     <a class="clsHide" href="#idDssPlntatt007dsn"></a></p>
   <p id="idDssPlntatt007nam">name::
-    <br>* McshEngl.DissPlnt'07_stats,
+    <br>* McshEngl.DissPlnt'09_stats,
     <br>* McshEngl.DissPlnt'stats,
     <br>* McshEngl.DissPlnt'att007_stats,
     <br>* McshEngl.DissPlnt'stats_att007,
@@ -654,14 +666,14 @@
     <a class="clsHide" href="#idDssPlnt005nam"></a></p>
 
   <section id="idDssPlnt005thrp">
-  <h3 id="idDssPlnt005thrpH3">04_therapy of DissPlntFungus
+  <h3 id="idDssPlnt005thrpH3">06_therapy of DissPlntFungus
     </h3>
   <p id="idDssPlnt005thrpdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· therapy of fungus plant-disease.
     <a class="clsHide" href="#idDssPlnt005thrpdsn"></a></p>
   <p id="idDssPlnt005thrpnam">name::
-    <br>* McshEngl.DissPlntFungus'04_therapy,
+    <br>* McshEngl.DissPlntFungus'06_therapy,
     <br>* McshEngl.DissPlntFungus'therapy,
     <a class="clsHide" href="#idDssPlnt005thrpnam"></a></p>
 
@@ -814,7 +826,7 @@
     <a class="clsHide" href="#idDssPlnt008nam"></a></p>
 
   <section id="idDssPlnt008att001">
-  <h3 id="idDssPlnt008att001H3">05_protection of DissPlntWeed
+  <h3 id="idDssPlnt008att001H3">07_protection of DissPlntWeed
     </h3>
   <p id="idDssPlnt008att001dsn">description::
     <br>× Mcsh-creation: {2026-05-17}
@@ -822,7 +834,7 @@
     <a class="clsHide" href="#idDssPlnt008att001dsn"></a></p>
   <p id="idDssPlnt008att001nam">name::
     <br>* McshEngl.DissPlntWeed'protection,
-    <br>* McshEngl.DissPlntWeed'05_protection,
+    <br>* McshEngl.DissPlntWeed'07_protection,
     <a class="clsHide" href="#idDssPlnt008att001nam"></a></p>
 
   <section id="idDssPlnt008att002">
@@ -906,7 +918,7 @@
     <a class="clsHide" href="#idDssOgm003nam"></a></p>
 
   <section id="idDssOgm003dgns">
-  <h2 id="idDssOgm003dgnsH2">03_diagnosis of DissOgsmViral
+  <h2 id="idDssOgm003dgnsH2">05_diagnosis of DissOgsmViral
     </h2>
   <p id="idDssOgm003dgnsdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
@@ -914,7 +926,7 @@
     <br>[{2020-04-15} https://en.wikipedia.org/wiki/Laboratory_diagnosis_of_viral_infections]
     <a class="clsHide" href="#idDssOgm003dgnsdsn"></a></p>
   <p id="idDssOgm003dgnsnam">name::
-    <br>* McshEngl.DissOgsmViral'03_diagnosis,
+    <br>* McshEngl.DissOgsmViral'05_diagnosis,
     <br>* McshEngl.DissOgsmViral'diagnosis,
     <a class="clsHide" href="#idDssOgm003dgnsnam"></a></p>
   </section>

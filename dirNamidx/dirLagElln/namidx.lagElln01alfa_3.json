@@ -1,5 +1,5 @@
 [
-  [";lagElln01alfa_3","ανα..απο",6936,"2026-12-05"],
+  [";lagElln01alfa_3","ανα..απο",6937,"2026-12-06"],
   ["αναίδεια/anédhia/-ονομ-ενικ|αιτι-ενικ|κλητ-ενικ:αναίδεια-η@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnane9dhia_i"],
   ["αναίδειας/anédhias/!~γενι-ενικ:αναίδεια-η@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnane9dhia_i"],
   ["αναίδειες/anédhies/-ονομ-πληθ|αιτι-πληθ|κλητ-πληθ:αναίδεια-η@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnane9dhia_i"],
@@ -1767,7 +1767,7 @@
   ["αναφαγιάς/anafayyás/!~γενι-ενικ:αναφαγιά-η@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnanafayya9_i"],
   ["αναφαγιές/anafayiés/-ονομ-πληθ|αιτι-πληθ|κλητ-πληθ:αναφαγιά-η@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnanafayya9_i"],
   ["αναφαγιών/anafayyón/!~γενι-πληθ:αναφαγιά-η@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnanafayya9_i"],
-  ["αναφερόμενο!το!⇒referent","dirLag/McshLag000003.last.html#idInfHmnatt001"],
+  ["αναφερόμενο!το!⇒Inforeferent","dirLag/McshLag000003.last.html#idInfHmnatt001"],
   ["αναφιλητά/anafilitá/-ονομ-πληθ|αιτι-πληθ|κλητ-πληθ:αναφιλητό-το@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnanafilito9_to"],
   ["αναφιλητού/anafilitú/!~γενι-ενικ:αναφιλητό-το@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnanafilito9_to"],
   ["αναφιλητό/anafilitó/-ονομ-ενικ|αιτι-ενικ|κλητ-ενικ:αναφιλητό-το@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnanafilito9_to"],
@@ -3058,6 +3058,7 @@
   ["ανθρωπότητες/anthropótites/-ονομ-πληθ|αιτι-πληθ|κλητ-πληθ:ανθρωπότητα-η@wordElln","dirWrdidx/dirLagElln/McshWrdidxElln01alfa_3.last.html#idWrdEllnanthropo9tita_i"],
   ["ανθρώπινη-έννοια-εγκεφάλου!⇒Mindcnpt","dirLag/McshLag000003.last.html#idInfHmnBrn001Mcpt"],
   ["ανθρώπινη-μνήμη!⇒FctgMemorizing","dirCor/McshCor000018.last.html#idBrngHmnFct005"],
+  ["ανθρώπινη-πληροφορία!η!⇒info","dirLag/McshLag000003.last.html#idOverview"],
   ["ανθρώπινο-κεφάλαιο!⇒WrkrAggt","dirStn/McshStn000011.last.html#idWkr004"],
   ["ανθρώπινο-σώμα!⇒Humnbody","dirHlth/McshHlth000002.last.html#idOverview"],
   ["ανθρώπινο-χρωμόσωμα","dirHlth/McshHlth000004.last.html#idCellHmnatt016"],
