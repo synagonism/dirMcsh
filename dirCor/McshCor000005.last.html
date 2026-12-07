@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mcsh.relation
-    (McshCor000005.2-4-0.2026-12-03)</title>
+    (McshCor000005.2-5-0.2026-12-07)</title>
   <meta name="keywords" content="relation, relation, modelConceptSenso, Hitp_Mcs, synagonism">
   <link rel="stylesheet" href="/dirMcshmgr/mMcsh2.css">
 </head>
@@ -116,7 +116,11 @@
     <br>===
     <br>* relation'attributeChain,
     <br>===
-    <br>* relation'attribute,
+    <br>* relation'attributeInherited,
+    <br>===
+    <br>* relation'attributeOwn,
+    <br>===
+    <br>* relation:genericChain,
     <br>===
     <br>* relation:generic,
     <br>===
@@ -141,7 +145,7 @@
     </h1>
   <p id="idRlnexrndsn">description::
     <br>× Mcsh-creation: {2026-11-18}
-    <br>· a-relation is-expressed with Hnmdargu, Hnmdverb, Hnmdconj.
+    <br>· a-relation is-expressed with Hmdlargu, Hmdlverb, Hmdlconj.
     <a class="clsHide" href="#idRlnexrndsn"></a></p>
   <p id="idRlnexrnnam">name::
     <br>* McshEngl.relation'02_expression,
@@ -361,7 +365,7 @@
     <br>* McshEngl.Rltnargt:generic,
     <br>===
     <br>* argument-of-bodyNo!@McshCor000003.last.html#idEntBodyNarg,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnarggntr"></a></p>
   <p id="idRlnargsptr">specific-tree::
     <br>* McshEngl.Rltnargt.specific,
@@ -408,7 +412,7 @@
     <br>* McshEngl.relation:generic,
     <br>===
     <br>* entity.bodyNo!@McshCor000003.last.html#idEntBodyN,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlngntr"></a></p>
   <p id="idRlnsptr">specific-tree::
     <br>* McshEngl.relation.specific,
@@ -466,7 +470,7 @@
     <br>* McshEngl.RltnSemaso:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnSmsgntr"></a></p>
   <p id="idRlnSmssptr">specific-tree::
     <br>* McshEngl.RltnSemaso.specific,
@@ -652,7 +656,7 @@
     <br>* McshEngl.RltnUnion:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnUnngntr"></a></p>
   <p id="idRlnUnnsptr">specific-tree::
     <br>* McshEngl.RltnUnion.specific,
@@ -977,7 +981,7 @@
     <br>* McshEngl.RltnDisunion:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnDjcngntr"></a></p>
   <p id="idRlnDjcnsptr">specific-tree::
     <br>* McshEngl.RltnDisunion.specific,
@@ -1474,7 +1478,7 @@
     <br>* McshEngl.RltnSameness:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnSmnsgntr"></a></p>
   <p id="idRlnSmnssptr">specific-tree::
     <br>* McshEngl.RltnSameness.specific,
@@ -1763,7 +1767,7 @@
     <br>* McshEngl.Mapgmethod:generic,
     <br>===
     <br>* method!@McshLag000003.last.html#idInfHmnBrn008,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnMpgmthdgntr"></a></p>
   <p id="idRlnMpgmthdsptr">specific-tree::
     <br>* McshEngl.Mapgmethod.specific,
@@ -1837,7 +1841,7 @@
     <br>* McshEngl.Mapgimpler:generic,
     <br>===
     <br>* entity.human_or_machine!@McshCor000003.last.html#idEnt003,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnMpgiplrgntr"></a></p>
   <p id="idRlnMpgiplrsptr">specific-tree::
     <br>* McshEngl.Mapgimpler.specific,
@@ -1904,6 +1908,7 @@
     <br>* McshEngl.RltnMapping'implementation!⇒Mapgimpling,
     <br>* McshEngl.doing.mapping!⇒Mapgimpling,
     <br>* McshEngl.DongMapping!⇒Mapgimpling,
+    <br>* McshEngl.implementing-RltnMapping!⇒Mapgimpling,
     <br>* McshEngl.mapping!⇒Mapgimpling,
     <br>* McshEngl.mapping-impling!⇒Mapgimpling,
     <br>* McshEngl.modeling!⇒Mapgimpling,
@@ -1923,7 +1928,7 @@
     <br>* McshEngl.Mapgimpling:generic,
     <br>===
     <br>* doing!@McshCor000004.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnMpgiplngntr"></a></p>
   <p id="idRlnMpgiplnsptr">specific-tree::
     <br>* McshEngl.Mapgimpling.specific,
@@ -2054,7 +2059,7 @@
     <br>* McshEngl.Mapgevaln:generic,
     <br>===
     <br>* output-of-evaluating!@McshCor000018.last.html#idBrngHmnFct002EvalgargOtpt,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnMpgatt001evalgntr"></a></p>
   <p id="idRlnMpgatt001evalsptr">specific-tree::
     <br>* McshEngl.Mapgevaln.specific,
@@ -2120,6 +2125,7 @@
     <br>* McshEngl.Mapgmodel'08_medium!⇒Mapgmodality,
     <br>* McshEngl.Mapgmodel'att004_medium!⇒Mapgmodality,
     <br>* McshEngl.Mapgmodel'medium!⇒Mapgmodality,
+    <br>* McshEngl.modality-of-RltnMapping!⇒Mapgmodality,
     <a class="clsHide" href="#idRlnMpgmdltnam"></a></p>
   </section>
 
@@ -2150,7 +2156,7 @@
     <br>* McshEngl.RltnMapping:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnMpggntr"></a></p>
   <p id="idRlnMpgsptr">specific-tree::
     <br>* McshEngl.RltnMapping.specific,
@@ -2442,7 +2448,7 @@
     <br>* McshEngl.RltnDifference:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnSmnsNgntr"></a></p>
   <p id="idRlnSmnsNsptr">specific-tree::
     <br>* McshEngl.RltnDifference.specific,
@@ -2782,7 +2788,7 @@
     <br>* McshEngl.RltnOpposition:generic,
     <br>===
     <br>* difference!@McshCor000005.last.html#idRlnSmnsN,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnOpsngntr"></a></p>
   <p id="idRlnOpsnsptr">specific-tree::
     <br>* McshEngl.RltnOpposition.specific,
@@ -3461,10 +3467,10 @@
     <br>* McshEngl.RltnCausality:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <br>===
     <br>* dialectic-antithesis!@McshCor000005.last.html#idRlnDcas,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnCsltgntr"></a></p>
   <p id="idRlnCsltsptr">specific-tree::
     <br>* McshEngl.RltnCausality.specific,
@@ -3598,7 +3604,7 @@
     <br>* McshEngl.RltnDialectic:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnDcasgntr"></a></p>
   <p id="idRlnDcassptr">specific-tree::
     <br>* McshEngl.RltnDialectic.specific,
@@ -3699,7 +3705,7 @@
     <br>* McshEngl.RltnInfo:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnInfgntr"></a></p>
   <p id="idRlnInfsptr">specific-tree::
     <br>* McshEngl.RltnInfo.specific,
@@ -4110,7 +4116,7 @@
     <br>* McshEngl.RltnPossession:generic,
     <br>===
     <br>* relation!@McshCor000005.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idRlnPssngntr"></a></p>
   <p id="idRlnPssnsptr">specific-tree::
     <br>* McshEngl.RltnPossession.specific,

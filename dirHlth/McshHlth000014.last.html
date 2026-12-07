@@ -64,7 +64,11 @@
     <br>===
     <br>* medication'attributeChain,
     <br>===
-    <br>* medication'attribute,
+    <br>* medication'attributeInherited,
+    <br>===
+    <br>* medication'attributeOwn,
+    <br>===
+    <br>* medication:genericChain,
     <br>===
     <br>* medication:generic,
     <br>===
@@ -155,7 +159,7 @@
   <p id="idMedHmnatt008gntr">generic-tree::
     <br>* McshEngl.medication_part:generic,
     <br>===
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmnatt008gntr"></a></p>
   <p id="idMedHmnatt008sptr">specific-tree::
     <br>* McshEngl.medication_part.specific,
@@ -290,7 +294,7 @@
   <p id="idMedHmnatt004gntr">generic-tree::
     <br>* McshEngl.medication_side_effect:generic,
     <br>===
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmnatt004gntr"></a></p>
   <p id="idMedHmnatt004sptr">specific-tree::
     <br>* McshEngl.medication_side_effect.specific,
@@ -405,7 +409,7 @@
   <p id="idMedHmnatt013gntr">generic-tree::
     <br>* McshEngl.medication_dosage_form:generic,
     <br>===
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmnatt013gntr"></a></p>
   <p id="idMedHmnatt013sptr">specific-tree::
     <br>* McshEngl.medication_dosage_form.specific,
@@ -689,7 +693,7 @@
     <br>* McshEngl.medication:generic,
     <br>===
     <br>* human-drug!@McshHlth000015.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmngntr"></a></p>
   <p id="idMedHmnsptr">specific-tree::
     <br>* McshEngl.medication.specific,
@@ -762,7 +766,7 @@
     <br>* McshEngl.MdtnAntimicrobial:generic,
     <br>===
     <br>* medication!@McshHlth000014.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn030gntr"></a></p>
   <p id="idMedHmn030sptr">specific-tree::
     <br>* McshEngl.MdtnAntimicrobial.specific,
@@ -846,7 +850,7 @@
     <br>* McshEngl.antibiotic:generic,
     <br>===
     <br>* antimicrobial!@McshHlth000014.last.html#idMedHmn030,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn004gntr"></a></p>
   <p id="idMedHmn004sptr">specific-tree::
     <br>* McshEngl.MdtnAntibiotic.specific,
@@ -953,7 +957,7 @@
     <br>* McshEngl.MdtnAntiviral:generic,
     <br>===
     <br>* antimicrobial-medication,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn029gntr"></a></p>
   <p id="idMedHmn029sptr">specific-tree::
     <br>* McshEngl.MdtnAntiviral.specific,
@@ -1173,7 +1177,7 @@
     <br>* McshEngl.MdtnAntidepressant:generic,
     <br>===
     <br>* MdtnPsychiatric!@McshHlth000014.last.html#idMedHmn006,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn001gntr"></a></p>
   <p id="idMedHmn001sptr">specific-tree::
     <br>* McshEngl.MdtnAntidepressant.specific,
@@ -1234,7 +1238,7 @@
     <br>* McshEngl.MdtnAntipsychotic:generic,
     <br>===
     <br>* MdtnPsychiatric!@McshHlth000014.last.html#idMedHmn006,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedAsktcgntr"></a></p>
   <p id="idMedAsktcsptr">specific-tree::
     <br>* McshEngl.MdtnAntipsychotic.specific,
@@ -1307,7 +1311,7 @@
     <br>* McshEngl.MdtnPsychiatric:generic,
     <br>===
     <br>* medication!@McshHlth000014.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn006gntr"></a></p>
   <p id="idMedHmn006sptr">specific-tree::
     <br>* McshEngl.MdtnPsychiatric.specific,
@@ -1581,7 +1585,7 @@
     <br>* McshEngl.MdtnHomeopathic:generic,
     <br>===
     <br>* medication!@McshHlth000014.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn026gntr"></a></p>
   <p id="idMedHmn026sptr">specific-tree::
     <br>* McshEngl.MdtnHomeopathic.specific,
@@ -1851,7 +1855,7 @@
     <br>* McshEngl.MdtnCholesterol:generic,
     <br>===
     <br>* medication!@McshHlth000014.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn008gntr"></a></p>
   <p id="idMedHmn008sptr">specific-tree::
     <br>* McshEngl.MdtnCholesterol.specific,
@@ -2120,7 +2124,7 @@
   <p id="idMedHmn012Idcngntr">generic-tree::
     <br>* McshEngl.MdtnMinocycline'indication:generic,
     <br>===
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn012Idcngntr"></a></p>
   <p id="idMedHmn012Idcnsptr">specific-tree::
     <br>* McshEngl.MdtnMinocycline'indication.specific,
@@ -2233,7 +2237,7 @@
     <br>* McshEngl.vaccine:generic,
     <br>===
     <br>* human-medication!@McshHlth000014.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn014gntr"></a></p>
   <p id="idMedHmn014sptr">specific-tree::
     <br>* McshEngl.vaccine.specific,
@@ -2551,7 +2555,7 @@
     <br>* McshEngl.MdtnClomifen:generic,
     <br>===
     <br>* human-medication!@McshHlth000014.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idMedHmn025gntr"></a></p>
 
   <section id="idMedHmn025dong">

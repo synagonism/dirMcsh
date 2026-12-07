@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mcsh.entity
-    (McshCor000003.2-3-0.2026-12-06)</title>
+    (McshCor000003.2-4-0.2026-12-07)</title>
   <meta name="keywords" content="entity, modelConceptSenso, Hitp_Mcs, synagonism">
   <link rel="stylesheet" href="/dirMcshmgr/mMcsh2.css">
 </head>
@@ -156,7 +156,11 @@
     <br>===
     <br>* entity'attributeChain,
     <br>===
-    <br>* entity'attribute,
+    <br>* entity'attributeInherited,
+    <br>===
+    <br>* entity'attributeOwn,
+    <br>===
+    <br>* entity:genericChain,
     <br>===
     <br>* entity:generic,
     <br>===
@@ -501,7 +505,7 @@
     <br>* McshEngl.RltnAttrThenEntt:generic,
     <br>===
     <br>* Enttattrrltn!@McshCor000003.last.html#idEntatrrln,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntatrrln2gntr"></a></p>
   <p id="idEntatrrln2sptr">specific-tree::
     <br>* McshEngl.RltnAttrThenEntt.specific,
@@ -563,7 +567,7 @@
     <br>* McshEngl.Enttattr:generic,
     <br>===
     <br>* entity!@McshCor000003.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntattgntr"></a></p>
   <p id="idEntattsptr">specific-tree::
     <br>* McshEngl.Enttattr.specific,
@@ -620,7 +624,7 @@
     <br>* McshEngl.doingNo:generic,
     <br>===
     <br>* attribute-of-entity!@McshCor000003.last.html#idEntatt,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntDngNgntr"></a></p>
   <p id="idEntDngNsptr">specific-tree::
     <br>* McshEngl.doingNo.specific,
@@ -747,11 +751,12 @@
     <br>× Mcsh-creation: {2026-11-18}
     <br>· entities (visual, oral, haptic) we (humans) use to communicate an-entity.
     <br>· 'expression' is obviously anthropocentric concept.
-    <br>· we use Hnmdargu or Hnmdverb or Hnmdconj to express them.
+    <br>· we use Hmdlargu or Hmdlverb or Hmdlconj to express them.
     <a class="clsHide" href="#idEntexrndsn"></a></p>
   <p id="idEntexrnnam">name::
     <br>* McshEngl.entity'02_expression,
     <br>* McshEngl.entity'expression,
+    <br>* McshEngl.expression-of-entity,
     <a class="clsHide" href="#idEntexrnnam"></a></p>
   </section>
 
@@ -1269,7 +1274,7 @@
   <p id="idEntevogtmptgntr">generic-tree::
     <br>* McshEngl.Enttstate:generic,
     <br>===
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntevogtmptgntr"></a></p>
   <p id="idEntevogtmptsptr">specific-tree::
     <br>* McshEngl.Enttstate.specific,
@@ -1307,7 +1312,7 @@
     <br>* McshEngl.Enttstage:generic,
     <br>===
     <br>* non-timepoint!@McshCor000006.last.html#idTimePntN,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntevogtmilgntr"></a></p>
   <p id="idEntevogtmilsptr">specific-tree::
     <br>* McshEngl.Enttstage.specific,
@@ -1840,7 +1845,7 @@
     <br>* McshEngl.Enttevolg:generic,
     <br>===
     <br>* dong!@McshCor000004.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntevoggntr"></a></p>
   <p id="idEntevogsptr">specific-tree::
     <br>* McshEngl.Enttevolg.specific,
@@ -5367,7 +5372,7 @@
     <br>* McshEngl.EnttDeictic:generic,
     <br>===
     <br>* def!@McshCor000003.last.html#idEntDef,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntDctcgntr"></a></p>
   </section>
 
@@ -5682,7 +5687,7 @@
     <br>* McshEngl.definite:generic,
     <br>===
     <br>* entity!@McshCor000003.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntDefgntr"></a></p>
   <p id="idEntDefsptr">specific-tree::
     <br>* McshEngl.definite.specific,
@@ -6037,7 +6042,7 @@
     <br>* McshEngl.body:generic,
     <br>===
     <br>* entity!@McshCor000003.last.html#idOverivew,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntBodygntr"></a></p>
   <p id="idEntBodysptr">specific-tree::
     <br>* McshEngl.body.specific,
@@ -6052,7 +6057,7 @@
     </h2>
   <p id="idEntBodyexrndsn">description::
     <br>× Mcsh-creation: {2026-11-18}
-    <br>· a-body is-expressed with Hnmdargu.
+    <br>· a-body is-expressed with Hmdlargu.
     <a class="clsHide" href="#idEntBodyexrndsn"></a></p>
   <p id="idEntBodyexrnnam">name::
     <br>* McshEngl.body'02_expression,
@@ -6127,7 +6132,7 @@
     </h3>
   <p id="idEntBodyNsmslndsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>× bodyNo: <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmsvrb">Hnmdsmverb</a>,
+    <br>× bodyNo: <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmsvrb">Hmdlsmverb</a>,
     <a class="clsHide" href="#idEntBodyNsmslndsn"></a></p>
   <p id="idEntBodyNsmslnnam">name::
     <br>* McshEngl.BodyNoexprn.semu,
@@ -6140,7 +6145,7 @@
     </h3>
   <p id="idEntBodyNlglndsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>× bodyNo: <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdverb">Hnmdverb</a>,
+    <br>× bodyNo: <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdverb">Hmdlverb</a>,
     <a class="clsHide" href="#idEntBodyNlglndsn"></a></p>
   <p id="idEntBodyNlglnnam">name::
     <br>* McshEngl.BodyNoexprn.logo,
@@ -6154,11 +6159,13 @@
     </h2>
   <p id="idEntBodyNargdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· argument of bodyNo is its attributes. {2025-12-11}
+    <br>· bodyNo is an-entity WE PERCEIVE NOT as independent one, but as a-corelation of entities. These entities are its arguments. {2026-12-07} 
+    <br>· <del>argument of bodyNo is its attributes.</del> {2025-12-11}
     <a class="clsHide" href="#idEntBodyNargdsn"></a></p>
   <p id="idEntBodyNargnam">name::
     <br>* McshEngl.bodyNo'03_argument!⇒BodyNoargt,
     <br>* McshEngl.BodyNoargt!=bodyNo'03_argument,
+    <br>* McshEngl.argument!⇒BodyNoargt,
     <br>* McshEngl.argument-of-bodyNo!⇒BodyNoargt,
     <br>* McshEngl.argtBodyNo!⇒BodyNoargt,
     <br>* McshEngl.argtBodyNo.lagoElln!=όρισμα-σώματοςΜη!⇒BodyNoargt,
@@ -6231,7 +6238,7 @@
     <br>* McshEngl.bodyNovalence:generic,
     <br>===
     <br>* number!@McshCor000010.last.html#idQntNbr,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntBodyNvlcgntr"></a></p>
   <p id="idEntBodyNvlcsptr">specific-tree::
     <br>* McshEngl.bodyNovalence.specific,
@@ -6287,7 +6294,7 @@
     <br>* McshEngl.BodyNoargt:generic,
     <br>===
     <br>* entity!@McshCor000003.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntBodyNarggntr"></a></p>
   <p id="idEntBodyNargsptr">specific-tree::
     <br>* McshEngl.BodyNoargt.specific,
@@ -6353,14 +6360,14 @@
     <br>* McshEngl.bodyNo:generic,
     <br>===
     <br>* entity!@McshCor000003.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntBodyNgntr"></a></p>
   <p id="idEntBodyNsptr">specific-tree::
     <br>* McshEngl.bodyNo.specific,
     <br>===
     <br>* bodyNo.doing!@McshCor000004.last.html,
     <br>* bodyNo.relation!@McshCor000005.last.html,
-    <br>* bodyNo.Hnmdsmverb!@McshLag000007.last.html#idLHnmdsmsvrb,
+    <br>* bodyNo.Hmdlsmverb!@McshLag000007.last.html#idLHnmdsmsvrb,
     <a class="clsHide" href="#idEntBodyNsptr"></a></p>
   </section>
 
@@ -6536,7 +6543,7 @@
     <br>* McshEngl.unit:generic,
     <br>===
     <br>* entity!@McshCor000003.last.html#idOverview,
-    <br>* ...entity:generic,
+    <br>* ...entity:genericChain,
     <a class="clsHide" href="#idEntWholeNgntr"></a></p>
   <p id="idEntWholeNsptr">specific-tree::
     <br>* McshEngl.unit.specific,
