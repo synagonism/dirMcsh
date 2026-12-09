@@ -182,9 +182,9 @@
     </h2>
   <p id="idLWasmalgmchnstkdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· stack is a-LIFO-Last-In-First-Out data-structure with push and pop operations.
+    <br>"stack is a-LIFO-Last-In-First-Out data-structure with push and pop operations.
     <br>==
-    <br>· <a class="clsPreview" href="#idLWasmstc">instructions</a>  manipulate values on an-implicit-operand-stack, consuming (popping) argument-values and producing (pushing) result-values.
+    <br><a class="clsPreview" href="#idLWasmstc">instructions</a>  manipulate values on an-implicit-operand-stack, consuming (popping) argument-values and producing (pushing) result-values."
     <br>[<a href="https://webassembly.github.io/spec/core/_download/WebAssembly.pdf">https://webassembly.github.io/spec/core/_download/WebAssembly.pdf</a>]
     <a class="clsHide" href="#idLWasmalgmchnstkdsn"></a></p>
   <p id="idLWasmalgmchnstknam">name::
@@ -218,7 +218,7 @@
     </h2>
   <p id="idLWasmuntTxtdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· while source-text may-contain any Unicode-character in comments or string literals, the-rest of the-grammar is-formed exclusively from the-characters supported by the-7-bit-ASCII-subset-of-Unicode.
+    <br>"while source-text may-contain any Unicode-character in comments or string literals, the-rest of the-grammar is-formed exclusively from the-characters supported by the-7-bit-ASCII-subset-of-Unicode."
     <br>[<a href="https://webassembly.github.io/spec/core/text/lexical.html#characters">https://webassembly.github.io/spec/core/text/lexical.html#characters</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmuntTxtdsn"></a></p>
   <p id="idLWasmuntTxtnam">name::
@@ -233,11 +233,11 @@
     </h3>
   <p id="idLWasmuntTxtChardsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-text-format assigns meaning to source-text, which consists of a sequence of characters.
-    <br>· characters are-assumed to be-represented as valid Unicode (Section 2.4) code-points.
+    <br>"the-text-format assigns meaning to source-text, which consists of a sequence of characters.
+    <br>characters are-assumed to be-represented as valid Unicode (Section 2.4) code-points.
     <br>- <span id="idLWasmtxtsource">source ::= char∗</span>
     <br>- <span id="idLWasmtxtchar">char ::= U+00 | … | U+D7FF | U+E000 | … | U+10FFFF</span>
-    <br>· note: while source-text may-contain any Unicode-character in comments or string-literals, the-rest of the-grammar is-formed exclusively from the-characters supported by the-7-bit-ASCII-subset-of-Unicode.
+    <br>note: while source-text may-contain any Unicode-character in comments or string-literals, the-rest of the-grammar is-formed exclusively from the-characters supported by the-7-bit-ASCII-subset-of-Unicode."
     <br>[<a href="https://webassembly.github.io/spec/core/text/lexical.html#characters">https://webassembly.github.io/spec/core/text/lexical.html#characters</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmuntTxtChardsn"></a></p>
   <p id="idLWasmuntTxtCharnam">name::
@@ -250,11 +250,11 @@
     </h3>
   <p id="idLWasmuntTxtWtscdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· white-space is any sequence of literal-space-characters, formatting-characters, or comments.
-    <br>· the allowed formatting-characters correspond to a subset of the-ASCII-format-effectors, namely, horizontal-tabulation-(U+09), line-feed-(U+0A), and carriage-return-(U+0D).
+    <br>"white-space is any sequence of literal-space-characters, formatting-characters, or comments.
+    <br>the allowed formatting-characters correspond to a subset of the-ASCII-format-effectors, namely, horizontal-tabulation-(U+09), line-feed-(U+0A), and carriage-return-(U+0D).
     <br><code>space ::= (‘  ’ | format | comment)∗
     <br> format ::= U+09 | U+0A | U+0D</code>
-    <br>· the only relevance of white-space is to separate tokens, it is-ignored otherwise.
+    <br>the only relevance of white-space is to separate tokens, it is-ignored otherwise."
     <br>[https://webassembly.github.io/spec/core/text/lexical.html#white-space]
     <a class="clsHide" href="#idLWasmuntTxtWtscdsn"></a></p>
   <p id="idLWasmuntTxtWtscnam">name::
@@ -268,13 +268,13 @@
     </h3>
   <p id="idLWasmuntTxtTkndsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the character stream in the-source-text is-divided, from left to right, into a sequence of tokens, as defined by the following grammar.
+    <br>"the character stream in the-source-text is-divided, from left to right, into a sequence of tokens, as defined by the following grammar.
     <br>- token ::= keyword | uN | sN | fN | string | id | ‘(’ | ‘)’ | reserved
     <br>- <span id="idLWasmkeywork">keyword ::= (‘a’ | … | ‘z’) idchar∗(if occurring as a literal terminal in the grammar)</span>
     <br>- reserved ::= <a class="clsPreview" href="#idLWasmtxtidchar">idchar</a>+
-    <br>· tokens are-formed from the input character stream according to the longest match rule.
-    <br>· that is, the next token always consists of the longest possible sequence of characters that is recognized by the above lexical-grammar.
-    <br>· tokens can-be-separated by white-space, but except for strings, they cannot themselves contain whitespace.
+    <br>tokens are-formed from the input character stream according to the longest match rule.
+    <br>that is, the next token always consists of the longest possible sequence of characters that is recognized by the above lexical-grammar.
+    <br>tokens can-be-separated by white-space, but except for strings, they cannot themselves contain whitespace."
     <br>[<a href="https://webassembly.github.io/spec/core/text/lexical.html#tokens">https://webassembly.github.io/spec/core/text/lexical.html#tokens</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmuntTxtTkndsn"></a></p>
   <p id="idLWasmuntTxtTknnam">name::
@@ -287,8 +287,8 @@
     </h3>
   <p id="idLWasmuntTxtCmntdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· a-comment can either be <span class="clsColorRed">a-line-comment</span>, started with a double semicolon ‘;;’ and extending to the-end of the-line, or <span class="clsColorRed">a-block-comment</span>, enclosed in delimiters ‘(;’…‘;)’.
-    <br>· block-comments can-be-nested.
+    <br>"a-comment can either be <span class="clsColorRed">a-line-comment</span>, started with a double semicolon ‘;;’ and extending to the-end of the-line, or <span class="clsColorRed">a-block-comment</span>, enclosed in delimiters ‘(;’…‘;)’.
+    <br>block-comments can-be-nested."
     <br>[<a href="https://webassembly.github.io/spec/core/text/lexical.html#comments">https://webassembly.github.io/spec/core/text/lexical.html#comments</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmuntTxtCmntdsn"></a></p>
   <p id="idLWasmuntTxtCmntnam">name::
@@ -375,8 +375,8 @@
     </h3>
   <p id="idLWasmsuntTxtStrgdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· strings denote sequences of bytes that can-represent both textual and binary data.
-    <br>· they are-enclosed in quotation-marks and may-contain any character other than ASCII-control-characters, quotation-marks (‘"’), or backslash (‘∖’), except when expressed with an-escape-sequence.
+    <br>"strings denote sequences of bytes that can-represent both textual and binary data.
+    <br>they are-enclosed in quotation-marks and may-contain any character other than ASCII-control-characters, quotation-marks (‘"’), or backslash (‘∖’), except when expressed with an-escape-sequence."
     <br>[<a href="https://webassembly.github.io/spec/core/text/values.html#strings">https://webassembly.github.io/spec/core/text/values.html#strings</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmsuntTxtStrgdsn"></a></p>
   <p id="idLWasmsuntTxtStrgnam">name::
@@ -472,11 +472,11 @@
     </h4>
   <p id="idLWasmsuntVltpBnrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· value-types are-encoded by a single byte.
+    <br>"value-types are-encoded by a single byte.
     <br>- valtype ::= 0x7F ⇒ i32
     <br> &nbsp; | 0x7E ⇒ i64
     <br> &nbsp; | 0x7D ⇒ f32
-    <br> &nbsp; | 0x7C ⇒ f64
+    <br> &nbsp; | 0x7C ⇒ f64"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/types.html#binary-valtype">https://webassembly.github.io/spec/core/binary/types.html#binary-valtype</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmsuntVltpBnrdsn"></a></p>
   <p id="idLWasmsuntVltpBnrnam">name::
@@ -489,10 +489,10 @@
     </h4>
   <p id="idLWasmsuntVltpTxtdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· valtype ::= ‘i32’ ⇒ i32
+    <br>"valtype ::= ‘i32’ ⇒ i32
     <br> &nbsp; | ‘i64’ ⇒ i64
     <br> &nbsp; | ‘f32’ ⇒ f32
-    <br> &nbsp; | ‘f64’ ⇒ f64
+    <br> &nbsp; | ‘f64’ ⇒ f64"
     <br>[<a href="https://webassembly.github.io/spec/core/text/types.html#value-types">https://webassembly.github.io/spec/core/text/types.html#value-types</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmsuntVltpTxtdsn"></a></p>
   <p id="idLWasmsuntVltpTxtnam">name::
@@ -592,8 +592,8 @@
     </h3>
   <p id="idLWasmsuntItgrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· different classes of integers with different value ranges are distinguished by their bit-width-N and by whether they are unsigned or signed.
-    <br>· the main integer types occurring in this specification are u32, u64, s32, s64, i8, i16, i32, i64. However, other sizes occur as auxiliary constructions, e.g., in the definition of floating-point numbers.
+    <br>"different classes of integers with different value ranges are distinguished by their bit-width-N and by whether they are unsigned or signed.
+    <br>the main integer types occurring in this specification are u32, u64, s32, s64, i8, i16, i32, i64. However, other sizes occur as auxiliary constructions, e.g., in the definition of floating-point numbers."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/values.html#integers">https://webassembly.github.io/spec/core/syntax/values.html#integers</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmsuntItgrdsn"></a></p>
   <p id="idLWasmsuntItgrnam">name::
@@ -675,9 +675,9 @@
     </h4>
   <p id="idLWasmsuntLmtBnrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· limits are-encoded with a preceding flag indicating whether a-maximum is present.
+    <br>"limits are-encoded with a preceding flag indicating whether a-maximum is present.
     <br>limits ::= 0x00  n:u32 ⇒ {min n,max ϵ}
-    <br> &nbsp; | 0x01  n:u32  m:u32 ⇒ {min n,max m}
+    <br> &nbsp; | 0x01  n:u32  m:u32 ⇒ {min n,max m}"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/types.html#limits">https://webassembly.github.io/spec/core/binary/types.html#limits</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmsuntLmtBnrdsn"></a></p>
   <p id="idLWasmsuntLmtBnrnam">name::
@@ -701,8 +701,8 @@
     </h3>
   <p id="idLWasmsuntRsltdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· result is a sequence of values which is the-output of executing instructions or blocks.
-    <br>· in current version, at most one value is-allowed.
+    <br>"result is a sequence of values which is the-output of executing instructions or blocks.
+    <br>in current version, at most one value is-allowed."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/types.html#result-types">https://webassembly.github.io/spec/core/syntax/types.html#result-types</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmsuntRsltdsn"></a></p>
   <p id="idLWasmsuntRsltnam">name::
@@ -746,9 +746,9 @@
     </h3>
   <p id="idLWasmfcnrnvldsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-return-value of a-function is just the final value left on the-stack.
-    <br>· the-WebAssembly validation-rules ensure the-stack matches exactly: if you declare a (result f32), then the-stack must contain exactly one f32 at the-end.
-    <br>· If there is no result-type, the-stack must-be-empty.
+    <br>"the-return-value of a-function is just the final value left on the-stack.
+    <br>the-WebAssembly validation-rules ensure the-stack matches exactly: if you declare a (result f32), then the-stack must contain exactly one f32 at the-end.
+    <br>If there is no result-type, the-stack must-be-empty."
     <br>[https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format]
     <a class="clsHide" href="#idLWasmfcnrnvldsn"></a></p>
   <p id="idLWasmfcnrnvlnam">name::
@@ -764,12 +764,12 @@
     </h3>
   <p id="idLWasmfcnsgtrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· function-types classify the-signature of functions, mapping a-vector of parameters to a-vector of results, written as follows.
+    <br>"function-types classify the-signature of functions, mapping a-vector of parameters to a-vector of results, written as follows.
     <br>- functype ::= [vec(valtype)] → [vec(valtype)]
-    <br>· note: in the current version of WebAssembly, the-length of the-result-type-vector of a valid function-type may-be at most 1. This restriction may-be-removed in future versions.
+    <br>note: in the current version of WebAssembly, the-length of the-result-type-vector of a valid function-type may-be at most 1. This restriction may-be-removed in future versions."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/types.html#syntax-functype">https://webassembly.github.io/spec/core/syntax/types.html#syntax-functype</a> {1-0.2018-04-05}]
     <br>===
-    <br>· function-type is a generic signature that maps a-vector of parmeters to a-vector of results[a] which[a] in the current version is at most 1.
+    <br>"function-type is a generic signature that maps a-vector of parmeters to a-vector of results[a] which[a] in the current version is at most 1."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/types.html#syntax-functype">https://webassembly.github.io/spec/core/syntax/types.html#syntax-functype</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmfcnsgtrdsn"></a></p>
   <p id="idLWasmfcnsgtrnam">name::
@@ -811,8 +811,8 @@
     </h4>
   <p id="idLWasmfcnsgtrBnrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· function-types are-encoded by the-byte 0x60 followed by the respective vectors of parameter and result-types.
-    <br>- functype ::= 0x60  t∗1:vec(valtype)  t∗2:vec(valtype)⇒[t∗1]→[t∗2]
+    <br>"function-types are-encoded by the-byte 0x60 followed by the respective vectors of parameter and result-types.
+    <br>- functype ::= 0x60  t∗1:vec(valtype)  t∗2:vec(valtype)⇒[t∗1]→[t∗2]"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/types.html#function-types">https://webassembly.github.io/spec/core/binary/types.html#function-types</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmfcnsgtrBnrdsn"></a></p>
   <p id="idLWasmfcnsgtrBnrnam">name::
@@ -862,8 +862,8 @@
     </h3>
   <p id="idLWasmfcnidxspcdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-index-space for functions, tables, memories and globals includes respective imports declared in the same module.
-    <br>· the-indices of these imports precede the-indices of other definitions in the same index-space.
+    <br>"the-index-space for functions, tables, memories and globals includes respective imports declared in the same module.
+    <br>the-indices of these imports precede the-indices of other definitions in the same index-space."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#indices">https://webassembly.github.io/spec/core/syntax/modules.html#indices</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmfcnidxspcdsn"></a></p>
   <p id="idLWasmfcnidxspcnam">name::
@@ -880,7 +880,7 @@
     <br>× Mcsh-creation: {2026-10-04}
     <br>· when a-function is-called, it starts with an empty <a class="clsPreview" href="#idLWasmalgmchnstk">stack</a> which is gradually filled-up and emptied as the body’s instructions are-executed.
     <br>===
-    <br>· Invocation may fail with an error if the arguments do not fit the function type.
+    <br>"Invocation may fail with an error if the arguments do not fit the function type."
     <br>[<a href="https://webassembly.github.io/spec/core/exec/modules.html#invocation">https://webassembly.github.io/spec/core/exec/modules.html#invocation</a>]
     <a class="clsHide" href="#idLWasmfcncalldsn"></a></p>
   <p id="idLWasmfcncallnam">name::
@@ -896,11 +896,11 @@
     </h3>
   <p id="idLWasmfcnStrtdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· modules can-define a-start-function that is automatically executed.
+    <br>"modules can-define a-start-function that is automatically executed."
     <br>[<a href="https://webassembly.github.io/spec/core/intro/overview.html#concepts">https://webassembly.github.io/spec/core/intro/overview.html#concepts</a> {1-0.2018-03-22}]
     <br>===
-    <br>· the-start-component of a-module optionally declares the-function-index of a-start-function that is automatically invoked when the-module is-instantiated, after tables and memories have-been-initialized.
-    <br>- start ::= {func funcidx}
+    <br>"the-start-component of a-module optionally declares the-function-index of a-start-function that is automatically invoked when the-module is-instantiated, after tables and memories have-been-initialized.
+    <br>- start ::= {func funcidx}"
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#start-function">https://webassembly.github.io/spec/core/syntax/modules.html#start-function</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmfcnStrtdsn"></a></p>
   <p id="idLWasmfcnStrtnam">name::
@@ -914,10 +914,10 @@
     </h4>
   <p id="idLWasmfcnStrtBnrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-start-section has the-id 8.
-    <br>· it decodes into an optional start-function that represents the-start-component of a-module.
+    <br>"the-start-section has the-id 8.
+    <br>it decodes into an optional start-function that represents the-start-component of a-module.
     <br>- startsec ::= st?:section8(start) ⇒st?
-    <br>- start ::= x:funcidx ⇒ {func x}
+    <br>- start ::= x:funcidx ⇒ {func x}"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/modules.html#start-section">https://webassembly.github.io/spec/core/binary/modules.html#start-section</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmfcnStrtBnrdsn"></a></p>
   <p id="idLWasmfcnStrtBnrnam">name::
@@ -930,9 +930,9 @@
     </h4>
   <p id="idLWasmfcnStrtTxtdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· a-start-function is-defined in terms of its index.
+    <br>"a-start-function is-defined in terms of its index.
     <br>- startI ::= ‘(’ ‘start’  x:funcidxI ‘)’ ⇒ {func x}
-    <br>· note: at most one start-function may-occur in a-module, which is-ensured by a suitable side condition on the-module-grammar.
+    <br>note: at most one start-function may-occur in a-module, which is-ensured by a suitable side condition on the-module-grammar."
     <br>[<a href="https://webassembly.github.io/spec/core/text/modules.html#start-function">https://webassembly.github.io/spec/core/text/modules.html#start-function</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmfcnStrtTxtdsn"></a></p>
   <p id="idLWasmfcnStrtTxtnam">name::
@@ -1092,10 +1092,10 @@
     </h5>
   <p id="idLWasmglbldlrnBnrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· Global types are encoded by their value type and a flag for their mutability.
+    <br>"Global types are encoded by their value type and a flag for their mutability.
     <br>- globaltype ::= t:valtype  m:mut ⇒ m t
     <br>- mut ::= 0x00 ⇒ const
-    <br> &nbsp; | 0x01 ⇒ var
+    <br> &nbsp; | 0x01 ⇒ var"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/types.html#global-types">https://webassembly.github.io/spec/core/binary/types.html#global-types</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmglbldlrnBnrdsn"></a></p>
   <p id="idLWasmglbldlrnBnrnam">name::
@@ -1127,7 +1127,7 @@
     </h4>
   <p id="idLWasmglblidxspcdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-global-index starts with any imported-globals and continues incrementing with any globals defined in <a class="clsPreview" href="#idLWasmscnGlbl">the-global-section</a>.
+    <br>"the-global-index starts with any imported-globals and continues incrementing with any globals defined in <a class="clsPreview" href="#idLWasmscnGlbl">the-global-section</a>."
     <br>[<a href="https://rsms.me/wasm-intro">https://rsms.me/wasm-intro</a>]
     <a class="clsHide" href="#idLWasmglblidxspcdsn"></a></p>
   <p id="idLWasmglblidxspcnam">name::
@@ -1162,11 +1162,11 @@
     <br>× Mcsh-creation: {2026-10-04}
     <br>· locals are <a class="clsPreview" href="#idLWasmsuntVar">the-variables</a> of <a class="clsPreview" href="#idLWasmfcn">functions</a>, parameters AND body variables.
     <br>===
-    <br>· locals are like variables in many higher-level-programming-languages: we can-name them, store values to them and load values from them.
-    <br>· locals are-named using function-local integer index.
-    <br>· when defining a-function-body, we can-declare any number of locals for the function's code.
-    <br>· parameters to a-function are also locals and the “name” index of locals start at 0 with the first function parameter and continue incrementing with each additional parameter and eventually with each listed local of the-function-body.
-    <br>· locals are always initialized to zero (all their bits are 0.)
+    <br>"locals are like variables in many higher-level-programming-languages: we can-name them, store values to them and load values from them.
+    <br>locals are-named using function-local integer index.
+    <br>when defining a-function-body, we can-declare any number of locals for the function's code.
+    <br>parameters to a-function are also locals and the “name” index of locals start at 0 with the first function parameter and continue incrementing with each additional parameter and eventually with each listed local of the-function-body.
+    <br>locals are always initialized to zero (all their bits are 0.)"
     <br>[<a href="https://rsms.me/wasm-intro">https://rsms.me/wasm-intro</a>]
     <a class="clsHide" href="#idLWasmsuntVarLcldsn"></a></p>
   <p id="idLWasmsuntVarLclnam">name::
@@ -1193,7 +1193,7 @@
     </h4>
   <p id="idLWasmsuntVarLclidxdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-index-space for locals is only accessible inside a-function and includes the-parameters and local-variables of that function, which precede the other locals.
+    <br>"the-index-space for locals is only accessible inside a-function and includes the-parameters and local-variables of that function, which precede the other locals."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#indices">https://webassembly.github.io/spec/core/syntax/modules.html#indices</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmsuntVarLclidxdsn"></a></p>
   <p id="idLWasmsuntVarLclidxnam">name::
@@ -1215,10 +1215,10 @@
     <br>This feature bridges the gap between low-level, untrusted linear memory and high-level opaque handles/references at the cost of a bounds-checked table indirection.
     <br>[<a href="https://webassembly.org/docs/semantics/#table">https://webassembly.org/docs/semantics/#table</a>]
     <br>===
-    <br>· tables are basically resizable arrays of references that can-be-accessed by index from WebAssembly-code.
+    <br>"tables are basically resizable arrays of references that can-be-accessed by index from WebAssembly-code."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format">https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format</a>]
     <br>===
-    <br>· tables are mechanisms for mapping opaque values which can-not-be-represented in nor directly accessed by WebAssembly, like for instance a-JavaScript-object or an-operating-system-file-handle.
+    <br>"tables are mechanisms for mapping opaque values which can-not-be-represented in nor directly accessed by WebAssembly, like for instance a-JavaScript-object or an-operating-system-file-handle."
     <br>[<a href="https://rsms.me/wasm-intro">https://rsms.me/wasm-intro</a>]
     <a class="clsHide" href="#idLWasmsuntTbldsn"></a></p>
   <p id="idLWasmsuntTblnam">name::
@@ -1274,9 +1274,9 @@
     </h4>
   <p id="idLWasmsuntTbldlrnBnrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· Table types are encoded with their limits and a constant byte indicating their element type.
+    <br>"Table types are encoded with their limits and a constant byte indicating their element type.
     <br>- tabletype ::= et:elemtype  lim:limits ⇒ lim et
-    <br>- elemtype ::= 0x70 ⇒ anyfunc
+    <br>- elemtype ::= 0x70 ⇒ anyfunc"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/types.html#table-types">https://webassembly.github.io/spec/core/binary/types.html#table-types</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmsuntTbldlrnBnrdsn"></a></p>
   <p id="idLWasmsuntTbldlrnBnrnam">name::
@@ -1302,8 +1302,8 @@
     </h3>
   <p id="idLWasmsuntTblidxspcdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-index-space for functions, tables, memories and globals includes respective imports declared in the same module.
-    <br>· the-indices of these imports precede the-indices of other definitions in the same index-space.
+    <br>"the-index-space for functions, tables, memories and globals includes respective imports declared in the same module.
+    <br>the-indices of these imports precede the-indices of other definitions in the same index-space."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#indices">https://webassembly.github.io/spec/core/syntax/modules.html#indices</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmsuntTblidxspcdsn"></a></p>
   <p id="idLWasmsuntTblidxspcnam">name::
@@ -1368,7 +1368,7 @@
     </h2>
   <p id="idLWasmsuntMmrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· a-memory is a-vector of raw uninterpreted bytes.
+    <br>"a-memory is a-vector of raw uninterpreted bytes."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#memories">https://webassembly.github.io/spec/core/syntax/modules.html#memories</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmsuntMmrdsn"></a></p>
   <p id="idLWasmsuntMmrnam">name::
@@ -1421,8 +1421,8 @@
     </h4>
   <p id="idLWasmsuntMmrBnrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· Memory types are encoded with their <a class="clsPreview" href="#idLWasmsuntLmtBnr">limits</a>.
-    <br>- memtype ::= lim:limits ⇒ lim
+    <br>"Memory types are encoded with their <a class="clsPreview" href="#idLWasmsuntLmtBnr">limits</a>.
+    <br>- memtype ::= lim:limits ⇒ lim"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/types.html#memory-types">https://webassembly.github.io/spec/core/binary/types.html#memory-types</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmsuntMmrBnrdsn"></a></p>
   <p id="idLWasmsuntMmrBnrnam">name::
@@ -1447,7 +1447,7 @@
     </h3>
   <p id="idLWasmsuntMmrpagedsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· pages in WebAssembly are 64-KiB, and are the-units used in linear-memory size-declarations and size-operations.
+    <br>"pages in WebAssembly are 64-KiB, and are the-units used in linear-memory size-declarations and size-operations."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#pages">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#pages</a>]
     <a class="clsHide" href="#idLWasmsuntMmrpagedsn"></a></p>
   <p id="idLWasmsuntMmrpagenam">name::
@@ -1462,8 +1462,8 @@
     </h3>
   <p id="idLWasmsuntMmridxspcdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-index-space for functions, tables, memories and globals includes respective imports declared in the same module.
-    <br>· the-indices of these imports precede the-indices of other definitions in the same index-space.
+    <br>"the-index-space for functions, tables, memories and globals includes respective imports declared in the same module.
+    <br>the-indices of these imports precede the-indices of other definitions in the same index-space."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#indices">https://webassembly.github.io/spec/core/syntax/modules.html#indices</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmsuntMmridxspcdsn"></a></p>
   <p id="idLWasmsuntMmridxspcnam">name::
@@ -1512,15 +1512,15 @@
     </h3>
   <p id="idLWasmsuntNmdidxdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· definitions are-referenced with zero-based indices.
-    <br>· each class of definition has its own index-space, as distinguished by the following classes.
+    <br>"definitions are-referenced with zero-based indices.
+    <br>each class of definition has its own index-space, as distinguished by the following classes.
     <br>- typeidx ::= u32
     <br>- funcidx ::= u32
     <br>- tableidx ::= u32
     <br>- memidx ::= u32
     <br>- globalidx ::= u32
     <br>- localidx ::= u32
-    <br>- labelidx ::= u32
+    <br>- labelidx ::= u32"
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#syntax-index">https://webassembly.github.io/spec/core/syntax/modules.html#syntax-index</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmsuntNmdidxdsn"></a></p>
   <p id="idLWasmsuntNmdidxnam">name::
@@ -1533,14 +1533,14 @@
     </h3>
   <p id="idLWasmsuntNmdidfrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· indices can-be-given in both numeric and symbolic form.
-    <br>· symbolic-identifiers that stand in-lieu-of indices start with ‘$’, followed by any sequence of printable-ASCII-characters that does-not-contain a-space, quotation-mark, comma, semicolon, or bracket.
+    <br>"indices can-be-given in both numeric and symbolic form.
+    <br>symbolic-identifiers that stand in-lieu-of indices start with ‘$’, followed by any sequence of printable-ASCII-characters that does-not-contain a-space, quotation-mark, comma, semicolon, or bracket.
     <br>- <span id="idLWasmtxtid">id ::= ‘$’ idchar+</span>
     <br>- <span id="idLWasmtxtidchar">idchar ::= ‘0’  |  …  |  ‘9’
     <br> &nbsp; | ‘A’  |  …  |  ‘Z’
     <br> &nbsp; | ‘a’  |  …  |  ‘z’
     <br> &nbsp; | ‘!’  |  ‘#’  |  ‘$’  |  ‘%’  |  ‘&’  |  ‘′’  |  ‘∗’  |  ‘+’  |  <br> &nbsp; | ‘−’  |  ‘.’  |  ‘/’
-    <br> &nbsp; | ‘:’  |  ‘&lt;’  |  ‘=’  |  ‘>’  |  ‘?’  |  ‘@’  |  ‘∖’  |  ‘  ^’  |  ‘_’  |  ‘`’  |  ‘|’  |  ‘~’</span>
+    <br> &nbsp; | ‘:’  |  ‘&lt;’  |  ‘=’  |  ‘>’  |  ‘?’  |  ‘@’  |  ‘∖’  |  ‘  ^’  |  ‘_’  |  ‘`’  |  ‘|’  |  ‘~’</span>"
     <br>[<a href="https://webassembly.github.io/spec/core/text/values.html#text-idchar">https://webassembly.github.io/spec/core/text/values.html#text-idchar</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmsuntNmdidfrdsn"></a></p>
   <p id="idLWasmsuntNmdidfrnam">name::
@@ -1816,8 +1816,8 @@
     </h2>
   <p id="idLWasmstctrapdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· under some conditions, certain instructions may-produce a-trap, which immediately aborts execution.
-    <br>· traps cannot-be-handled by WebAssembly-code, but are-reported to the-outside-environment, where they typically can-be-caught.
+    <br>"under some conditions, certain instructions may-produce a-trap, which immediately aborts execution.
+    <br>traps cannot-be-handled by WebAssembly-code, but are-reported to the-outside-environment, where they typically can-be-caught."
     <br>[<a href="https://webassembly.github.io/spec/core/_download/WebAssembly.pdf">https://webassembly.github.io/spec/core/_download/WebAssembly.pdf</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmstctrapdsn"></a></p>
   <p id="idLWasmstctrapnam">name::
@@ -1903,10 +1903,10 @@
     </h3>
   <p id="idLWasmstcClfwStrddsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the block, loop and if instructions are structured-instructions.
-    <br>· they bracket nested sequences of instructions, called blocks, terminated with, or separated by, end or else pseudo-instructions.
-    <br>· as the-grammar prescribes, they must-be-well-nested.
-    <br>· a-structured-instruction can-produce a-value as described by the annotated result-type.
+    <br>"the block, loop and if instructions are structured-instructions.
+    <br>they bracket nested sequences of instructions, called blocks, terminated with, or separated by, end or else pseudo-instructions.
+    <br>as the-grammar prescribes, they must-be-well-nested.
+    <br>a-structured-instruction can-produce a-value as described by the annotated result-type."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/instructions.html#control-instructions">https://webassembly.github.io/spec/core/syntax/instructions.html#control-instructions</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmstcClfwStrddsn"></a></p>
   <p id="idLWasmstcClfwStrdnam">name::
@@ -1923,14 +1923,14 @@
     </h4>
   <p id="idLWasmstcClfwStrdlbldsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· each structured-control-instruction introduces an implicit label.
-    <br>· labels are targets for branch-instructions that reference them with label indices.
-    <br>· unlike with other index-spaces, indexing of labels is relative by nesting depth, that is, label 0 refers to the innermost structured-control-instruction enclosing the referring branch-instruction, while increasing indices refer to those farther out.
-    <br>· consequently, labels can only be-referenced from within the associated structured-control-instruction.
-    <br>· this also implies that branches can only be-directed outwards, “breaking” from the-block of the-control-construct they target.
-    <br>· the exact effect depends on that control-construct.
-    <br>· in case of block or if it is a forward jump, resuming execution after the matching end.
-    <br>· in case of loop it is a backward jump to the-beginning of the-loop.
+    <br>"each structured-control-instruction introduces an implicit label.
+    <br>labels are targets for branch-instructions that reference them with label indices.
+    <br>unlike with other index-spaces, indexing of labels is relative by nesting depth, that is, label 0 refers to the innermost structured-control-instruction enclosing the referring branch-instruction, while increasing indices refer to those farther out.
+    <br>consequently, labels can only be-referenced from within the associated structured-control-instruction.
+    <br>this also implies that branches can only be-directed outwards, “breaking” from the-block of the-control-construct they target.
+    <br>the exact effect depends on that control-construct.
+    <br>in case of block or if it is a forward jump, resuming execution after the matching end.
+    <br>in case of loop it is a backward jump to the-beginning of the-loop."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/instructions.html#control-instructions">https://webassembly.github.io/spec/core/syntax/instructions.html#control-instructions</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmstcClfwStrdlbldsn"></a></p>
   <p id="idLWasmstcClfwStrdlblnam">name::
@@ -2092,8 +2092,8 @@
     </h3>
   <p id="idLWasmstcClfwEnddsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· marks the end of a block, loop, if, or function.
-    <br>· Blocks are composed of matched pairs of block … end instructions, loops with matched pairs of loop … end instructions, and ifs with either if … end or if … else … end sequences. For each of these constructs the instructions in the ellipsis are said to be enclosed in the construct.
+    <br>"marks the end of a block, loop, if, or function.
+    <br>Blocks are composed of matched pairs of block … end instructions, loops with matched pairs of loop … end instructions, and ifs with either if … end or if … else … end sequences. For each of these constructs the instructions in the ellipsis are said to be enclosed in the construct."
     <br>[https://webassembly.org/docs/semantics/]
     <a class="clsHide" href="#idLWasmstcClfwEnddsn"></a></p>
   <p id="idLWasmstcClfwEndnam">name::
@@ -2281,11 +2281,11 @@
     </h2>
   <p id="idLWasmstcClfwNdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· instructions manipulate values on an implicit operand-stack and fall into two main categories.
-    <br>· simple-instructions perform basic operations on data.  <br>· they pop arguments from the-operand-stack and push results back to it.
-    <br>· control-instructions alter control-flow.
-    <br>· control-flow is structured, meaning it is-expressed with well-nested constructs such as blocks, loops, and conditionals.
-    <br>· branches can only target such constructs.
+    <br>"instructions manipulate values on an implicit operand-stack and fall into two main categories.
+    <br>simple-instructions perform basic operations on data.  <br>· they pop arguments from the-operand-stack and push results back to it.
+    <br>control-instructions alter control-flow.
+    <br>control-flow is structured, meaning it is-expressed with well-nested constructs such as blocks, loops, and conditionals.
+    <br>branches can only target such constructs."
     <br>[<a href="https://webassembly.github.io/spec/core/_download/WebAssembly.pdf">https://webassembly.github.io/spec/core/_download/WebAssembly.pdf</a>]
     <a class="clsHide" href="#idLWasmstcClfwNdsn"></a></p>
   <p id="idLWasmstcClfwNnam">name::
@@ -2335,7 +2335,7 @@
     </h3>
   <p id="idLWasmstcPrmcDrpdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-drop-operator simply throws away a single operand.
+    <br>"the-drop-operator simply throws away a single operand."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/instructions.html#parametric-instructions">https://webassembly.github.io/spec/core/syntax/instructions.html#parametric-instructions</a> {1-0.2018-03-22}]
     <br>===
     <br>· binary-format: 0x1A
@@ -2400,8 +2400,8 @@
     </h3>
   <p id="idLWasmstcGrwmmrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-grow_memory-instruction grows memory by a given delta and returns the previous size, or −1 if enough memory cannot-be-allocated.
-    <br>· operate in units of <a class="clsPreview" href="#idLWasmsuntMmrpage">page</a> size.
+    <br>"the-grow_memory-instruction grows memory by a given delta and returns the previous size, or −1 if enough memory cannot-be-allocated.
+    <br>operate in units of <a class="clsPreview" href="#idLWasmsuntMmrpage">page</a> size."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/instructions.html#memory-instructions">https://webassembly.github.io/spec/core/syntax/instructions.html#memory-instructions</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmstcGrwmmrdsn"></a></p>
   <p id="idLWasmstcGrwmmrnam">name::
@@ -2495,14 +2495,14 @@
     <br>× Mcsh-creation: {2026-10-04}
     <br>· loads <a class="clsPreview" href="#idLWasmsuntMmr">memory's</a> bytes on <a class="clsPreview" href="#idLWasmalgmchnstk">the-stack</a>.
     <br>===
-    <br>· memory is-accessed with load and store instructions for the different <a class="clsPreview" href="#idLWasmsuntValType">value-types</a>.
-    <br>· they all take <a class="clsPreview" href="#idLWasmstcMmrarg">a-memory-immediate-memarg</a> that contains an address-offset and an-alignment-hint (in base 2 logarithmic representation).
-    <br>· integer loads and stores can optionally specify a storage size that is smaller than the bit width of the respective value-type.
-    <br>· in the-case of loads, a-sign-extension-mode-sx-(u|s) is then required to select appropriate behavior.
-    <br>· the-static-address offset is added to the-dynamic-address operand, yielding a 33-bit effective-address that is the zero-based index at which the-memory is-accessed.
-    <br>· all values are read and written in little-endian-byte-order.
-    <br>· a-trap results if any of the accessed memory bytes lies outside the address range implied by the memory's current size.
-    <br>· note: future version of WebAssembly might-provide memory-instructions with 64-bit address ranges.
+    <br>"memory is-accessed with load and store instructions for the different <a class="clsPreview" href="#idLWasmsuntValType">value-types</a>.
+    <br>they all take <a class="clsPreview" href="#idLWasmstcMmrarg">a-memory-immediate-memarg</a> that contains an address-offset and an-alignment-hint (in base 2 logarithmic representation).
+    <br>integer loads and stores can optionally specify a storage size that is smaller than the bit width of the respective value-type.
+    <br>in the-case of loads, a-sign-extension-mode-sx-(u|s) is then required to select appropriate behavior.
+    <br>the-static-address offset is added to the-dynamic-address operand, yielding a 33-bit effective-address that is the zero-based index at which the-memory is-accessed.
+    <br>all values are read and written in little-endian-byte-order.
+    <br>a-trap results if any of the accessed memory bytes lies outside the address range implied by the memory's current size.
+    <br>note: future version of WebAssembly might-provide memory-instructions with 64-bit address ranges."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/instructions.html#memory-instructions">https://webassembly.github.io/spec/core/syntax/instructions.html#memory-instructions</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmstcLoaddsn"></a></p>
   <p id="idLWasmstcLoadnam">name::
@@ -2746,7 +2746,7 @@
     <br>· a-ternary-operator with two operands, which have the same type as each other, plus a-boolean (i32) condition.
     <br>· it returns the first operand if the-condition operand is non-zero, or the-second otherwise.
     <br>===
-    <br>· the-select-operator selects one of its first two operands based on whether its third operand is zero or not.
+    <br>"the-select-operator selects one of its first two operands based on whether its third operand is zero or not."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/instructions.html#parametric-instructions">https://webassembly.github.io/spec/core/syntax/instructions.html#parametric-instructions</a> {1-0.2018-03-22}]
     <br>===
     <br>· binary-format: 0x1B
@@ -3164,7 +3164,7 @@
     </h2>
   <p id="idLWasmstcPrmcdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· instructions in this group can-operate on operands of any value-type.
+    <br>"instructions in this group can-operate on operands of any value-type."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/instructions.html#parametric-instructions">https://webassembly.github.io/spec/core/syntax/instructions.html#parametric-instructions</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmstcPrmcdsn"></a></p>
   <p id="idLWasmstcPrmcnam">name::
@@ -3238,7 +3238,7 @@
     </h3>
   <p id="idLWasmstcMmrargdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· memarg ::= {offset u32, align u32}
+    <br>"memarg ::= {offset u32, align u32}"
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/instructions.html#memory-instructions">https://webassembly.github.io/spec/core/syntax/instructions.html#memory-instructions</a> {1-0.2018-03-22}]
     <br>===
     <br>* current_memory,
@@ -3258,7 +3258,7 @@
     </h2>
   <p id="idLWasmstcExrndsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· expression is a sequence of instructions terminated by an-end-marker.
+    <br>"expression is a sequence of instructions terminated by an-end-marker."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/instructions.html#expressions">https://webassembly.github.io/spec/core/syntax/instructions.html#expressions</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmstcExrndsn"></a></p>
   <p id="idLWasmstcExrnnam">name::
@@ -3273,8 +3273,8 @@
     </h3>
   <p id="idLWasmstcExrnBnrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· expressions are-encoded by their instruction sequence terminated with an explicit 0x0B opcode for end.
-    <br>- expr ::= (in:instr)∗  0x0B ⇒ in∗ end
+    <br>"expressions are-encoded by their instruction sequence terminated with an explicit 0x0B opcode for end.
+    <br>- expr ::= (in:instr)∗  0x0B ⇒ in∗ end"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/instructions.html#expressions">https://webassembly.github.io/spec/core/binary/instructions.html#expressions</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmstcExrnBnrdsn"></a></p>
   <p id="idLWasmstcExrnBnrnam">name::
@@ -3332,15 +3332,15 @@
     </h2>
   <p id="idLWasmstcExptdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· <a class="clsPreview" href="#idLWasmscnExpt">the-exports-component</a> of a-module defines a-set of exports that become accessible to the-host-environment once the-module has-been-instantiated.
+    <br>"<a class="clsPreview" href="#idLWasmscnExpt">the-exports-component</a> of a-module defines a-set of exports that become accessible to the-host-environment once the-module has-been-instantiated.
     <br><code>- export ::= {name name,desc exportdesc}
     <br>- exportdesc ::= func funcidx
     <br> &nbsp; | table tableidx
     <br> &nbsp; | mem memidx
     <br> &nbsp; | global globalidx</code>
-    <br>· each export is-labeled by a unique name.
-    <br>· exportable definitions are functions, tables, memories, and globals, which are-referenced through a respective descriptor.
-    <br>· note: in the current version of WebAssembly, only immutable globals may-be-exported.
+    <br>each export is-labeled by a unique name.
+    <br>exportable definitions are functions, tables, memories, and globals, which are-referenced through a respective descriptor.
+    <br>note: in the current version of WebAssembly, only immutable globals may-be-exported."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#exports">https://webassembly.github.io/spec/core/syntax/modules.html#exports</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmstcExptdsn"></a></p>
   <p id="idLWasmstcExptnam">name::
@@ -3505,8 +3505,8 @@
     </h2>
   <p id="idLWasmscnBnrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· <a class="clsPreview" href="#idLWasmmdl">a-module</a> consists of <a class="clsPreview" href="#idLWasmmdlBnrhdr">a-header</a> and a sequence of sections.
-    <br>· a-section consists of a varuint7 opcode followed by a byte-array payload.
+    <br>"<a class="clsPreview" href="#idLWasmmdl">a-module</a> consists of <a class="clsPreview" href="#idLWasmmdlBnrhdr">a-header</a> and a sequence of sections.
+    <br>a-section consists of a varuint7 opcode followed by a byte-array payload."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#module-contents">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#module-contents</a>]
     <a class="clsHide" href="#idLWasmscnBnrdsn"></a></p>
   <p id="idLWasmscnBnrnam">name::
@@ -3535,10 +3535,10 @@
     </h3>
   <p id="idLWasmscnBnrsizedsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· each section consists of
+    <br>"each section consists of
     <br>- a one-byte section-id,
     <br>- the-u32-size of the-contents, in bytes,
-    <br>- the actual contents, whose structure is depended on the section-id.
+    <br>- the actual contents, whose structure is depended on the section-id."
     <br>[<a href="https://webassembly.github.io/spec/core/binary/modules.html#sections">https://webassembly.github.io/spec/core/binary/modules.html#sections</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmscnBnrsizedsn"></a></p>
   <p id="idLWasmscnBnrsizenam">name::
@@ -3551,10 +3551,10 @@
     </h3>
   <p id="idLWasmscnBnrcntdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· each section consists of
+    <br>"each section consists of
     <br>- a one-byte section-id,
     <br>- the-u32-size of the-contents, in bytes,
-    <br>- the actual contents, whose structure is depended on the section-id.
+    <br>- the actual contents, whose structure is depended on the section-id."
     <br>[<a href="https://webassembly.github.io/spec/core/binary/modules.html#sections">https://webassembly.github.io/spec/core/binary/modules.html#sections</a> {1-0.2018-03-22}]
     <a class="clsHide" href="#idLWasmscnBnrcntdsn"></a></p>
   <p id="idLWasmscnBnrcntnam">name::
@@ -3633,10 +3633,10 @@
     <br>× Mcsh-creation: {2026-10-04}
     <br>· for now, the-type-section contains <a class="clsPreview" href="#idLWasmfcnsgtr">function-types-gtr</a>.
     <br>===
-    <br>· opcode: 0x01.
-    <br>· it consists of a-list of <a class="clsPreview" href="#idLWasmstcType">type-signatures</a>, today of <a class="clsPreview" href="#idLWasmfcnsgtr">function-signatures-gtr</a>.
-    <br>· it includes signatures of imported-functions.
-    <br>· the-position in this list, define the unique index of the-type inside the-module.
+    <br>"opcode: 0x01.
+    <br>it consists of a-list of <a class="clsPreview" href="#idLWasmstcType">type-signatures</a>, today of <a class="clsPreview" href="#idLWasmfcnsgtr">function-signatures-gtr</a>.
+    <br>it includes signatures of imported-functions.
+    <br>the-position in this list, define the unique index of the-type inside the-module."
     <br>[<a href="https://rsms.me/wasm-intro">https://rsms.me/wasm-intro</a>]
     <a class="clsHide" href="#idLWasmscnTypedsn"></a></p>
   <p id="idLWasmscnTypenam">name::
@@ -3728,12 +3728,12 @@
     </h2>
   <p id="idLWasmscnImptdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· opcode: 0x02.
-    <br>· it consists of an-array of <a class="clsPreview" href="#idLWasmstcImprt">imports</a>.
-    <br>· the-import-section declares any external dependencies by listing module name, field name and type for each function, value or data required:
+    <br>"opcode: 0x02.
+    <br>it consists of an-array of <a class="clsPreview" href="#idLWasmstcImprt">imports</a>.
+    <br>the-import-section declares any external dependencies by listing module name, field name and type for each function, value or data required:
     <br><code>("dumb-math", "quadruple", (func_type 1))       // func #0
     <br>("dumb-math", "pi", (global_type i64 immutable))</code>
-    <br>· it's up to <a class="clsPreview" href="#idLWasmtoolRte">the-host-system</a> (e.g. web browser) to resolve these imports and this is how runtime-dynamic linking is made possible in Wasm, and is also the foreign-function interface for interacting with non-Wasm-functions.
+    <br>it's up to <a class="clsPreview" href="#idLWasmtoolRte">the-host-system</a> (e.g. web browser) to resolve these imports and this is how runtime-dynamic linking is made possible in Wasm, and is also the foreign-function interface for interacting with non-Wasm-functions."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#import-section">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#import-section</a>]
     <br>[<a href="https://rsms.me/wasm-intro">https://rsms.me/wasm-intro</a>]
     <a class="clsHide" href="#idLWasmscnImptdsn"></a></p>
@@ -3838,13 +3838,13 @@
     <br>
     <br>· the-body is an instruction sequence that upon termination must-produce a-stack matching the-function-type's result-type.
     <br>
-    <br>· functions are-referenced through function indices, starting with the smallest index not referencing a-function-import.
+    <br>"functions are-referenced through function indices, starting with the smallest index not referencing a-function-import."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#syntax-func">https://webassembly.github.io/spec/core/syntax/modules.html#syntax-func</a> {1-0.2018-04-05}]
     <br>===
-    <br>· opcode: 0x03.
-    <br>· it consists of an-array of function-declarations.
-    <br>· a-function-declaration consists of: an-index in <a class="clsPreview" href="#idLWasmscnType">the-type-section</a> of <a class="clsPreview" href="#idLWasmfcnsgtr">the-signature-of-the-function-gtr</a>.
-    <br>· the-function-declarations directly correspond to elements in <a class="clsPreview" href="#idLWasmscnCode">the-code-section</a> array.
+    <br>"opcode: 0x03.
+    <br>it consists of an-array of function-declarations.
+    <br>a-function-declaration consists of: an-index in <a class="clsPreview" href="#idLWasmscnType">the-type-section</a> of <a class="clsPreview" href="#idLWasmfcnsgtr">the-signature-of-the-function-gtr</a>.
+    <br>the-function-declarations directly correspond to elements in <a class="clsPreview" href="#idLWasmscnCode">the-code-section</a> array."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#function-section">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#function-section</a>]
     <a class="clsHide" href="#idLWasmscnFcndsn"></a></p>
   <p id="idLWasmscnFcnnam">name::
@@ -3907,8 +3907,8 @@
     </h2>
   <p id="idLWasmscnTbldsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· opcode: 0x04.
-    <br>· it consists of an-array of <a class="clsPreview" href="#idLWasmsuntTbldlrn">table-descriptions|definitions</a>.
+    <br>"opcode: 0x04.
+    <br>it consists of an-array of <a class="clsPreview" href="#idLWasmsuntTbldlrn">table-descriptions|definitions</a>."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#table-section">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#table-section</a>]
     <a class="clsHide" href="#idLWasmscnTbldsn"></a></p>
   <p id="idLWasmscnTblnam">name::
@@ -3969,12 +3969,12 @@
     </h2>
   <p id="idLWasmscnLrmrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· opcode: 0x05.
-    <br>· it consists of an-array of <a class="clsPreview" href="#idLWasmsuntMmrdlrn">linear-memory-descriptions</a>.
+    <br>"opcode: 0x05.
+    <br>it consists of an-array of <a class="clsPreview" href="#idLWasmsuntMmrdlrn">linear-memory-descriptions</a>."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#linear-memory-section">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#linear-memory-section</a>]
     <br>===
-    <br>· the-memory-section defines the optional memory of the-module by defining its initial size and optionally how large it is-expected to expand.
-    <br>· <a class="clsPreview" href="#idLWasmscnData">the-data-section</a> can-be-used to initialize the-memory.
+    <br>"the-memory-section defines the optional memory of the-module by defining its initial size and optionally how large it is-expected to expand.
+    <br><a class="clsPreview" href="#idLWasmscnData">the-data-section</a> can-be-used to initialize the-memory."
     <br>[<a href="https://rsms.me/wasm-intro">https://rsms.me/wasm-intro</a>]
     <a class="clsHide" href="#idLWasmscnLrmrdsn"></a></p>
   <p id="idLWasmscnLrmrnam">name::
@@ -4033,8 +4033,8 @@
     </h2>
   <p id="idLWasmscnGlbldsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· Opcode: 0x06.
-    <br>· it consists of an-array of <a class="clsPreview" href="#idLWasmglbldlrn">global-declarations</a>.
+    <br>"Opcode: 0x06.
+    <br>it consists of an-array of <a class="clsPreview" href="#idLWasmglbldlrn">global-declarations</a>."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#global-section">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#global-section</a>]
     <a class="clsHide" href="#idLWasmscnGlbldsn"></a></p>
   <p id="idLWasmscnGlblnam">name::
@@ -4119,16 +4119,16 @@
     </h2>
   <p id="idLWasmscnExptdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· opcode: 0x07.
-    <br>· it consists of an-array of <a class="clsPreview" href="#idLWasmstcExpt">exports</a>.
+    <br>"opcode: 0x07.
+    <br>it consists of an-array of <a class="clsPreview" href="#idLWasmstcExpt">exports</a>."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#export-section">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#export-section</a>]
     <br>===
-    <br>· the-export-section declares any parts of the-module that can-be-accessed by the-host-environment, not-including the special start-function, which we will get to in a just a few sentences.
+    <br>"the-export-section declares any parts of the-module that can-be-accessed by the-host-environment, not-including the special start-function, which we will get to in a just a few sentences.
     <br><code>("half" (func 1))</code>
-    <br>· the-above would-export function-1 as “half”.
-    <br>· if we look at the-function-section above, we can-see that func #1’s type is func_type #1, so the-host-environment will see this as:
+    <br>the-above would-export function-1 as “half”.
+    <br>if we look at the-function-section above, we can-see that func #1’s type is func_type #1, so the-host-environment will see this as:
     <br><code>function half(arg0 :int64) :int64</code>
-    <br>· in addition to functions, modules can also export tables, memory-segments and global-variables to the-outside-world.
+    <br>in addition to functions, modules can also export tables, memory-segments and global-variables to the-outside-world."
     <br>[<a href="https://rsms.me/wasm-intro">https://rsms.me/wasm-intro</a>]
     <a class="clsHide" href="#idLWasmscnExptdsn"></a></p>
   <p id="idLWasmscnExptnam">name::
@@ -4213,17 +4213,17 @@
     </h2>
   <p id="idLWasmscnStrtdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· opcode: 0x08.
-    <br>· it consists of a-varuint32-index into the-function-index-space. This is-used by Instance-Execution.
+    <br>"opcode: 0x08.
+    <br>it consists of a-varuint32-index into the-function-index-space. This is-used by Instance-Execution."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#start-section">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#start-section</a>]
     <br>===
-    <br>· the-start-section has the-id 8.
-    <br>· it decodes into an optional start-function that represents the-start-component of a-module.
+    <br>"the-start-section has the-id 8.
+    <br>it decodes into an optional start-function that represents the-start-component of a-module.
     <br>- startsec ::= st?:section8(start) ⇒st?
-    <br>- start ::= x:funcidx ⇒ {func x}
+    <br>- start ::= x:funcidx ⇒ {func x}"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/modules.html#start-section">https://webassembly.github.io/spec/core/binary/modules.html#start-section</a> {1-0.2018-03-28}]
     <br>===
-    <br>· the-start-section designates a-function-index for a-function to be-called when the-module is loading and is the-mechanism that can-be-used to make a-module an-executable-program, or used to dynamically initialize globals or memory of a-module.
+    <br>"the-start-section designates a-function-index for a-function to be-called when the-module is loading and is the-mechanism that can-be-used to make a-module an-executable-program, or used to dynamically initialize globals or memory of a-module."
     <br>[https://rsms.me/wasm-intro]
     <a class="clsHide" href="#idLWasmscnStrtdsn"></a></p>
   <p id="idLWasmscnStrtnam">name::
@@ -4292,18 +4292,18 @@
     </h2>
   <p id="idLWasmscnElmtdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· opcode: 0x09.
-    <br>· it consists of an-array of table-initializers.
+    <br>"opcode: 0x09.
+    <br>it consists of an-array of table-initializers."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#element-section">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#element-section</a>]
     <br>===
-    <br>· the-element-section allows a-module to initialize the-contents of a-table imported from the-outside or defined in <a class="clsPreview" href="#idLWasmscnTbl">the-table-section</a>.
+    <br>"the-element-section allows a-module to initialize the-contents of a-table imported from the-outside or defined in <a class="clsPreview" href="#idLWasmscnTbl">the-table-section</a>."
     <br>[<a href="https://rsms.me/wasm-intro">https://rsms.me/wasm-intro</a>]
     <br>===
-    <br>· the initial contents of a-table is-uninitialized.
-    <br>· the-elem-component of a-module defines a-vector of element-segments that initialize a-subrange of a-table at a given offset from a static vector of elements.
+    <br>"the initial contents of a-table is-uninitialized.
+    <br>the-elem-component of a-module defines a-vector of element-segments that initialize a-subrange of a-table at a given offset from a static vector of elements.
     <br>- elem::={table tableidx,offset expr,init vec(funcidx)}
-    <br>· the-offset is-given by a constant expression.
-    <br>· note: in the current version of WebAssembly, at most one table is-allowed in a-module. Consequently, the only valid tableidx is 0.
+    <br>the-offset is-given by a constant expression.
+    <br>note: in the current version of WebAssembly, at most one table is-allowed in a-module. Consequently, the only valid tableidx is 0."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#syntax-elem">https://webassembly.github.io/spec/core/syntax/modules.html#syntax-elem</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmscnElmtdsn"></a></p>
   <p id="idLWasmscnElmtnam">name::
@@ -4369,8 +4369,8 @@
     <br>· opcode: 0x0a.
     <br>· it consists of an-array of <a class="clsPreview" href="#idLWasmfcnbody">function-bodies</a>.
     <br>===
-    <br>· the-code-section is probably the-bulk of most WebAssembly-modules as it defines all code for all functions in the-module.
-    <br>· the-function-bodies are-defined in the same order as their respective function-indexes in <a class="clsPreview" href="#idLWasmscnFcn">the-function-section</a>, not including imports of course.
+    <br>"the-code-section is probably the-bulk of most WebAssembly-modules as it defines all code for all functions in the-module.
+    <br>the-function-bodies are-defined in the same order as their respective function-indexes in <a class="clsPreview" href="#idLWasmscnFcn">the-function-section</a>, not including imports of course."
     <br>[<a href="https://rsms.me/wasm-intro">https://rsms.me/wasm-intro</a>]
     <a class="clsHide" href="#idLWasmscnCodedsn"></a></p>
   <p id="idLWasmscnCodenam">name::
@@ -4428,15 +4428,15 @@
     </h2>
   <p id="idLWasmscnDatadsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· opcode: 0x0b.
-    <br>· it consists of an-array of data-initializers.
+    <br>"opcode: 0x0b.
+    <br>it consists of an-array of data-initializers."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#data-section">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#data-section</a>]
     <br>===
-    <br>· the initial contents of <a class="clsPreview" href="#idLWasmsuntMmr">a-memory</a> are zero bytes.
-    <br>· the-data-component of a-module defines a-vector of data-segments that initialize a range of memory at a given offset with a static vector of bytes.
+    <br>"the initial contents of <a class="clsPreview" href="#idLWasmsuntMmr">a-memory</a> are zero bytes.
+    <br>the-data-component of a-module defines a-vector of data-segments that initialize a range of memory at a given offset with a static vector of bytes.
     <br>- data ::= {data memidx,offset expr,init vec(byte)}
-    <br>· the-offset is-given by a constant expression.
-    <br>· note: in the current version of WebAssembly, at most one memory is-allowed in a-module. Consequently, the only valid memidx is 0.
+    <br>the-offset is-given by a constant expression.
+    <br>note: in the current version of WebAssembly, at most one memory is-allowed in a-module. Consequently, the only valid memidx is 0."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html#data-segments">https://webassembly.github.io/spec/core/syntax/modules.html#data-segments</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmscnDatadsn"></a></p>
   <p id="idLWasmscnDatanam">name::
@@ -4496,11 +4496,11 @@
     </h2>
   <p id="idLWasmscnCtmdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· opcode: 0x00.
-    <br>· this appendix defines dedicated custom-sections for WebAssembly’s binary format.
-    <br>· such sections do-not-contribute to, or otherwise affect, the WebAssembly semantics, and like any custom-section they may-be-ignored by an-implementation.
-    <br>· however, they provide useful meta data that implementations can-make-use of to improve user experience or take compilation hints.
-    <br>· currently, only one dedicated custom-section is-defined, the-name-section.
+    <br>"opcode: 0x00.
+    <br>this appendix defines dedicated custom-sections for WebAssembly’s binary format.
+    <br>such sections do-not-contribute to, or otherwise affect, the WebAssembly semantics, and like any custom-section they may-be-ignored by an-implementation.
+    <br>however, they provide useful meta data that implementations can-make-use of to improve user experience or take compilation hints.
+    <br>currently, only one dedicated custom-section is-defined, the-name-section."
     <br>[<a href="https://webassembly.github.io/spec/core/appendix/custom.html#custom-sections">https://webassembly.github.io/spec/core/appendix/custom.html#custom-sections</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmscnCtmdsn"></a></p>
   <p id="idLWasmscnCtmnam">name::
@@ -4520,9 +4520,9 @@
     <br>· module is the outermost construction.
     <br>· a-module consists of a sequence of <a class="clsPreview" href="#idLWasmscn">sections</a>.
     <br>===
-    <br>· WebAssembly-programs are-organized into modules, which are the-unit of deployment, loading, and compilation.
-    <br>· a-module collects definitions for types, functions, tables, memories, and globals.
-    <br>· in addition, it can-declare imports and exports and provide initialization logic in the-form of data and element segments or a-start-function.
+    <br>"WebAssembly-programs are-organized into modules, which are the-unit of deployment, loading, and compilation.
+    <br>a-module collects definitions for types, functions, tables, memories, and globals.
+    <br>in addition, it can-declare imports and exports and provide initialization logic in the-form of data and element segments or a-start-function.
     <br><code>- module ::= {
     <br> &nbsp;<a class="clsPreview" href="#idLWasmscnType">types</a> vec(functype),
     <br> &nbsp;<a class="clsPreview" href="#idLWasmscnFcn">funcs</a> vec(func),
@@ -4535,7 +4535,7 @@
     <br> &nbsp;<a class="clsPreview" href="#idLWasmscnImpt">imports</a> vec(import),
     <br> &nbsp;<a class="clsPreview" href="#idLWasmscnExpt">exports</a> vec(export)
     <br>}</code>
-    <br>· each of the-vectors – and thus the entire module – may-be empty.
+    <br>each of the-vectors – and thus the entire module – may-be empty."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/modules.html">https://webassembly.github.io/spec/core/syntax/modules.html</a> {1-0.2018-04-05}]
     <a class="clsHide" href="#idLWasmmdldsn"></a></p>
   <p id="idLWasmmdlnam">name::
@@ -5379,9 +5379,9 @@
     </h1>
   <p id="idLWasmspecdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· to support the-embedding of WebAssembly into different environments, its specification is split into layers that are specified in separate documents.
-    <br>· <strong>core-specification</strong>: defines the-semantics of WebAssembly-modules and its instruction-set, independent from a concrete embedding.
-    <br>· <strong>API-specifications</strong>: define application-programming-interfaces enabling the-use of WebAssembly-modules in concrete embedding environments.
+    <br>"to support the-embedding of WebAssembly into different environments, its specification is split into layers that are specified in separate documents.
+    <br><strong>core-specification</strong>: defines the-semantics of WebAssembly-modules and its instruction-set, independent from a concrete embedding.
+    <br><strong>API-specifications</strong>: define application-programming-interfaces enabling the-use of WebAssembly-modules in concrete embedding environments."
     <br>[<a href="https://webassembly.github.io/spec/">https://webassembly.github.io/spec/</a>]
     <a class="clsHide" href="#idLWasmspecdsn"></a></p>
   <p id="idLWasmspecnam">name::
@@ -5421,10 +5421,10 @@
     <br>· abstract-grammar is the generic grammar for both formats, <a class="clsPreview" href="#idLWasmBnr">binary</a> and <a class="clsPreview" href="#idLWasmTxt">text</a>.
     <br>[Humn1959Sinagu.2018-03-31]
     <br>===
-    <br>· WebAssembly is a-programming-language that has multiple concrete representations (its binary-format and the-text-format).
-    <br>· both map to a common structure.
-    <br>· for conciseness, this structure is-described in the-form of <span class="clsColorRed">an-abstract-syntax</span>.
-    <br>· all parts of this specification are-defined in terms of this abstract-syntax.
+    <br>"WebAssembly is a-programming-language that has multiple concrete representations (its binary-format and the-text-format).
+    <br>both map to a common structure.
+    <br>for conciseness, this structure is-described in the-form of <span class="clsColorRed">an-abstract-syntax</span>.
+    <br>all parts of this specification are-defined in terms of this abstract-syntax."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/conventions.html#conventions">https://webassembly.github.io/spec/core/syntax/conventions.html#conventions</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmgmrGncdsn"></a></p>
   <p id="idLWasmgmrGncnam">name::
@@ -5440,10 +5440,10 @@
     </h3>
   <p id="idLWasmgncprdndsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· Terminal symbols (atoms) are written in sans-serif font: <span class="clsFontSansserif">i32, end</span>.
-    <br>· Nonterminal symbols are written in italic font: <span class="clsI">valtype, instr</span>.
-    <br>· Productions are written sym ::= A1 | … | An.
-    <br>· Some productions are augmented with side conditions in parentheses, “(if condition)”, that provide a shorthand for a combinatorial expansion of the production into many separate cases.
+    <br>"Terminal symbols (atoms) are written in sans-serif font: <span class="clsFontSansserif">i32, end</span>.
+    <br>Nonterminal symbols are written in italic font: <span class="clsI">valtype, instr</span>.
+    <br>Productions are written sym ::= A1 | … | An.
+    <br>Some productions are augmented with side conditions in parentheses, “(if condition)”, that provide a shorthand for a combinatorial expansion of the production into many separate cases."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/conventions.html">https://webassembly.github.io/spec/core/syntax/conventions.html</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmgncprdndsn"></a></p>
   <p id="idLWasmgncprdnnam">name::
@@ -5457,17 +5457,17 @@
     </h3>
   <p id="idLWasmgncsqncdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· A<sup>n</sup> is a sequence of n≥0 iterations of A.
-    <br>· A<sup>∗</sup> is a possibly empty sequence of iterations of A. (This is a shorthand for A<sup>n</sup> used where n is not relevant.)
-    <br>· A<sup>+</sup> is a non-empty sequence of iterations of A. (This is a shorthand for A<sup>n</sup> where n≥1.)
-    <br>· A<sup>?</sup> is an optional occurrence of A. (This is a shorthand for A<sup>n</sup> where n≤1.)
-    <br>· ϵ  denotes the empty sequence.
-    <br>· |s| denotes the length of a sequence s.
-    <br>· s[i] denotes the i-th element of a sequence s, starting from 0.
-    <br>· s[i:n] denotes the sub-sequence s[i] … s[i+n−1] of a sequence s.
-    <br>· swith[i]=A denotes the same sequence as s, except that the i-the element is replaced with A.
-    <br>· swith[i:n]=A<sup>n</sup> denotes the same sequence as s, except that the sub-sequence s[i:n] is replaced with A<sup>n</sup>.
-    <br>· concat(s∗) denotes the flat sequence formed by concatenating all sequences si in s∗.
+    <br>"A<sup>n</sup> is a sequence of n≥0 iterations of A.
+    <br>A<sup>∗</sup> is a possibly empty sequence of iterations of A. (This is a shorthand for A<sup>n</sup> used where n is not relevant.)
+    <br>A<sup>+</sup> is a non-empty sequence of iterations of A. (This is a shorthand for A<sup>n</sup> where n≥1.)
+    <br>A<sup>?</sup> is an optional occurrence of A. (This is a shorthand for A<sup>n</sup> where n≤1.)
+    <br>ϵ  denotes the empty sequence.
+    <br>|s| denotes the length of a sequence s.
+    <br>s[i] denotes the i-th element of a sequence s, starting from 0.
+    <br>s[i:n] denotes the sub-sequence s[i] … s[i+n−1] of a sequence s.
+    <br>swith[i]=A denotes the same sequence as s, except that the i-the element is replaced with A.
+    <br>swith[i:n]=A<sup>n</sup> denotes the same sequence as s, except that the sub-sequence s[i:n] is replaced with A<sup>n</sup>.
+    <br>concat(s∗) denotes the flat sequence formed by concatenating all sequences si in s∗."
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/conventions.html">https://webassembly.github.io/spec/core/syntax/conventions.html</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmgncsqncdsn"></a></p>
   <p id="idLWasmgncsqncnam">name::
@@ -5493,9 +5493,9 @@
     </h3>
   <p id="idLWasmgncvctrdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· vectors are bounded sequences of the-form A<sup>n</sup> (or A<sup>∗</sup>), where the-A can either be values or complex constructions.
-    <br>· a-vector can-have at most 2<sup>32</sup>−1 elements.
-    <br>- vec(A) ::= A<sup>n</sup> (if n &lt; 2<sup>32</sup>)
+    <br>"vectors are bounded sequences of the-form A<sup>n</sup> (or A<sup>∗</sup>), where the-A can either be values or complex constructions.
+    <br>a-vector can-have at most 2<sup>32</sup>−1 elements.
+    <br>- vec(A) ::= A<sup>n</sup> (if n &lt; 2<sup>32</sup>)"
     <br>[<a href="https://webassembly.github.io/spec/core/syntax/conventions.html#vectors">https://webassembly.github.io/spec/core/syntax/conventions.html#vectors</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmgncvctrdsn"></a></p>
   <p id="idLWasmgncvctrnam">name::
@@ -5523,7 +5523,7 @@
     <br>
     <br>· the recommended extension for files containing WebAssembly-modules in binary-format is “.wasm” and the recommended Media-Type is “application/wasm”.
     <br>
-    <br>· <span id="idLWasmbnrnote1">[1]	additional encoding layers – for example, introducing compression – may-be-defined on top of the basic representation defined here. However, such layers are outside the-scope of the current specification.</span>
+    <br>"<span id="idLWasmbnrnote1">[1]	additional encoding layers – for example, introducing compression – may-be-defined on top of the basic representation defined here. However, such layers are outside the-scope of the current specification.</span>"
     <br>[<a href="https://webassembly.github.io/spec/core/binary/conventions.html">https://webassembly.github.io/spec/core/binary/conventions.html</a>]
     <a class="clsHide" href="#idLWasmgmrBnrdsn"></a></p>
   <p id="idLWasmgmrBnrnam">name::
@@ -5540,8 +5540,8 @@
     </h2>
   <p id="idLWasmgmrTxtdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· like the-binary-format, the-text-format is defined by an-attribute-grammar.
-    <br>· a-text-string is a well-formed description of a-module if and only if it is-generated by the-grammar.
+    <br>"like the-binary-format, the-text-format is defined by an-attribute-grammar.
+    <br>a-text-string is a well-formed description of a-module if and only if it is-generated by the-grammar."
     <br>[<a href="https://webassembly.github.io/spec/core/text/conventions.html">https://webassembly.github.io/spec/core/text/conventions.html</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmgmrTxtdsn"></a></p>
   <p id="idLWasmgmrTxtnam">name::
@@ -5576,7 +5576,7 @@
     <br>· for each index-space, such a-context contains the list of identifiers assigned to the defined indices.
     <br>· unnamed indices are-associated with empty (ϵ) entries in these lists.
     <br>
-    <br>· an-identifier-context is well-formed if no index-space contains duplicate identifiers.
+    <br>"an-identifier-context is well-formed if no index-space contains duplicate identifiers."
     <br>[<a href="https://webassembly.github.io/spec/core/text/conventions.html#contexts">https://webassembly.github.io/spec/core/text/conventions.html#contexts</a> {1-0.2018-03-28}]
     <a class="clsHide" href="#idLWasmgmrTxtidcxtdsn"></a></p>
   <p id="idLWasmgmrTxtidcxtnam">name::
@@ -5778,11 +5778,11 @@
     </h2>
   <p id="idLWasmtoolWabtdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· WABT includes tools for development and/or use in tools meant to work with WebAssembly:
+    <br>"WABT includes tools for development and/or use in tools meant to work with WebAssembly:
     <br>- it perfectly supports the format specification
     <br>- it can convert from/to the textual format
     <br>- it include an interpreter
-    <br>· In short, it ensures a clean and easy access to the data in the WebAssembly format so that you can work with it.
+    <br>In short, it ensures a clean and easy access to the data in the WebAssembly format so that you can work with it."
     <br>[<a href="https://tomassetti.me/introduction-to-webassembly/">https://tomassetti.me/introduction-to-webassembly/</a>]
     <a class="clsHide" href="#idLWasmtoolWabtdsn"></a></p>
   <p id="idLWasmtoolWabtnam">name::
@@ -5817,11 +5817,11 @@
     </h2>
   <p id="idLWasmtoolBnrndsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· Binaryen is an industrial-strength toolkit meant for usage in a compiler infrastructure:
+    <br>"Binaryen is an industrial-strength toolkit meant for usage in a compiler infrastructure:
     <br>- it can work with WebAssembly code or a control flow graph form meant for compilers
     <br>- it optimizes the code with many passes, both standard optimization and specific ones for WebAssembly
     <br>- it can compile from/to asm.js (a subset of JavaScript), Rust MIR (an intermediate language for Rust) and LLVM
-    <br>· So, this toolkit is ready to be integrated in your production backend.
+    <br>So, this toolkit is ready to be integrated in your production backend."
     <br>[<a href="https://tomassetti.me/introduction-to-webassembly/">https://tomassetti.me/introduction-to-webassembly/</a>]
     <a class="clsHide" href="#idLWasmtoolBnrndsn"></a></p>
   <p id="idLWasmtoolBnrnnam">name::
@@ -5840,7 +5840,7 @@
     </h2>
   <p id="idLWasmtoolEmsdkdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· Emscripten is a toolchain for compiling to asm.js and WebAssembly, built using LLVM, that lets you run C and C++ on the web at near-native speed without plugins.
+    <br>"Emscripten is a toolchain for compiling to asm.js and WebAssembly, built using LLVM, that lets you run C and C++ on the web at near-native speed without plugins."
     <br>[<a href="http://kripken.github.io/emscripten-site/index.html">http://kripken.github.io/emscripten-site/index.html</a>]
     <a class="clsHide" href="#idLWasmtoolEmsdkdsn"></a></p>
   <p id="idLWasmtoolEmsdknam">name::
@@ -5864,8 +5864,8 @@
     <br>· now, it[a] is <a class="clsPreview" href="../dirTchInf/McshTchInf000011.last.html#idLJsbrbsr">a-browser</a> and <a class="clsPreview" href="../dirTchInf/McshTchInf000012.last.html#idLJsndrtm">the-Node.js</a>.
     <br>[Humn1959Sinagu.2018-04-08]
     <br>===
-    <br>· a WebAssembly runtime-environment will typically provide APIs for interacting with the-outside-world, as-well-as mechanisms for loading and linking wasm-modules.
-    <br>· this is the-embedding-environment.
+    <br>"a WebAssembly runtime-environment will typically provide APIs for interacting with the-outside-world, as-well-as mechanisms for loading and linking wasm-modules.
+    <br>this is the-embedding-environment."
     <br>[<a href="https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#embedding-environment">https://github.com/sunfishcode/wasm-reference-manual/blob/master/WebAssembly.md#embedding-environment</a>]
     <a class="clsHide" href="#idLWasmtoolRtedsn"></a></p>
   <p id="idLWasmtoolRtenam">name::
@@ -5932,7 +5932,7 @@
     <br>· this function has two overloads:
     <br>* the primary overload takes the-WebAssembly-binary-code, in the-form of a-typed-array or ArrayBuffer, and performs both compilation and instantiation in one step.  The returned Promise resolves to both a compiled WebAssembly.Module and its first WebAssembly.Instance,
     <br>* the secondary overload takes an already-compiled WebAssembly.Module and returns a-Promise that resolves to an Instance of that Module. This overload is useful if the-Module has already been-compiled or retrieved from cache,
-    <br>· important: this method is-not the most efficient way of fetching and instantiating wasm-modules. If at all possible, you should-use the newer WebAssembly.instantiateStreaming() method instead, which fetches, compiles, and instantiates a-module all in one step, directly from the raw bytecode, so doesn't require conversation to an-ArrayBuffer.
+    <br>"important: this method is-not the most efficient way of fetching and instantiating wasm-modules. If at all possible, you should-use the newer WebAssembly.instantiateStreaming() method instead, which fetches, compiles, and instantiates a-module all in one step, directly from the raw bytecode, so doesn't require conversation to an-ArrayBuffer."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/instantiate">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/instantiate</a>]
     <a class="clsHide" href="#idLWasmrtewajoinstfdsn"></a></p>
   <p id="idLWasmrtewajoinstfnam">name::
@@ -5946,8 +5946,8 @@
     </h3>
   <p id="idLWasmrtewajoinststmfdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-WebAssembly.instantiateStreaming()-function compiles and instantiates a-WebAssembly-module directly from a streamed underlying source.
-    <br>· this is the most efficient, optimized way to load wasm-code.
+    <br>"the-WebAssembly.instantiateStreaming()-function compiles and instantiates a-WebAssembly-module directly from a streamed underlying source.
+    <br>this is the most efficient, optimized way to load wasm-code."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/instantiateStreaming">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/instantiateStreaming</a>]
     <a class="clsHide" href="#idLWasmrtewajoinststmfdsn"></a></p>
   <p id="idLWasmrtewajoinststmfnam">name::
@@ -5961,8 +5961,8 @@
     </h3>
   <p id="idLWasmrtewajocmplfdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-WebAssembly.compile()-function compiles a-WebAssembly.Module from WebAssembly-binary-code.
-    <br>· this function is useful if it is necessary to compile a-module before it can-be-instantiated (otherwise, the-WebAssembly.instantiate()-function should-be-used).
+    <br>"the-WebAssembly.compile()-function compiles a-WebAssembly.Module from WebAssembly-binary-code.
+    <br>this function is useful if it is necessary to compile a-module before it can-be-instantiated (otherwise, the-WebAssembly.instantiate()-function should-be-used)."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/compile">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/compile</a>]
     <a class="clsHide" href="#idLWasmrtewajocmplfdsn"></a></p>
   <p id="idLWasmrtewajocmplfnam">name::
@@ -5976,8 +5976,8 @@
     </h3>
   <p id="idLWasmrtewajocmplsmgfdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-WebAssembly.compileStreaming()-function compiles a-WebAssembly.Module directly from a streamed underlying source.
-    <br>· this function is useful if it is necessary to compile a-module before it can-be-instantiated (otherwise, the-WebAssembly.instantiateStreaming()-function should-be-used).
+    <br>"the-WebAssembly.compileStreaming()-function compiles a-WebAssembly.Module directly from a streamed underlying source.
+    <br>this function is useful if it is necessary to compile a-module before it can-be-instantiated (otherwise, the-WebAssembly.instantiateStreaming()-function should-be-used)."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/compileStreaming">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/compileStreaming</a>]
     <a class="clsHide" href="#idLWasmrtewajocmplsmgfdsn"></a></p>
   <p id="idLWasmrtewajocmplsmgfnam">name::
@@ -5991,7 +5991,7 @@
     </h3>
   <p id="idLWasmrtewajovldtfdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-WebAssembly.validate()-function validates a given <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays">typed-array</a> of WebAssembly-binary-code, returning whether the-bytes form a valid wasm-module (true) or not (false).
+    <br>"the-WebAssembly.validate()-function validates a given <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays">typed-array</a> of WebAssembly-binary-code, returning whether the-bytes form a valid wasm-module (true) or not (false)."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/validate">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/validate</a>]
     <a class="clsHide" href="#idLWasmrtewajovldtfdsn"></a></p>
   <p id="idLWasmrtewajovldtfnam">name::
@@ -6014,9 +6014,9 @@
     </h3>
   <p id="idLWasmrtewajomdlfdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· a-WebAssembly.Module-object contains stateless WebAssembly-code that has already been-compiled by the-browser and can-be efficiently shared with Workers, cached in IndexedDB and instantiated multiple times.
-    <br>· the-WebAssembly.Module()-constructor-function can-be-called to synchronously compile given WebAssembly-binary-code.
-    <br>· however, the primary way to get a-Module is through an asynchronous compilation function like WebAssembly.compile() or by reading a-Module out of IndexedDB.
+    <br>"a-WebAssembly.Module-object contains stateless WebAssembly-code that has already been-compiled by the-browser and can-be efficiently shared with Workers, cached in IndexedDB and instantiated multiple times.
+    <br>the-WebAssembly.Module()-constructor-function can-be-called to synchronously compile given WebAssembly-binary-code.
+    <br>however, the primary way to get a-Module is through an asynchronous compilation function like WebAssembly.compile() or by reading a-Module out of IndexedDB."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Module">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Module</a>]
     <a class="clsHide" href="#idLWasmrtewajomdlfdsn"></a></p>
   <p id="idLWasmrtewajomdlfnam">name::
@@ -6053,10 +6053,10 @@
     </h3>
   <p id="idLWasmrtewajoinstcfdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· a-WebAssembly.Instance-object is a stateful, executable instance of a-WebAssembly.Module.
-    <br>· instance-objects contain all the Exported WebAssembly functions that allow calling into WebAssembly code from JavaScript.
-    <br>· the-WebAssembly.Instance()-constructor-function can-be-called to synchronously instantiate a given WebAssembly.Module-object.
-    <br>· however, the primary way to get an Instance is through the asynchronous WebAssembly.instantiateStreaming()-function.
+    <br>"a-WebAssembly.Instance-object is a stateful, executable instance of a-WebAssembly.Module.
+    <br>instance-objects contain all the Exported WebAssembly functions that allow calling into WebAssembly code from JavaScript.
+    <br>the-WebAssembly.Instance()-constructor-function can-be-called to synchronously instantiate a given WebAssembly.Module-object.
+    <br>however, the primary way to get an Instance is through the asynchronous WebAssembly.instantiateStreaming()-function."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Instance">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Instance</a>]
     <a class="clsHide" href="#idLWasmrtewajoinstcfdsn"></a></p>
   <p id="idLWasmrtewajoinstcfnam">name::
@@ -6070,8 +6070,8 @@
     </h3>
   <p id="idLWasmrtewajommrfdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-WebAssembly.Memory()-constructor creates a new Memory-object which is a resizable ArrayBuffer that holds the raw bytes of memory accessed by a-WebAssembly-Instance.
-    <br>· a-memory created by JavaScript or in WebAssembly-code will-be accessible and mutable from both JavaScript and WebAssembly.
+    <br>"the-WebAssembly.Memory()-constructor creates a new Memory-object which is a resizable ArrayBuffer that holds the raw bytes of memory accessed by a-WebAssembly-Instance.
+    <br>a-memory created by JavaScript or in WebAssembly-code will-be accessible and mutable from both JavaScript and WebAssembly."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Memory">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Memory</a>]
     <a class="clsHide" href="#idLWasmrtewajommrfdsn"></a></p>
   <p id="idLWasmrtewajommrfnam">name::
@@ -6085,10 +6085,10 @@
     </h3>
   <p id="idLWasmrtewajotblfdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-WebAssembly.Table()-constructor creates a new Table-object of the given size and element type.
-    <br>· this is a-JavaScript wrapper object — an array-like structure representing a-WebAssembly-Table, which stores function-references.
-    <br>· a-table created by JavaScript or in WebAssembly-code will-be accessible and mutable from both JavaScript and WebAssembly.
-    <br>· note: tables can currently only store function-references, but this will likely be-expanded in the-future.
+    <br>"the-WebAssembly.Table()-constructor creates a new Table-object of the given size and element type.
+    <br>this is a-JavaScript wrapper object — an array-like structure representing a-WebAssembly-Table, which stores function-references.
+    <br>a-table created by JavaScript or in WebAssembly-code will-be accessible and mutable from both JavaScript and WebAssembly.
+    <br>note: tables can currently only store function-references, but this will likely be-expanded in the-future."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Table">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Table</a>]
     <a class="clsHide" href="#idLWasmrtewajotblfdsn"></a></p>
   <p id="idLWasmrtewajotblfnam">name::
@@ -6102,7 +6102,7 @@
     </h3>
   <p id="idLWasmrtewajocplefdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-WebAssembly.CompileError()-constructor creates a new WebAssembly-CompileError-object, which indicates an-error during WebAssembly <a class="clsPreview" href="#idLWasmrtedcdg">decoding</a> or <a class="clsPreview" href="#idLWasmrtevldg">validation</a>.
+    <br>"the-WebAssembly.CompileError()-constructor creates a new WebAssembly-CompileError-object, which indicates an-error during WebAssembly <a class="clsPreview" href="#idLWasmrtedcdg">decoding</a> or <a class="clsPreview" href="#idLWasmrtevldg">validation</a>."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/CompileError">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/CompileError</a>]
     <a class="clsHide" href="#idLWasmrtewajocplefdsn"></a></p>
   <p id="idLWasmrtewajocplefnam">name::
@@ -6116,7 +6116,7 @@
     </h3>
   <p id="idLWasmrtewajolnkefdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-WebAssembly.LinkError()-constructor creates a new WebAssembly-LinkError-object, which indicates an-error during module-instantiation (besides traps from the-start-function).
+    <br>"the-WebAssembly.LinkError()-constructor creates a new WebAssembly-LinkError-object, which indicates an-error during module-instantiation (besides traps from the-start-function)."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/LinkError">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/LinkError</a>]
     <a class="clsHide" href="#idLWasmrtewajolnkefdsn"></a></p>
   <p id="idLWasmrtewajolnkefnam">name::
@@ -6130,7 +6130,7 @@
     </h3>
   <p id="idLWasmrtewajortmefdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· the-WebAssembly.RuntimeError()-constructor creates a new WebAssembly-RuntimeError-object — the-type that is-thrown whenever WebAssembly specifies a-trap.
+    <br>"the-WebAssembly.RuntimeError()-constructor creates a new WebAssembly-RuntimeError-object — the-type that is-thrown whenever WebAssembly specifies a-trap."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/RuntimeError">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/RuntimeError</a>]
     <br>
     <a class="clsHide" href="#idLWasmrtewajortmefdsn"></a></p>
@@ -6316,7 +6316,7 @@
     </h1>
   <p id="idLWasmTxtdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· WebAssembly has an-S-expression-based textual representation, an intermediate form designed to be-exposed in text-editors, browser-developer-tools, etc.
+    <br>"WebAssembly has an-S-expression-based textual representation, an intermediate form designed to be-exposed in text-editors, browser-developer-tools, etc."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/WebAssembly/Text_format_to_wasm">https://developer.mozilla.org/en-US/docs/WebAssembly/Text_format_to_wasm</a>]
     <a class="clsHide" href="#idLWasmTxtdsn"></a></p>
   <p id="idLWasmTxtnam">name::
@@ -6337,9 +6337,9 @@
     </h2>
   <p id="idLWasmTxtsexndsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· S-expressions are a very old and very simple textual-format for <span class="clsColorRed">representing trees of nodes</span>.
-    <br>· each node in the-tree goes inside a-pair of parentheses — ( ... ).
-    <br>· the first label inside the-parenthesis tells you what type of node it is, and after that there-is a space-separated list of either attributes or child-nodes.
+    <br>"S-expressions are a very old and very simple textual-format for <span class="clsColorRed">representing trees of nodes</span>.
+    <br>each node in the-tree goes inside a-pair of parentheses — ( ... ).
+    <br>the first label inside the-parenthesis tells you what type of node it is, and after that there-is a space-separated list of either attributes or child-nodes."
     <br>[<a href="https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format">https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format</a>]
     <a class="clsHide" href="#idLWasmTxtsexndsn"></a></p>
   <p id="idLWasmTxtsexnnam">name::

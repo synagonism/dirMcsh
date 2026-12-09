@@ -1,5 +1,5 @@
 [
-  [";lagEngl14en","N|n",2547,"2026-12-08"],
+  [";lagEngl14en","N|n",2549,"2026-12-09"],
   ["N-11@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrN_11"],
   ["N-Quads-Rdfzlago!⇒N_Quads_Rdfzlago","dirTchInf/McshTchInf000039.last.html#idLKnlg014Nqds"],
   ["N-Triple-Rdfzlago!⇒N_Triple_Rdfzlago","dirTchInf/McshTchInf000039.last.html#idLKnlg014Ntrpl"],
@@ -979,6 +979,7 @@
   ["need!=human-need","dirCor/McshCor000018.last.html#idBrngHmnFct004002nid"],
   ["need!~verbEnglA1!⇒FctgEmotingNeeding","dirCor/McshCor000018.last.html#idBrngHmnFct004002"],
   ["need!~verbEnglA1.need'1","dirLag/McshLag000024.last.html#idLEnglverbA1_46"],
+  ["need'02_last_inherited","dirCor/McshCor000018.last.html#idBrngHmnFct004002nid"],
   ["need'generic_specific_tree","dirCor/McshCor000018.last.html#idBrngHmnFct004002nidgstr"],
   ["need-Englvbmbauxi","dirLag/McshLag000011.last.html#idLEnglverbauxNeed"],
   ["need-emotion!⇒need","dirCor/McshCor000018.last.html#idBrngHmnFct004002nid"],
@@ -987,6 +988,7 @@
   ["need.specific","dirCor/McshCor000018.last.html#idBrngHmnFct004002nidsptr"],
   ["need:generic","dirCor/McshCor000018.last.html#idBrngHmnFct004002nidgntr"],
   ["needBio","dirCor/McshCor000013.last.html#idBrngWntg001need"],
+  ["needBio'02_last_inherited","dirCor/McshCor000013.last.html#idBrngWntg001need"],
   ["needBio'generic_specific_tree","dirCor/McshCor000013.last.html#idBrngWntg001needgstr"],
   ["needBio.specific","dirCor/McshCor000013.last.html#idBrngWntg001needsptr"],
   ["needBio:generic","dirCor/McshCor000013.last.html#idBrngWntg001needgntr"],
