@@ -1,5 +1,5 @@
 [
-  [";lagEngl02bi","B|b",4681,"2026-12-08"],
+  [";lagEngl02bi","B|b",4682,"2026-12-09"],
   ["B2B@bookPpm","dirStn/dirHitp/HitpStnEcon001.last.html#idNameBusiness-to-business-systemdsn"],
   ["B5-Boron-ChmcElry!⇒ChmcElrB5","dirNtr/McshNtr000007.last.html#idChmElrBoron"],
   ["BAM!=Bosnia-and-Herzegovina-Convertible-Marka-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
@@ -854,6 +854,7 @@
   ["Biobraininfodoing.communicating!⇒DongComgInfoBrainBio","dirLag/McshLag000002.last.html#idInfBrnBiodongCmtg"],
   ["Biobraininfodoing.specific","dirLag/McshLag000002.last.html#idInfBrnBiodongsptr"],
   ["Biobraininfodoing:generic","dirLag/McshLag000002.last.html#idInfBrnBiodonggntr"],
+  ["Biobraining!⇒FctgBioBraining","dirCor/McshCor000013.last.html#idOverview"],
   ["Biodiesel@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrBiodiesel"],
   ["Biodiversity@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrBiodiversity"],
   ["Biodoing!=doing-of-bio","dirOgm/McshOgm000002.last.html#idBiodong"],
