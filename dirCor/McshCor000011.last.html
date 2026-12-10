@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mcsh.system!=whole-with-part-relations
-    (McshCor000011.2-4-0.2026-12-04)</title>
+    (McshCor000011.2-5-0.2026-12-10)</title>
   <meta name="keywords" content="whole.system, system, modelConceptSenso, Hitp_Mcs, synagonism">
   <link rel="stylesheet" href="/dirMcshmgr/mMcsh2.css">
 </head>
@@ -248,6 +248,7 @@
     <br>* McshEngl.node//system!⇒Systnode,
     <br>* McshEngl.nodes!~plural!⇒Systnode,
     <br>* McshEngl.Systnode'02_last_inherited,
+    <br>* McshEngl.Systnode'03_last_own,
     <br>====== lagoSinagu:
     <br>* McshSngu.jo-ruo-a-sisto!⇒Systnode,
     <br>* McshSngu.sistos-jo-ruo!⇒Systnode,
@@ -257,28 +258,55 @@
     <br>====== lagoGreek:
     <br>* McshElln.κόμβος-συστήματος!⇒Systnode,
     <a class="clsHide" href="#idSystnodenam"></a></p>
-  <p id="idSystnodegntr">generic-tree::
-    <br>* McshEngl.Systnode:generic,
+
+  <section id="idSystnodeattr">
+  <h2 id="idSystnodeattrH2">01_attribute of Systnode
+    </h2>
+  <p id="idSystnodeattrdsn">description::
+    <br>× Mcsh-creation: {2026-12-10}
     <br>===
-    <br>* entity!@McshCor000003.last.html#idOverview,
-    <br>* ...entity:genericChain,
-    <a class="clsHide" href="#idSystnodegntr"></a></p>
-  <p id="idSystnodesptr">specific-tree::
-    <br>* McshEngl.Systnode.specific,
+    <br>* Systnode'attributeInherited,
     <br>===
-    <br>* Systnode.Hbnode!@McshHlth000002.last.html#idBdyHmnatt002,
-    <a class="clsHide" href="#idSystnodesptr"></a></p>
+    <br>* Systnode'attributeOwn,
+    <br>===
+    <br>* Systnode'attributeChain,
+    <br>===
+    <br>* Systnode:generic,
+    <br>===
+    <br>* Systnode:genericChain,
+    <br>===
+    <br>* Systnode.specific,
+    <br>===
+    <br>* Systnode//whole,
+    <br>===
+    <br>* Systnode/part,
+    <br>===
+    <br>* Systnode;;parent,
+    <br>===
+    <br>* Systnode;child,
+    <a class="clsHide" href="#idSystnodeattrdsn"></a></p>
+  <p id="idSystnodeattrnam">name::
+    <br>* McshEngl.Systnode'01_attribute,
+    <br>* McshEngl.Systnode'attribute,
+    <a class="clsHide" href="#idSystnodeattrnam"></a></p>
+  </section>
+
+  <section id="idSystnodeLsti">
+  <h2 id="idSystnodeLstiH2">02_expression (LAST_INHERITED) of Systnode (<a class="clsPreview" href="../dirCor/McshCor000003.last.html#idEntexrn">link</a>)
+    </h2>
+  </section>
 
   <section id="idSysndrn">
-  <h2 id="idSysndrnH2">node_relation of system
+  <h2 id="idSysndrnH2">03_node_relation (LAST_OWN) of Systnode
     </h2>
   <p id="idSysndrndsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>· the-thing that differentiates a-system from a-collection, which both are <a class="clsPreview" href="../dirCor/McshCor000008.last.html#idOverview">wholes</a>, is that a-system, except its parts, has AND relations among these parts.
     <a class="clsHide" href="#idSysndrndsn"></a></p>
   <p id="idSysndrnnam">name::
+    <br>* McshEngl.Systnode'relation!⇒Systedge,
+    <br>* McshEngl.SystedgeSystnode'relation,
     <br>* McshEngl.system'node_relation!⇒Systedge,
-    <br>* McshEngl.Systedge!=system'node_relation,
     <br>* McshEngl.unsequenced-part-relation--of-system!⇒Systedge,
     <br>* McshEngl.system'edge!⇒Systedge,
     <br>* McshEngl.system/edge!⇒Systedge,
@@ -290,6 +318,28 @@
     <br>====== lagoGreek:
     <br>* McshElln.σχέση-κόμβου--συστήματος!η!⇒Systedge,
     <a class="clsHide" href="#idSysndrnnam"></a></p>
+  </section>
+
+  <section id="idSystnodegstr">
+  <h2 id="idSystnodegstrH2">GENERIC-SPECIFIC-TREE of Systnode
+    </h2>
+  <p id="idSystnodegstrdsn">description::
+    <br>× Mcsh-creation: {2026-12-10}
+    <a class="clsHide" href="#idSystnodegstrdsn"></a></p>
+  <p id="idSystnodegstrnam">name::
+    <br>* McshEngl.Systnode'generic_specific_tree,
+    <a class="clsHide" href="#idSystnodegstrnam"></a></p>
+  <p id="idSystnodegntr">generic-tree::
+    <br>* McshEngl.Systnode:generic,
+    <br>===
+    <br>* entity!@McshCor000003.last.html#idOverview,
+    <br>* ...entity:genericChain,
+    <a class="clsHide" href="#idSystnodegntr"></a></p>
+  <p id="idSystnodesptr">specific-tree::
+    <br>* McshEngl.Systnode.specific,
+    <br>===
+    <br>* Systnode.Hbnode!@McshHlth000002.last.html#idBdyHmnatt002,
+    <a class="clsHide" href="#idSystnodesptr"></a></p>
   </section>
   </section>
 
@@ -785,6 +835,38 @@
     <br>* Focus specifically on **Chinese, Japanese, or Korean contrasts**"
     <br>[{2025-12-13 retrieved} https://chatgpt.com/c/693d134c-666c-8328-ae83-46aa110c2b28]
     <a class="clsHide" href="#idSys001nam"></a></p>
+
+  <section id="idSys001attr">
+  <h2 id="idSys001attrH2">01_attribute of sequence
+    </h2>
+  <p id="idSys001attrdsn">description::
+    <br>× Mcsh-creation: {2026-12-10}
+    <br>===
+    <br>* sequence'attributeInherited,
+    <br>===
+    <br>* sequence'attributeOwn,
+    <br>===
+    <br>* sequence'attributeChain,
+    <br>===
+    <br>* sequence:generic,
+    <br>===
+    <br>* sequence:genericChain,
+    <br>===
+    <br>* sequence.specific,
+    <br>===
+    <br>* sequence//whole,
+    <br>===
+    <br>* sequence/part,
+    <br>===
+    <br>* sequence;;parent,
+    <br>===
+    <br>* sequence;child,
+    <a class="clsHide" href="#idSys001attrdsn"></a></p>
+  <p id="idSys001attrnam">name::
+    <br>* McshEngl.sequence'01_attribute,
+    <br>* McshEngl.sequence'attribute,
+    <a class="clsHide" href="#idSys001attrnam"></a></p>
+  </section>
 
   <section id="idSys001srtr">
   <h2 id="idSys001srtrH2">08_structure of sequence
@@ -1820,6 +1902,38 @@
     <br>* McshElln.δένδρου-σύστημα!το!⇒Treesyst,
     <br>* McshElln.σύστημα-δένδρου!το!⇒Treesyst,
     <a class="clsHide" href="#idSys002nam"></a></p>
+
+  <section id="idSys002attr">
+  <h2 id="idSys002attrH2">01_attribute of Treesyst
+    </h2>
+  <p id="idSys002attrdsn">description::
+    <br>× Mcsh-creation: {2026-12-10}
+    <br>===
+    <br>* Treesyst'attributeInherited,
+    <br>===
+    <br>* Treesyst'attributeOwn,
+    <br>===
+    <br>* Treesyst'attributeChain,
+    <br>===
+    <br>* Treesyst:generic,
+    <br>===
+    <br>* Treesyst:genericChain,
+    <br>===
+    <br>* Treesyst.specific,
+    <br>===
+    <br>* Treesyst//whole,
+    <br>===
+    <br>* Treesyst/part,
+    <br>===
+    <br>* Treesyst;;parent,
+    <br>===
+    <br>* Treesyst;child,
+    <a class="clsHide" href="#idSys002attrdsn"></a></p>
+  <p id="idSys002attrnam">name::
+    <br>* McshEngl.Treesyst'01_attribute,
+    <br>* McshEngl.Treesyst'attribute,
+    <a class="clsHide" href="#idSys002attrnam"></a></p>
+  </section>
 
   <section id="idSys002node">
   <h2 id="idSys002nodeH2">05_node of Treesyst
