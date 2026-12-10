@@ -1,5 +1,5 @@
 [
-  [";lagZhon006","f",471,"2026-12-07"],
+  [";lagZhon006","f",471,"2026-12-09"],
   ["FújiànShěng-福建省!⇒ChnaFujian","dirStn/McshStn000031.last.html#idChnaadmnatt015CNFJ"],
   ["fa!~Zhonsylb","dirLag/McshLag000021.last.html#idLZhonsylb085"],
   ["fan!~Zhonsylb","dirLag/McshLag000021.last.html#idLZhonsylb086"],
@@ -332,7 +332,7 @@
   ["fāngbiàn-方便!=conviniet-entity","dirCor/McshCor000003.last.html#idEntCvnt"],
   ["fāngbiàn-方便!~AdjeZhon!⇒convenient","dirCor/McshCor000003.last.html#idEntatt003"],
   ["fāngkuòhào-方括号-【】!⇒square_brackets","dirLag/McshLag000018.last.html#idLZhonuntNameN12304"],
-  ["fāngshì-方式!=manner","dirCor/McshCor000004.last.html#idDngatt001Mnr"],
+  ["fāngshì-方式!⇒Dongmaner","dirCor/McshCor000004.last.html#idDngatt001Mnr"],
   ["fāngwèicí-方位词!⇒spaceRela","dirCor/McshCor000007.last.html#idSpcRlv"],
   ["fāngyán-方言!⇒Dlctlago","dirLag/McshLag000007.last.html#idLHnmd0022"],
   ["fānjié-蕃茄!⇒foodTomato","dirHlth/McshHlth000013.last.html#idFoodHmn195"],

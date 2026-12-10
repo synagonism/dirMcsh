@@ -1,5 +1,5 @@
 [
-  [";lagEngl17kxu","Q|q",413,"2026-12-07"],
+  [";lagEngl17kxu","Q|q",413,"2026-12-09"],
   ["QA!=question-answering-system!⇒techQa","dirTchInf/McshTchInf000036.last.html#idTchNlp008"],
   ["QAPage@schema.org","dirStn/McshStn000023.last.html#idScmoQAPage"],
   ["QAR!=Qatar-Riyal-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
@@ -92,7 +92,7 @@
   ["quantity-measured!⇒measure","dirCor/McshCor000009.last.html#idGnrcmsrgmesr"],
   ["quantity-of--generic-entity!⇒specific","dirCor/McshCor000009.last.html#idGnrcspc"],
   ["quantity-of-concepts-of-Mws","Mcsh000000.last.html#idMwsstatCpt"],
-  ["quantity-of-doing!⇒RltnQuantDoing","dirCor/McshCor000004.last.html#idDngatt001Qnt"],
+  ["quantity-of-doing!⇒Dongquant","dirCor/McshCor000004.last.html#idDngatt001Qnt"],
   ["quantity-of-names-of-Mws","Mcsh000000.last.html#idMwsstatNam"],
   ["quantity-output!⇒measure","dirCor/McshCor000009.last.html#idGnrcmsrgmesr"],
   ["quantity-pronoun!⇒pronQuantity","dirLag/McshLag000007.last.html#idLHnmdpronQntt"],

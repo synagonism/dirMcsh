@@ -1,5 +1,5 @@
 [
-  [";lagEngl07ji","G|g",1916,"2026-12-09"],
+  [";lagEngl07ji","G|g",1917,"2026-12-09"],
   ["G!=1000^3!=Giga!=billion","dirCor/McshCor000010.last.html#idQntNbrK31"],
   ["G20@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrG20"],
   ["GAEC@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrGAEC"],
@@ -1397,6 +1397,7 @@
   ["go_into.TurkVerb!=girmek","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
   ["go_mad.TurkVerb!=delirmek","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
   ["goal","dirCor/McshCor000018.last.html#idBrngHmnFct004001wnt001"],
+  ["goal'02_last_inherited","dirCor/McshCor000018.last.html#idBrngHmnFct004001wnt001"],
   ["goal--verb-argument!⇒HmdlvaGoal","dirLag/McshLag000007.last.html#HnmdvbagtGoal"],
   ["goal-direction--Hmdlsmvbargt!⇒Semugoal","dirLag/McshLag000007.last.html#idLHnmdsmsvbatGoal"],
   ["goal-direction--of-doing!⇒DongargtDireGoal","dirCor/McshCor000004.last.html#idDngatt001DrnGoal"],

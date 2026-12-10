@@ -1,5 +1,5 @@
 [
-  [";lagZhon011","l",912,"2026-12-05"],
+  [";lagZhon011","l",912,"2026-12-10"],
   ["Liáo-辽!⇒ChnaLiaoning","dirStn/McshStn000031.last.html#idChnaadmnatt015CNLN"],
   ["LiáoníngShěng-辽宁省!⇒ChnaLiaoning","dirStn/McshStn000031.last.html#idChnaadmnatt015CNLN"],
   ["Líng-零!=0!⇒quantoDefiNone","dirCor/McshCor000010.last.html#idQntNbr0"],
@@ -176,7 +176,7 @@
   ["liáncí.zhǐyǒu..cái_只有..才!⇒ZhonOnlyif_then","dirLag/McshLag000018.last.html#idLZhonconj_053"],
   ["liáncí.zuìhòu_最后","dirLag/McshLag000018.last.html#idLZhonconj_023"],
   ["liáncí.zuìhòu_最后!⇒RltnCauseThenEffect","dirCor/McshCor000005.last.html#idRlnEfct"],
-  ["liáncí.zuò_坐!⇒RltnManner_sntx","dirCor/McshCor000004.last.html#idDngatt001Mnrstx"],
+  ["liáncí.zuò_坐!⇒Dongmanersntx","dirCor/McshCor000004.last.html#idDngatt001Mnrstx"],
   ["liáncí.zài..lǐ_在..里!⇒spaceIn","dirCor/McshCor000007.last.html#idSpcIn"],
   ["liáncí.zài..shàng_在..上!⇒RltnPlaceDoing","dirCor/McshCor000007.last.html#idSpcPlcDng"],
   ["liáncí.zài_再!⇒RltnQuantMore","dirCor/McshCor000010.last.html#idQntRlvMore"],
