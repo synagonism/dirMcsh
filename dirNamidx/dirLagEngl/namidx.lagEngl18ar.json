@@ -984,7 +984,7 @@
   ["RltnSpaceWest!⇒spaceWest","dirCor/McshCor000007.last.html#idSpcWest"],
   ["RltnSpecificGeneric!⇒RltnGenericSpecific","dirCor/McshCor000009.last.html#idGnrspcrln"],
   ["RltnSpecific_then_generic","dirCor/McshCor000009.last.html#idGnrspcrln2"],
-  ["RltnSpeed'syntax!⇒HmdlvaSpeed","dirLag/McshLag000007.last.html#idLHnmdvrbagtSpd"],
+  ["RltnSpeed'syntax!⇒Hmdlspeed","dirLag/McshLag000007.last.html#idLHnmdvrbagtSpd"],
   ["RltnSubject'syntax!⇒SntxSubj","dirLag/McshLag000007.last.html#idLHnmdsbtstx"],
   ["RltnSubject_complement'syntax!⇒Hmdlsbjc","dirLag/McshLag000007.last.html#idLHnmdsbjc"],
   ["RltnSubject_target'syntax!⇒Hmdlsbjt","dirLag/McshLag000007.last.html#idLHnmdsbjt"],
