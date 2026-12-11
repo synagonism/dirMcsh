@@ -1,6 +1,20 @@
 
-dirCor/McshCor000002.last.html
-dirLag/McshLag000003.last.html
-dirLag/McshLag000006.last.html
+dirCor/McshCor000004.last.html
+dirCor/McshCor000006.last.html
+dirCor/McshCor000007.last.html
 dirLag/McshLag000007.last.html
+dirLag/McshLag000010.last.html
+dirLag/McshLag000011.last.html
+dirLag/McshLag000012.last.html
 dirLag/McshLag000018.last.html
+dirLag/McshLag000030.last.html
+dirLag/McshLag000034.last.html
+dirLag/McshLag000035.last.html
+dirLag/McshLag000036.last.html
+dirLag/McshLag000037.last.html
+dirLag/McshLag000038.last.html
+dirLag/McshLag000039.last.html
+dirLag/McshLag000040.last.html
+dirLag/McshLag000041.last.html
+dirLag/McshLag000042.last.html
+dirLag/McshLag000043.last.html
