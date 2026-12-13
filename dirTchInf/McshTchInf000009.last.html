@@ -4307,7 +4307,7 @@
     <br>===
     <br>* Hvre01 🔴ERROR Duplicate id within a file (IDs must be unique)
     <br>* Hvre02 🔴ERROR Heading without id (cannot be a link/preview target)
-    <br>* Hvre03 🔴ERROR Paragraph without id
+    <br>* Hvre03 🔴ERROR Paragraph without id (not a-&lt;p&gt;…&lt;/p&gt; on one line, not a-&lt;p&gt; inside a-&lt;div id&gt;)
     <br>* Hvre04 🔴ERROR Section without id
     <br>* Hvre05 🔴ERROR Broken file link: target .last.html does not exist
     <br>* Hvre06 🔴ERROR Broken internal anchor: #id (or file#id) target not found
@@ -4338,6 +4338,8 @@
   <p id="idLMcshmngrvldgHitpruleE03">Hvre03-paragraph-without-id::
     <br>× Mcsh-creation: {2026-10-09}
     <br>· 🔴ERROR Paragraph without id
+    <br>· NOT checked: a-&lt;p&gt;text&lt;/p&gt; on ONE line (a-text line, not a-concept paragraph) {2026-12-13},
+    <br>  and a-&lt;p&gt; inside a-&lt;div id="…"&gt; (the-div carries the-id).
     <br>===
     <br>* McshEngl.Hvrl.Hvre03_paragraph_without_id,
     <br>* McshEngl.Hvre03-paragraph-without-id,
