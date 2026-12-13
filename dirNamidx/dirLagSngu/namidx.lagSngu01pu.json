@@ -1,9 +1,9 @@
 [
-  [";lagSngu01pu","P|p",6,"2026-11-19"],
+  [";lagSngu01pu","P|p",6,"2026-12-13"],
   ["pa!~ConjSngu!⇒RltnChildThenParent","dirCor/McshCor000005.last.html#idRlnParent"],
   ["pai!~verbSngu!⇒RltnChildThenParent","dirCor/McshCor000005.last.html#idRlnParent"],
   ["pau!⇒RltnChildThenParent","dirCor/McshCor000005.last.html#idRlnParent"],
   ["pau-bau!⇒RltnParentChild","dirCor/McshCor000005.last.html#idRlnPtcd"],
-  ["peu!⇒parent_of_entity","dirCor/McshCor000003.last.html#idEntprnt"],
+  ["peu!⇒Enttparent","dirCor/McshCor000003.last.html#idEntprnt"],
   ["pu!⇒SnguletrPu","dirLag/McshLag000010.last.html#idL0014ltr11"]
 ]
