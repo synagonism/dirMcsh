@@ -1,5 +1,5 @@
 [
-  [";lagEngl14en","N|n",2551,"2026-12-13"],
+  [";lagEngl14en","N|n",2551,"2026-12-14"],
   ["N-11@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrN_11"],
   ["N-Quads-Rdfzlago!⇒N_Quads_Rdfzlago","dirTchInf/McshTchInf000039.last.html#idLKnlg014Nqds"],
   ["N-Triple-Rdfzlago!⇒N_Triple_Rdfzlago","dirTchInf/McshTchInf000039.last.html#idLKnlg014Ntrpl"],
@@ -51,7 +51,6 @@
   ["NMTOKEN//xsd","dirTchInf/McshTchInf000039.last.html#idDttpXsdNMTOKEN"],
   ["NNDI-(Net-National-Disposable-Income)@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-NNDI"],
   ["NNI-(Net-National-Income)@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-NNI"],
-  ["NODE!⇒Systnode","dirCor/McshCor000011.last.html#idSystnode"],
   ["NOE-(Non-Observed-Economy)@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-NOE"],
   ["NOK!=Norway-Krone-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
   ["NPC!=National-People's-Congress-of-China!⇒Chnaadmnnpc","dirStn/McshStn000031.last.html#idChnaadmnatt006"],
@@ -1511,6 +1510,7 @@
   ["nociceptor-neuronSensory","dirHlth/McshHlth000019.last.html#idSysNrvsatt076004Ncpr"],
   ["nociceptorOgsm","dirOgm/McshOgm000007.last.html#idCellOgm009001Pain"],
   ["nociceptorOgsm'20_last_inherited","dirOgm/McshOgm000007.last.html#idCellOgm009001Pain"],
+  ["node!⇒Systnode","dirCor/McshCor000011.last.html#idSystnode"],
   ["node-app-running","dirTchInf/McshTchInf000012.last.html#idLJsndpgmexc"],
   ["node-modules-directory","dirTchInf/McshTchInf000012.last.html#idLJsndnode_modules"],
   ["node-modules-folder","dirTchInf/McshTchInf000012.last.html#idLJsndnode_modules"],
