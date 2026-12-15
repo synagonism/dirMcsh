@@ -1,5 +1,5 @@
 [
-  [";lagEngl15ou","O|o",5240,"2026-12-13"],
+  [";lagEngl15ou","O|o",5240,"2026-12-14"],
   ["O8-Oxygen-ChmcElry!⇒ChmcElrO8","dirNtr/McshNtr000007.last.html#idChmElrOxygen"],
   ["OBO--ontology-language","dirTchInf/McshTchInf000039.last.html#idLKnlg010Obol"],
   ["OBOR!=one-belt-one-road!⇒Chnabri","dirStn/McshStn000031.last.html#idChnaEconatt033"],
@@ -2592,7 +2592,7 @@
   ["OgznAgro.sector!⇒sectorAgro","dirStn/McshStn000015.last.html#idOznPdn025SctrAgri"],
   ["OgznAgro.specific","dirStn/McshStn000015.last.html#idOznPdn012sptr"],
   ["OgznAgro:generic","dirStn/McshStn000015.last.html#idOznPdn012gntr"],
-  ["OgznAi!⇒AiOgzn","dirTchInf/McshTchInf000036.last.html#idTechAiozn"],
+  ["OgznAi!⇒Aiogzn","dirTchInf/McshTchInf000036.last.html#idTechAiozn"],
   ["OgznAuto!⇒Algoogzn","dirStn/McshStn000019.last.html#idSocAlgo007"],
   ["OgznBank","dirStn/McshStn000028.last.html#idOznFin001"],
   ["OgznBank'49_last_inherited","dirStn/McshStn000028.last.html#idOznFin001"],

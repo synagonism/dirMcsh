@@ -1,5 +1,5 @@
 [
-  [";lagEngl18ar","R|r",3552,"2026-12-13"],
+  [";lagEngl18ar","R|r",3552,"2026-12-15"],
   ["R&D!=research-and-development","dirStn/McshStn000015.last.html#idOznPdnatt037"],
   ["R&amp;D-(Research-and-development)@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-RandD"],
   ["R-phrase@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrR_phrase"],
@@ -783,8 +783,8 @@
   ["RltnMappingFalse'10_last_inherited","dirCor/McshCor000005.last.html#idRlnMpgFals"],
   ["RltnMappingTrue!=RltnMapping.true","dirCor/McshCor000005.last.html#idRlnMpgTrue"],
   ["RltnMappingTrue'10_last_inherited","dirCor/McshCor000005.last.html#idRlnMpgTrue"],
-  ["RltnMcsThenAttribute!=Mcsattr'36_relation","dirCor/McshCor000002.last.html#idMcsattrln"],
-  ["RltnMcsThenPart!=McsattPart'36_relation","dirCor/McshCor000002.last.html#idMcsprtrln"],
+  ["RltnMcsThenAttribute!=Mcsattr'35_relation","dirCor/McshCor000002.last.html#idMcsattrln"],
+  ["RltnMcsThenPart!=McsattPart'35_relation","dirCor/McshCor000002.last.html#idMcsprtrln"],
   ["RltnMeasuring!=ActgMeasuring'08_relation","dirCor/McshCor000009.last.html#idGnrcmsrgactrln"],
   ["RltnMeasuring.quantity!⇒RltnQuant","dirCor/McshCor000009.last.html#idGnrcmsrgactrlnQuant"],
   ["RltnMultiplication!=RltnAddition.multiplication","dirCor/McshCor000005.last.html#idRlnAdtnMpn"],

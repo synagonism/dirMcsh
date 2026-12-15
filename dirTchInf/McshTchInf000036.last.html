@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mcsh.techAI!=artificial-intelligence
-    (McshTchInf000036.0-66-0.2026-09-07 draft)</title>
+    (McshTchInf000036.0-67-0.2026-12-14 draft)</title>
   <meta name="keywords" content="artificial-intelligence, techAI, modelConceptSenso, Hitp_Mcs, synagonism">
   <link rel="stylesheet" href="/dirMcshmgr/mMcsh2.css">
 </head>
@@ -642,15 +642,15 @@
     <br>* GPAI,
     <a class="clsHide" href="#idTechAiozndsn"></a></p>
   <p id="idTechAioznnam">name::
-    <br>* McshEngl.techAI'22_organization!⇒AiOgzn,
-    <br>* McshEngl.AiOgzn!=techAI'22_organization,
-    <br>* McshEngl.AI-organization!⇒AiOgzn,
-    <br>* McshEngl.OgznAi!⇒AiOgzn,
-    <br>* McshEngl.techAI'organization!⇒AiOgzn,
+    <br>* McshEngl.techAI'22_organization!⇒Aiogzn,
+    <br>* McshEngl.Aiogzn!=techAI'22_organization,
+    <br>* McshEngl.AI-organization!⇒Aiogzn,
+    <br>* McshEngl.OgznAi!⇒Aiogzn,
+    <br>* McshEngl.techAI'organization!⇒Aiogzn,
     <a class="clsHide" href="#idTechAioznnam"></a></p>
 
   <section id="idTechAiAmil">
-  <h2 id="idTechAiAmilH2">AiOgzn.AMI_Labs
+  <h2 id="idTechAiAmilH2">Aiogzn.AMI_Labs
     </h2>
   <p id="idTechAiAmildsn">description::
     <br>× Mcsh-creation: {2026-03-16}
@@ -724,30 +724,196 @@
     <br>[{2026-03-16 retrieved} https://chatgpt.com/c/69b79d56-b7c8-8396-9235-6358fb25bc1e]
     <a class="clsHide" href="#idTechAiAmildsn"></a></p>
   <p id="idTechAiAmilnam">name::
-    <br>* McshEngl.AMI-Labs,
-    <br>* McshEngl.Advanced-Machine-Intelligence-Labs,
-    <br>* McshEngl.AiOgzn.AMI_Labs,
+    <br>* McshEngl.AMI-Labs!⇒Aiamil,
+    <br>* McshEngl.Aiamil!=AMI-Labs,
+    <br>* McshEngl.Advanced-Machine-Intelligence-Labs!⇒Aiamil,
+    <br>* McshEngl.Aiogzn.AMI_Labs!⇒Aiamil,
     <a class="clsHide" href="#idTechAiAmilnam"></a></p>
+ 
+  <section id="idTechAiAmilwldmdl">
+  <h3 id="idTechAiAmilwldmdlH3">world-model of Aiamil
+    </h3>
+  <p id="idTechAiAmilwldmdldsn">description::
+    <br>× Mcsh-creation: {2026-12-14}
+    <br>## 3. Core Technology: “World Models”
+    <br>AMI Labs focuses on **world models**, a type of AI architecture that learns how the real world works by observing data like **video, sensor signals, and spatial information**. ([Built In][1])
+    <br>Key characteristics of world-model AI:
+    <br>* Learn **cause-and-effect relationships**
+    <br>* Predict outcomes of actions
+    <br>* Enable **planning and autonomous decision-making**
+    <br>* Work better for **robotics, automation, and physical environments**
+    <br>This is meant to move beyond traditional **Large Language Models (LLMs)** that primarily predict the next word in text. ([AI Business Weekly][4])
+    <br>[{2026-03-16 retrieved} https://chatgpt.com/c/69b79d56-b7c8-8396-9235-6358fb25bc1e]
+    <br>===
+    <br>In the JEPA context, a "world model" refers to an **internal simulator that learns the laws of how the world evolves within an abstract representation space**. It does not generate pixels or text; instead, it predicts future states in latent space and allows an agent to "imagine" the consequences of actions before acting.
+    <br>
+    <br>### Core Definition and Positioning
+    <br>A world model is a learned system that predicts "what will happen next" given an agent's observations and actions. Its key value lies in **replacing expensive real-world interactions with low-cost internal simulation**: robots can practice skills in imagination, autonomous driving systems can project forward a few seconds to weigh risks, and scientific experiments can be pre-validated in simulation.
+    <br>Yann LeCun positions JEPA as the path to building world models. He argues that LLMs trained on text cannot truly understand the physical world, while JEPA learns abstract representations of future states directly from sensor data such as images and video. The world model in a JEPA-based agent resides within an architecture containing perception, memory, actor, and cost modules; the agent uses the world model to simulate the consequences of actions and select the most promising actions.
+    <br>
+    <br>### How JEPA World Models Work
+    <br>The core mechanism of JEPA world models is **prediction in representation space**:
+    <br>- **Context encoder** processes the visible portion of the input
+    <br>- **Predictor** predicts the representation vectors of hidden or future portions based on context
+    <br>- **Target encoder** provides the true target representations (typically updated via EMA)
+    <br>The loss is computed in the representation space (such as L2 distance), so the model is forced to learn semantic features and ignore unpredictable pixel-level details. For example, it need not predict which leaf moves, only that "the tree is a tree in wind".
+    <br>This approach differs fundamentally from generative world models. Generative methods (such as video generation or diffusion models) predict in pixel space; LeCun argues that transformer models predicting future video frames produce "a blurry mess" because they have no idea what is actually happening and can only compute an "average". JEPA avoids this problem by predicting in abstract space.
+    <br>
+    <br>### Key Evidence: V-JEPA 2 and Planning Capabilities
+    <br>V-JEPA 2 is the most direct validation of the JEPA world model. It was pretrained on **over 1 million hours** of internet video, then post-trained with a small amount of robot interaction data to obtain an action-conditioned world model (V-JEPA 2-AC).
+    <br>Key results include:
+    <br>- **Motion understanding**: 77.3 top-1 accuracy on Something-Something v2
+    <br>- **Human action anticipation**: 39.7 recall-at-5 on Epic-Kitchens-100, achieving state-of-the-art
+    <br>- **Zero-shot robot planning**: After training with only **62 hours** of robot video, it achieved zero-shot grasping planning for a robotic arm
+    <br>This demonstrates that world models learned from internet-scale video can transfer to physical world planning, requiring only a small amount of interaction data to "ground" them.
+    <br>
+    <br>### Capability Boundaries and Criticisms
+    <br>JEPA world models have clear limitations:
+    <br>**Planning range is limited**. Research finds that world models guide action selection reliably only when the goal lies within or slightly beyond the imagined trajectory. With 5-step rollouts, the model can reliably rank actions only for targets **5 to 10 control steps** ahead, while actual task goals are typically **16 to 53 steps** away. Even with perfect prediction (using a real simulator), success rates drop from 92% to 41% as targets move from 5 steps to 20 steps ahead.
+    <br>**Physical understanding remains insufficient**. Current world models still make errors on basic physical attributes such as mass, friction, rigidity, and gravity, creating a "visual plausibility trap"—looking reasonable but violating physical rules. Causal reasoning is also weak; most models learn correlations of "what usually happens next given state and action" rather than intervention and counterfactual capabilities of "what would happen if I actively changed a variable".
+    <br>**Philosophical critique**. Some scholars argue that JEPA's predictive paradigm is fundamentally limited: statistical prediction cannot yield causal understanding, because causation is a cognitive label imposed through intervention, not a pattern extracted from observation. V-JEPA's accuracy dropped from 98% on IntPhys to near chance on IntPhys 2, illustrating the fragility of the predictive paradigm when facing novel situations.
+    <br>
+    <br>### Relationship with Other World Model Approaches
+    <br>Current world models are not a single paradigm but multiple parallel routes:
+    <br>| Route | Representative | Characteristics |
+    <br>| Abstract representation prediction | V-JEPA 2 | Predicts in latent space, no pixel reconstruction |
+    <br>| Action-conditioned video generation | Genie 3 | Generates controllable video, consistency up to several minutes |
+    <br>| 3D/4D spatial | World Labs Atlas | Explicitly reconstructs and simulates 3D space |
+    <br>| Physics engine fusion | Genesis, Newton | Physics engine provides physically compliant simulation |
+    <br>| World action models | NVIDIA DreamZero | Jointly predicts observations and actions |
+    <br>JEPA belongs to the "abstract representation prediction" route, with its core advantage being **computational efficiency** and **semantic abstraction**, but its planning range and physical precision remain its weaknesses.
+    <br>[{2026-12-14 retrieved} https://chat.deepseek.com/a/chat/s/184cd019-78d7-4303-b8fc-a9e2bb0de04f]
+    <a class="clsHide" href="#idTechAiAmilwldmdldsn"></a></p>
+  <p id="idTechAiAmilwldmdlnam">name::
+    <br>* McshEngl.Aiamil'world_model,
+    <br>* McshEngl.world-model--of-AMI-labs,
+    <a class="clsHide" href="#idTechAiAmilwldmdlnam"></a></p>
   </section>
+ 
+  <section id="idTechAiAmilLcnyn">
+  <h3 id="idTechAiAmilLcnynH3">Yann_LeCun of Aiamil
+    </h3>
+  <p id="idTechAiAmilLcnyndsn">description::
+    <br>× Mcsh-creation: {2026-12-14}
+    <br>"**Yann LeCun — Overview**
+    <br>**Yann LeCun is a French-American computer scientist, deep learning pioneer and one of the most influential figures in modern artificial intelligence.** He is frequently described as one of the three godfathers of AI, alongside Geoffrey Hinton and Yoshua Bengio.
+    <br>He is particularly influential today because he challenges the idea that large language models (LLMs), such as those powering ChatGPT, are sufficient to achieve human-level intelligence.
+    <br>
+    <br>## **1. Profile**
+    <br>|                     | Details                                                               |
+    <br>| Born                | 8 July 1960, France                                                   |
+    <br>| Age                 | 66                                                                    |
+    <br>| Education           | PhD in Computer Science, 1987                                         |
+    <br>| Current position    | Executive Chairman of AMI Labs                                        |
+    <br>| Academic position   | Professor at New York University                                      |
+    <br>| Former position     | Chief AI Scientist at Meta                                            |
+    <br>| Highest distinction | 2018 Turing Award                                                     |
+    <br>| Specializations     | Deep learning, computer vision, world models, autonomous intelligence |
+    <br>He led AI research at Meta for over a decade before leaving to pursue a different approach to advanced artificial intelligence.&#x20;
+    <br>
+    <br>## **2. Major scientific contributions**
+    <br>| Contribution                         | Significance                                                           |
+    <br>| Convolutional Neural Networks (CNNs) | Pioneered foundational technology for modern computer vision.          |
+    <br>| LeNet                                | Early successful neural network for handwritten character recognition. |
+    <br>| Deep learning                        | Helped establish neural networks as the dominant paradigm in AI.       |
+    <br>| Self-supervised learning             | Learning from observations without manually labelled data.             |
+    <br>| Energy-based models                  | Alternative mathematical framework for machine intelligence.           |
+    <br>| JEPA                                 | Architecture designed to learn abstract representations of the world.  |
+    <br>His research helped lay the foundations for facial recognition, medical image analysis, autonomous driving and industrial automation.&#x20;
+    <br>
+    <br>## **3. Career timeline**
+    <br>1987
+    <br>Receives his PhD in computer science in Paris.
+    <br>1988
+    <br>Joins Bell Labs and pioneers convolutional neural networks.
+    <br>2003
+    <br>Becomes a professor at New York University.
+    <br>2013
+    <br>Founds Facebook AI Research (FAIR).
+    <br>2018
+    <br>Receives the Turing Award alongside Hinton and Bengio.
+    <br>2022
+    <br>Presents his vision for autonomous machine intelligence.
+    <br>2025–26
+    <br>Departs Meta and co-founds AMI Labs.
+    <br>
+    <br>## **4. His vision for the future of AI**
+    <br>LeCun believes that today's language models are an important technological achievement, but not the ultimate architecture for human-level intelligence.
+    <br>He argues that advanced AI must possess five fundamental capabilities:
+    <br>- Understanding the physical world.
+    <br>- Persistent memory.
+    <br>- Common-sense reasoning.
+    <br>- Predicting the consequences of actions.
+    <br>- Planning to achieve complex objectives.
+    <br>His preferred approach is based on **world models** and **JEPA (Joint Embedding Predictive Architecture)**.
+    <br>
+    <br>### **Traditional LLM vs. LeCun's vision**
+    <br>**Language model**
+    <br>Text input
+    <br>Neural network
+    <br>Next-token prediction
+    <br>**World-model AI**
+    <br>World observations
+    <br>Abstract world model
+    <br>Predict outcomes
+    <br>Plan and act
+    <br>Simplified comparison of the two approaches. They are not necessarily mutually exclusive.
+    <br>For example, rather than learning about gravity exclusively by reading text, an AI system could learn physical relationships by observing objects falling, moving and interacting.
+    <br>LeCun believes this approach could unlock substantially more capable robotics and autonomous systems. Whether it will ultimately outperform LLM-based architectures remains an open scientific question.&#x20;
+    <br>
+    <br>## **5. AMI Labs — his new venture**
+    <br>As of December 2026, LeCun is Executive Chairman of **Advanced Machine Intelligence (AMI Labs)**, a Paris-based AI startup.
+    <br>Funding announced March 2026
+    <br># **$1.03B**
+    <br>Pre-money valuation at that round
+    <br># **$3.5B**
+    <br>Potential applications
+    <br>Robotics, industrial automation, autonomous vehicles and physical-world intelligence.
+    <br>Its central technological bet is that the next major AI breakthrough will come from systems capable of modelling reality, reasoning and planning, rather than simply scaling language models.&#x20;
+    <br>
+    <br>## **6. His position on AI safety**
+    <br>LeCun is considerably less concerned about AI-driven human extinction than his fellow Turing Award recipients.
+    <br>| AI researcher   | General position                                                           |
+    <br>| Yann LeCun      | Optimistic about AI; skeptical of extinction scenarios.                    |
+    <br>| Geoffrey Hinton | Deeply concerned about superintelligence and loss of human control.        |
+    <br>| Yoshua Bengio   | Advocates strong safety research and safeguards against advanced AI risks. |
+    <br>LeCun is also a strong supporter of open-source AI and argues against concentrating control of artificial intelligence in a handful of corporations.&#x20;
+    <br>
+    <br>## **7. Recommended reading**
+    <br>| Resource                                                                                                                                              | Subject                              |
+    <br>| [A Path Towards Autonomous Machine Intelligence](https://openreview.net/pdf?id=BZ5a1r-kVsf\&utm_source=chatgpt.com)                                   | His technical vision for advanced AI |
+    <br>| [Learning Abstractions](https://www.amacad.org/publication/daedalus/learning-abstractions-conversation-yann-lecun?utm_source=chatgpt.com)             | His philosophy of intelligence       |
+    <br>| [MIT Technology Review interview, 2026](https://www.technologyreview.com/2026/01/22/1131661/yann-lecuns-new-venture-ami-labs/?utm_source=chatgpt.com) | AMI Labs and the future beyond LLMs  |
+    <br>| [How Could Machines Achieve Human Intelligence?](https://www.youtube.com/watch?v=eDY9FUT5ces\&utm_source=chatgpt.com)                                 | Video lecture                        |
+    <br>**Why he matters:** LeCun helped create the technological foundations of the current AI revolution and is now challenging its dominant paradigm. If his world-model approach succeeds, it could represent a major transition from AI that primarily processes information to AI that understands, predicts and acts within the physical world."
+    <a class="clsHide" href="#idTechAiAmilLcnyndsn"></a></p>
+  <p id="idTechAiAmilLcnynnam">name::
+    <br>* McshEngl.Aiamil'Yann_LeCun!⇒Humn1960LeCun,
+    <br>* McshEngl.Humn1960LeCun!=Aiamil'Yann_LeCun,
+    <br>* McshEngl.LeCun.Yann.1960!⇒Humn1960LeCun,
+    <br>* McshEngl.Yann_LeCun!⇒Humn1960LeCun,
+    <a class="clsHide" href="#idTechAiAmilLcnynnam"></a></p>
+ </section>
+ </section>
 
-  <section id="idTechAiAiOgzn2">
-  <h2 id="idTechAiAiOgzn2H2">AiOgzn.AI2
+  <section id="idTechAiAiogzn2">
+  <h2 id="idTechAiAiogzn2H2">Aiogzn.AI2
     </h2>
-  <p id="idTechAiAiOgzn2dsn">description::
+  <p id="idTechAiAiogzn2dsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>"The Allen Institute for AI (AI2) was Paul Allen’s brainchild. Emboldened by the success of the Allen Institute for Brain Science, Paul wanted to launch an independent inquiry into the nature of the mind based on AI. In essence, he decided to hedge his bets as to whether neuroscience or AI (or both) would yield breakthrough insights into the nature of intelligence.
     <br>... Today AI2 employs over 200 researchers, engineers, and support staff over multiple sites, and is recognized worldwide as a premiere AI research organization. Its research scope has grown, adding new programs in computer vision and perception (PRIOR), commonsense reasoning (Mosaic), natural language processing (AllenNLP), and most recently AI for the Environment, as well as launching a new branch in Israel (AI2 Israel). Most importantly, AI2 has produced, and continues to produce, many high-impact results that have significantly altered the course of the field, described throughout this book. Paul Allen was the visionary who created AI2 and had the courage to turn his AI dreams into a reality, and until his tragic passing in 2018 he keenly followed our work and regularly challenged us all to strive for breakthroughs. The research collected here summarizes many of our important results to date, and I think he would be proud. But then he would immediately follow that with his characteristic, relentless push forward, reflective of a true visionary: "So what's next?""
     <br>[{2023-06-29 retrieved} https://works.allenai.org/]
-    <a class="clsHide" href="#idTechAiAiOgzn2dsn"></a></p>
-  <p id="idTechAiAiOgzn2nam">name::
+    <a class="clsHide" href="#idTechAiAiogzn2dsn"></a></p>
+  <p id="idTechAiAiogzn2nam">name::
     <br>* McshEngl.AI2,
     <br>* McshEngl.AI2-Allen-Institute-for-AI,
-    <br>* McshEngl.AiOgzn.AI2,
-    <a class="clsHide" href="#idTechAiAiOgzn2nam"></a></p>
+    <br>* McshEngl.Aiogzn.AI2,
+    <a class="clsHide" href="#idTechAiAiogzn2nam"></a></p>
   </section>
 
   <section id="idTechAioznGpai">
-  <h2 id="idTechAioznGpaiH2">AiOgzn.GPAI
+  <h2 id="idTechAioznGpaiH2">Aiogzn.GPAI
     </h2>
   <p id="idTechAioznGpaidsn">description::
     <br>× Mcsh-creation: {2026-10-04}
@@ -760,12 +926,12 @@
     <br>* McshEngl.GPAI!⇒OgznGpai,
     <br>* McshEngl.GPAI-Global-Partnership-on-Artificial-Intelligence!⇒OgznGpai,
     <br>* McshEngl.Global-Partnership-on-Artificial-Intelligence!⇒OgznGpai,
-    <br>* McshEngl.AiOgzn.GPAI!⇒OgznGpai,
+    <br>* McshEngl.Aiogzn.GPAI!⇒OgznGpai,
     <a class="clsHide" href="#idTechAioznGpainam"></a></p>
   </section>
 
   <section id="idTechAioznOpnai">
-  <h2 id="idTechAioznOpnaiH2">AiOgzn.OpenAI
+  <h2 id="idTechAioznOpnaiH2">Aiogzn.OpenAI
     </h2>
   <p id="idTechAioznOpnaidsn">description::
     <br>× Mcsh-creation: {2026-10-04}
@@ -776,7 +942,7 @@
   <p id="idTechAioznOpnainam">name::
     <br>* McshEngl.OgznOpenai,
     <br>* McshEngl.OpenAI!⇒OgznOpenai,
-    <br>* McshEngl.AiOgzn.OpenAI!⇒OgznOpenai,
+    <br>* McshEngl.Aiogzn.OpenAI!⇒OgznOpenai,
     <a class="clsHide" href="#idTechAioznOpnainam"></a></p>
   <p id="idTechAioznOpnaiwpa">addressWpg::
     <br>* https://blog.finxter.com/creating-a-simple-diet-bot-in-your-terminal-with-openais-api/,
