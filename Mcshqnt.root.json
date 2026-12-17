@@ -1,12 +1,12 @@
 [
-  [";qntAGG",139537,"2026-12-15"],
+  [";qntAGG",139682,"2026-12-17"],
   ["Mcsh000000.last.html",20],
   ["Mcsh000001.last.html",1],
-  ["dirCor",2718],
+  ["dirCor",2720],
   ["dirEdu",1062],
   ["dirHlth",4256],
   ["dirHmn",417],
-  ["dirLag",11002],
+  ["dirLag",11026],
   ["dirNtr",926],
   ["dirOgm",1027],
   ["dirStn",23194],
@@ -14,5 +14,5 @@
   ["dirTch",135],
   ["dirTchInf",51978],
   ["dirTchPrgm",615],
-  ["dirWrdidx",39389]
+  ["dirWrdidx",39508]
 ]

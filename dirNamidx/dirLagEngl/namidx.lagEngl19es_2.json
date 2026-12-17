@@ -1,5 +1,5 @@
 [
-  [";lagEngl19es_2","stdRfc..t",1351,"2026-12-14"],
+  [";lagEngl19es_2","stdRfc..t",1352,"2026-12-17"],
   ["steak!⇒meatSteak","dirHlth/McshHlth000013.last.html#idFoodHmn148"],
   ["steal!~verbEnglC.steal'1","dirLag/McshLag000024.last.html#idLEnglverbC_115"],
   ["steal.TurkVerb!=çalmak","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
@@ -1108,6 +1108,7 @@
   ["syntax-of-doing!⇒Dongsntx","dirCor/McshCor000004.last.html#idDngstx"],
   ["syntax-of-relation!⇒Rltnsntx","dirCor/McshCor000005.last.html#idRlnstx"],
   ["syntax-of-time--verb-argument!⇒SntxVaTime","dirLag/McshLag000007.last.html#idLHnmdvrbagtTimesntx"],
+  ["syntax-tree!⇒Hmdlsntx","dirLag/McshLag000007.last.html#idLHnmdsxtr"],
   ["syntax-tree--of-Afa0lago!⇒Afa0sntx","dirLag/McshLag000040.last.html#idLAfa0sxtr"],
   ["syntax-tree--of-Arablago!⇒Arabsntx","dirLag/McshLag000036.last.html#idLArabsxtr"],
   ["syntax-tree--of-Asa0lago!⇒Asa0sntx","dirLag/McshLag000042.last.html#idLAsa0sxtr"],
@@ -1226,7 +1227,7 @@
   ["syntaxDongFct!=argtFuncting'05_syntax","dirCor/McshCor000004.last.html#idDngFctgstx"],
   ["syntaxElln!⇒Ellnsntx","dirLag/McshLag000020.last.html#idLEllnsxtr"],
   ["syntaxEngl!⇒Englsntx","dirLag/McshLag000011.last.html#idLEnglsxtr"],
-  ["syntaxVerb!=Hmdlverb'10_syntax","dirLag/McshLag000007.last.html#idLHnmdverbstx"],
+  ["syntaxVerb!=Hmdlverb'34_syntax","dirLag/McshLag000007.last.html#idLHnmdverbstx"],
   ["syntaxZhon!⇒Zhonsntx","dirLag/McshLag000018.last.html#idLZhonsxtr"],
   ["syntheses!~nounEnglC1.synthesis'2","dirLag/McshLag000024.last.html#idLEnglnounC1_222"],
   ["synthesis!~nounEnglC1.synthesis'1","dirLag/McshLag000024.last.html#idLEnglnounC1_222"],

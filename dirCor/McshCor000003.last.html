@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mcsh.entity
-    (McshCor000003.2-6-0.2026-12-13)</title>
+    (McshCor000003.2-8-0.2026-12-16)</title>
   <meta name="keywords" content="entity, modelConceptSenso, Hitp_Mcs, synagonism">
   <link rel="stylesheet" href="/dirMcshmgr/mMcsh2.css">
 </head>
@@ -154,6 +154,8 @@
   <p id="idEntattdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>===
+    <br>· <span class="clsColorRed">attribute</span> of entity\a\ is any other ENTITY related with it\a\.
+    <br>===
     <br>* entity'attributeInherited,
     <br>===
     <br>* entity'attributeOwn,
@@ -173,13 +175,12 @@
     <br>* entity;;parent,
     <br>===
     <br>* entity;child,
-    <br>===
-    <br>· <span class="clsColorRed">attribute of entity\a\</span> is any other ENTITY related with it\a\.
     <a class="clsHide" href="#idEntattdsn"></a></p>
   <p id="idEntattnam">name::
     <br>* McshEngl.entity'01_attribute!⇒Enttattr,
     <br>* McshEngl.Enttattr!=entity'01_attribute,
     <br>* McshEngl.Enttattr'entity'01_attribute,
+    <br>* McshEngl.attribute!⇒Enttattr,
     <br>* McshEngl.attribute.lagoSngu!=eu!⇒Enttattr,
     <br>* McshEngl.attribute.lagoElln!=χαρακτηριστικό!το!⇒Enttattr,
     <br>* McshEngl.entity'attribute!⇒Enttattr,
@@ -364,6 +365,38 @@
     <br>* Map the etymology directly to **DDD / OOP modeling principles**"
     <br>[{2025-12-12 retrieved} https://chatgpt.com/c/693c41f0-1ab4-8326-8405-7b06bd9550ca]
     <a class="clsHide" href="#idEntattnam"></a></p>
+
+  <section id="idEntattattr">
+  <h2 id="idEntattattrH2">01_attribute of Enttattr
+    </h2>
+  <p id="idEntattattrdsn">description::
+    <br>× Mcsh-creation: {2026-12-16}
+    <br>===
+    <br>* Enttattr'attributeInherited,
+    <br>===
+    <br>* Enttattr'attributeOwn,
+    <br>===
+    <br>* Enttattr'attributeChain,
+    <br>===
+    <br>* Enttattr:generic,
+    <br>===
+    <br>* Enttattr:genericChain,
+    <br>===
+    <br>* Enttattr.specific,
+    <br>===
+    <br>* Enttattr//whole,
+    <br>===
+    <br>* Enttattr/part,
+    <br>===
+    <br>* Enttattr;;parent,
+    <br>===
+    <br>* Enttattr;child,
+    <a class="clsHide" href="#idEntattattrdsn"></a></p>
+  <p id="idEntattattrnam">name::
+    <br>* McshEngl.Enttattr'01_attribute,
+    <br>* McshEngl.Enttattr'attribute,
+    <a class="clsHide" href="#idEntattattrnam"></a></p>
+  </section>
 
   <section id="idEntattLsti">
   <h2 id="idEntattLstiH2">02_expression (LAST_INHERITED) of Enttattr (<a class="clsPreview" href="#idEntexrn">link</a>)
@@ -594,6 +627,8 @@
     <br>* specifics-division--of-entity,
     <br>===
     <br>* attribute.doingNo!@McshCor000003.last.html#idEntDngN,
+    <br>===
+    <br>* Enttattr.Mcsattr!@McshCor000002.last.html#idMcsatt,
     <a class="clsHide" href="#idEntattsptr"></a></p>
   </section>
 

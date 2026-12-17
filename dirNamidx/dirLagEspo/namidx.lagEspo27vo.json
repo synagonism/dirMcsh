@@ -1,10 +1,10 @@
 [
-  [";lagEspo27vo","V|v",7,"2026-12-07"],
+  [";lagEspo27vo","V|v",7,"2026-12-16"],
   ["vento!⇒wind","dirNtr/McshNtr000015.last.html#idErthamfrwind"],
   ["verbo!⇒Hmdlverb","dirLag/McshLag000007.last.html#idLHnmdverb"],
   ["verda!⇒colorGreen","dirNtr/McshNtr000005.last.html#idSysMols009clrGren"],
   ["veturilo!⇒vehicle","dirTch/McshTch000003.last.html#idMchn001"],
   ["vomi!⇒DissVomiting","dirHlth/McshHlth000011.last.html#idDssHmn284"],
   ["vortaro!⇒wordary","dirLag/McshLag000007.last.html#idLHnmdwrdIdx"],
-  ["vorto!⇒word","dirLag/McshLag000007.last.html#idLHnmdwrd"]
+  ["vorto!⇒Hmdlword","dirLag/McshLag000007.last.html#idLHnmdwrd"]
 ]
