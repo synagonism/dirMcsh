@@ -1,5 +1,5 @@
 [
-  [";lagEngl11kei","K|k",2221,"2026-12-12"],
+  [";lagEngl11kei","K|k",2221,"2026-12-19"],
   ["K!=1000!=Kilo!=thousand","dirCor/McshCor000010.last.html#idQntNbr1000"],
   ["K-kilo=x1000","dirCor/McshCor000010.last.html#idQntRlvMlplKilo"],
   ["K12-education","dirStn/McshStn000042.last.html#idSctrEduBasc"],
@@ -2139,9 +2139,9 @@
   ["know.TurkVerb!=bilmek","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
   ["know.lagoElln!=γνωρίζω!⇒RltnKnow","dirHmn/McshHmn000002.last.html#idHmnatt148"],
   ["know.lagoZhon!=rènshí-认识!⇒RltnKnow","dirHmn/McshHmn000002.last.html#idHmnatt148"],
-  ["knower-Hnmdlago!⇒Hmdlimpler","dirLag/McshLag000007.last.html#idLHnmdiplr"],
   ["knower-of-Ellnlago!⇒Ellnimpler","dirLag/McshLag000020.last.html#idLEllnknwr"],
   ["knower-of-Engllago!⇒Englimpler","dirLag/McshLag000011.last.html#idLEnglknwr"],
+  ["knower-of-Hnmdlago!⇒Hmdlimpler","dirLag/McshLag000007.last.html#idLHnmdiplr"],
   ["knower-of-Zhonlago!⇒Zhonimpler","dirLag/McshLag000018.last.html#idLZhonknwr"],
   ["knowing!~verbEnglC.know'4","dirLag/McshLag000024.last.html#idLEnglverbC_62"],
   ["knowing-relation!⇒RltnKnow","dirHmn/McshHmn000002.last.html#idHmnatt148"],

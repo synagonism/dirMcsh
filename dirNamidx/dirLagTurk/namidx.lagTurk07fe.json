@@ -1,5 +1,5 @@
 [
-  [";lagTurk07fe","F|f",15,"2026-12-07"],
+  [";lagTurk07fe","F|f",15,"2026-12-18"],
   ["Fransa!⇒SoctFrac","dirStn/McshStn000037.last.html#idOverview"],
   ["fakat!~ConjTurk!⇒RltnOpposition","dirCor/McshCor000005.last.html#idRlnOpsn"],
   ["fark-etmek!=to-notice","dirLag/McshLag000030.last.html#idLTurkverbCompdsn"],
@@ -13,6 +13,6 @@
   ["fiil.Türkçe!⇒Turkverb","dirLag/McshLag000030.last.html#idLTurkverb"],
   ["firar-etmek!=to-flee","dirLag/McshLag000030.last.html#idLTurkverbCompdsn"],
   ["flört-etmek!=to-flirt","dirLag/McshLag000030.last.html#idLTurkverbCompdsn"],
-  ["fonksiyon!⇒functing","dirCor/McshCor000004.last.html#idDngFctg"],
+  ["fonksiyon!⇒DongFuncting","dirCor/McshCor000004.last.html#idDngFctg"],
   ["fırlamak!=to-pop-out;to-fly-out","dirLag/McshLag000030.last.html#idLTurkverbsptr"]
 ]
