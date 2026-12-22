@@ -1,12 +1,19 @@
 
 dirLag/McshLag000007.last.html
-dirLag/McshLag000009.last.html
+dirLag/McshLag000008.last.html
 dirLag/McshLag000010.last.html
+dirLag/McshLag000011.last.html
 dirLag/McshLag000012.last.html
+dirLag/McshLag000018.last.html
 dirLag/McshLag000020.last.html
+dirLag/McshLag000021.last.html
+dirLag/McshLag000024.last.html
 dirLag/McshLag000027.last.html
-dirLag/McshLag000028.last.html
+dirLag/McshLag000030.last.html
+dirLag/McshLag000031.last.html
+dirLag/McshLag000032.last.html
 dirLag/McshLag000033.last.html
+dirLag/McshLag000034.last.html
 dirLag/McshLag000035.last.html
 dirLag/McshLag000036.last.html
 dirLag/McshLag000037.last.html
