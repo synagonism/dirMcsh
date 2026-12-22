@@ -2293,26 +2293,20 @@
   <p id="idLMcshmngrvldtrdsn">description::
     <br>× Mcsh-creation: {2026-05-23}
     <br>· Checks dirMcsh-knowledge-base for structural and content issues.
-    <br>· Uses Ollama (local AI) for deep semantic checks when --ai flag is used.
+    <br>· Uses DeepSeek (AI) for deep semantic checks when --ai flag is used.
     <br>
     <br>· Usage:
-    <br>* node validator.js &lt;dirMcsh-path&gt;          # fast structural checks only
-    <br>* node validator.js &lt;dirMcsh-path&gt; --ai     # + Ollama AI semantic checks
-    <br>* node validator.js &lt;dirMcsh-path&gt; --file McsXxx000001.last.html  # single file
+    <br>* node validatorMcsh.js &lt;dirMcsh-path&gt;          # fast structural checks only
+    <br>* node validatorMcsh.js &lt;dirMcsh-path&gt; --ai     # + DeepSeek AI semantic checks
+    <br>* node validatorMcsh.js &lt;dirMcsh-path&gt; --file dirCor/McshCor000002.last.html  # single file
+    <br>* node validatorMcsh.js &lt;dirMcsh-path&gt; --file dirCor/McshCor000002.last.html --id idMcs002  # one concept and its parts
+    <br>* node validatorMcsh.js &lt;dirMcsh-path&gt; --list dirManager/validate.txt  # the-files and dirs of a-list
+    <br>* --code MvrwGstr01,Hvre06  # with any of them: only these rules
+    <br>· with one file, a-concept or a-list, MvrwGstr01..04 still read every Mcsh file, because a-generic-chain crosses files.
     <br>
     <br>· Checks:
-    <br>*  S01  FileMcs missing idOverview section
-    <br>*  S02  SectionMcs missing description:: paragraph
-    <br>*  S03  SectionMcs has description:: but it is empty (only placeholder "·")
-    <br>*  S04  SectionMcs missing name:: paragraph
-    <br>*  S05  SectionMcs name:: has zero valid Mcs* entries
-    <br>*  S06  Duplicate McshEngl bareName across entire knowledge base
-    <br>*  S07  Internal link: target file does not exist
-    <br>*  S08  Internal anchor link (#id) not found in target file's oSetIdAll
-    <br>*  S09  File missing &lt;title&gt; version string
-    <br>*  S10  evoluting:: dates not in YYYY-MM-DD format
-    <br>*  S11  para-Mcs has no id attribute (cannot be linked to)
-    <br>*  S12  SectionMcs has no heading
+    <br>* every file: <a class="clsPreview" href="../dirTchInf/McshTchInf000009.last.html#idLMcshmngrvldgHitprule">the-rules of Hitpvalidator</a> (Hvrl),
+    <br>* the-Mcsh files also: <a class="clsPreview" href="../dirTchInf/McshTchInf000009.last.html#idLMcshmngrvldgMcshrule">the-rules of Mcshvalidator</a> (Mvrl).
     <a class="clsHide" href="#idLMcshmngrvldtrdsn"></a></p>
   <p id="idLMcshmngrvldtrnam">name::
     <br>* McshEngl.Mcshmgr'validator.js,
@@ -3742,6 +3736,13 @@
   <p id="idLMcshvmmenuValdCnptdsn">description::
     <br>× Mcsh-creation: {2026-11-26}
     <br>· validate the concept of the cursor | URL bar (or another): report, or fix unambiguous inside it and report.
+    <br>· the-report has the-issues of its section (with its nested sections) and of its parts described elsewhere, and of their parts: 2 levels.
+    <br>  - followed: the-link-headings of an-attribute, "23_manager of Mcswv (link)", and of a-part, "earth//sympan (link)";
+    <br>  - NOT followed: LAST_INHERITED, a-specific "Mcsmgr.Mcsh (link)", a-link to a-whole file.
+    <br>· the-fix changes only the-concept, NOT its parts described elsewhere, with 3 exceptions:
+    <br>  - MvrwGstr02 writes the-specific in the-specific-tree:: of its generic, in any file;
+    <br>  - MvrwGstr03 fixes the-inherited-attributes of the-whole file;
+    <br>  - the-renumbering of its attributes is followed by its specifics, in any file.
     <br>· shortcut: Ctrl+Alt+V C C.
     <a class="clsHide" href="#idLMcshvmmenuValdCnptdsn"></a></p>
   <p id="idLMcshvmmenuValdCnptnam">name::
@@ -3756,6 +3757,8 @@
   <p id="idLMcshvmmenuValdCnptRuledsn">description::
     <br>× Mcsh-creation: {2026-11-26}
     <br>· validate the concept of the cursor | URL bar (or another) with one rule: report, or fix inside it and report.
+    <br>· the-parts of the-concept are reported as in validate_concept.
+    <br>· the-fix of MvrwGstr01 and MvrwGstr02 can write in the-tree of the-other concept, in any file.
     <br>· shortcut: Ctrl+Alt+V C R.
     <a class="clsHide" href="#idLMcshvmmenuValdCnptRuledsn"></a></p>
   <p id="idLMcshvmmenuValdCnptRulenam">name::
@@ -4800,7 +4803,7 @@
     <br>**MvrwGstr01 (`gnsp_then_spgn`, a WARN): if generic G lists specific S, then S must list G as its generic.** The name reads "if gnsp (G has S) then spgn (S has G)."
     <br>**What it checks:**
     <br>1. It reads every `specific-tree::` paragraph in the worldview. G is the concept that paragraph belongs to.
-    <br>2. It looks only at `<br>* …` lines that come after a `<br>===` line, and skips a group whose `===` label contains "address" (web links).
+    <br>2. It looks only at `&lt;br>* …` lines that come after a `&lt;br>===` line, and skips a group whose `===` label contains "address" (web links).
     <br>3. Each linked item on those lines is a specific S.
     <br>4. S passes if any one of these holds:
     <br>   - S's `generic-tree::` names G, by link or as `G:generic`;
@@ -4812,13 +4815,14 @@
     <br>---
     <br>The issue's line is the line of G's `specific-tree::` paragraph. The first message also gives S's generic-tree location as `file:line`.
     <br>---
-    <br>**Example:** in G = car, the `specific-tree::` has `<br>* <a href="#idCarRed">carRed</a>`. Then S = `carRed` must have car in its `generic-tree::`, either directly or through a chain such as carRed → carColored → car.
+    <br>**Example:** in G = car, the `specific-tree::` has `&lt;br>* &lt;a href="#idCarRed">carRed&lt;/a>`. Then S = `carRed` must have car in its `generic-tree::`, either directly or through a chain such as carRed → carColored → car.
     <br>---
     <br>**The other direction is MvrwGstr02 (`spgn_then_gnsp`):** if S's generic tree names G, then G's specific tree must list S.
     <br>---
-    <br>**How to fix:** there is no automatic fix; `createMcsh --code MvrwGstr01` reports NOFIX. You choose one of two edits:
-    <br>- add G to S's `generic-tree::`, if S really is a kind of G;
-    <br>- or remove S from G's `specific-tree::`, if it doesn't belong there."
+    <br>**How to fix:** it is a choice between two edits:
+    <br>- add G to S's `generic-tree::`, if S really is a kind of G: `createMcsh --code MvrwGstr01 --fix` does this one, and skips the unclear cases;
+    <br>- or remove S from G's `specific-tree::`, if it doesn't belong there: by hand.
+    <br>validate-file and validate-concept with fix do NOT run it, because of this choice; the with-rule commands do.
     <a class="clsHide" href="#idLMcshmngrvldgMcshruleWGstr01dsn"></a></p>
   <p id="idLMcshmngrvldgMcshruleWGstr01nam">name::
     <br>* McshEngl.Mvrl.MvrwGstr01_gnsp_then_spgn,
@@ -4834,6 +4838,8 @@
     <br>· 🔶WARN
     <br>· if a-specific S names G as a-direct-generic in its generic-tree::,
     <br>  then G’s specific-tree:: must list S.
+    <br>· fix: createMcsh --code MvrwGstr02 --fix, also in validate-file and validate-concept with fix:
+    <br>  it adds "G.S!@McshDir000000.last.html#id" to G’s specific-tree::, in any file.
     <a class="clsHide" href="#idLMcshmngrvldgMcshruleWGstr02dsn"></a></p>
   <p id="idLMcshmngrvldgMcshruleWGstr02nam">name::
     <br>* McshEngl.Mvrl.MvrwGstr02_spgn_then_gnsp,
