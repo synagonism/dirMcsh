@@ -1822,7 +1822,7 @@
   ["WrkrEmployer'06_last_inherited","dirStn/McshStn000011.last.html#idWkr001"],
   ["WrkrEmployer'contract_of_employment!⇒crctOfservice","dirStn/McshStn000011.last.html#idWkr002att001"],
   ["WrkrEmployerNo!⇒WrkrFreelancer","dirStn/McshStn000011.last.html#idWkr017"],
-  ["WrkrEngn","dirEdu/McshEdu000002.last.html#idSci010wrkr"],
+  ["WrkrEngn!=SciEngn'29_worker","dirEdu/McshEdu000002.last.html#idSci010wrkr"],
   ["WrkrFreelancer","dirStn/McshStn000011.last.html#idWkr017"],
   ["WrkrFreelancer'06_last_inherited","dirStn/McshStn000011.last.html#idWkr017"],
   ["WrkrFreelancer'contract_for_service!⇒crctForservice","dirStn/McshStn000011.last.html#idWkr003att001"],

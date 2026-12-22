@@ -1,5 +1,5 @@
 [
-  [";lagEngl03si_2_2","char.2..char.7",21844,"2026-10-28"],
+  [";lagEngl03si_2_2","char.2..char.7",21849,"2026-12-22"],
   ["char.2 U+0002 control.START OF-TEXT","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0002"],
   ["char.20 U+0014 control.DEVICE CONTROL-FOUR","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0014"],
   ["char.200 U+00C8 &#x00C8; LATIN-CAPITAL-LETTER-E-WITH-GRAVE","dirTchInf/dirUcd/McshUcdU0080.last.html#idU0080U00C8"],
@@ -4318,6 +4318,7 @@
   ["char.29996-yǒng-甬","dirLag/McshLag000021.last.html#idLZhonsylb367"],
   ["char.29997-béng-甭","dirLag/McshLag000021.last.html#idLZhonsylb013"],
   ["char.29999-níng-甯","dirLag/McshLag000021.last.html#idLZhonsylb223"],
+  ["char.2_50 U+0032 DIGIT-TWO","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0032"],
   ["char.3 U+0003 control.END OF-TEXT","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0003"],
   ["char.30 U+001E control.INFORMATION SEPARATOR-TWO","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U001E"],
   ["char.300 U+012C &#x012C; LATIN-CAPITAL-LETTER-I-WITH-BREVE","dirTchInf/dirUcd/McshUcdU0100.last.html#idU0100U012C"],
@@ -11074,6 +11075,7 @@
   ["char.39995-mán-鰻","dirLag/McshLag000021.last.html#idLZhonsylb191"],
   ["char.39997-qiú-鰽","dirLag/McshLag000021.last.html#idLZhonsylb261"],
   ["char.39999-jì-鰿","dirLag/McshLag000021.last.html#idLZhonsylb132"],
+  ["char.3_51 U+0033 DIGIT-THREE","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0033"],
   ["char.4 U+0004 control.END OF-TRANSMISSION","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0004"],
   ["char.40 U+0028 &#x0028; LEFT-PARENTHESIS","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0028"],
   ["char.400 U+0190 &#x0190; LATIN-CAPITAL-LETTER-OPEN-E","dirTchInf/dirUcd/McshUcdU0180.last.html#idU0180U0190"],
@@ -15449,6 +15451,7 @@
   ["char.4997 U+1385 &#x1385; ETHIOPIC-SYLLABLE-BWI","dirTchInf/dirUcd/McshUcdU1380.last.html#idU1380U1385"],
   ["char.4998 U+1386 &#x1386; ETHIOPIC-SYLLABLE-BWEE","dirTchInf/dirUcd/McshUcdU1380.last.html#idU1380U1386"],
   ["char.4999 U+1387 &#x1387; ETHIOPIC-SYLLABLE-BWE","dirTchInf/dirUcd/McshUcdU1380.last.html#idU1380U1387"],
+  ["char.4_52 U+0034 DIGIT-FOUR","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0034"],
   ["char.5 U+0005 control.ENQUIRY","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0005"],
   ["char.50 U+0032 &#x0032; DIGIT-TWO","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0032"],
   ["char.500 U+01F4 &#x01F4; LATIN-CAPITAL-LETTER-G-WITH-ACUTE","dirTchInf/dirUcd/McshUcdU0180.last.html#idU0180U01F4"],
@@ -16578,6 +16581,7 @@
   ["char.5996 U+176C &#x176C; TAGBANWA-LETTER-YA","dirTchInf/dirUcd/McshUcdU1760.last.html#idU1760U176C"],
   ["char.5998 U+176E &#x176E; TAGBANWA-LETTER-LA","dirTchInf/dirUcd/McshUcdU1760.last.html#idU1760U176E"],
   ["char.5999 U+176F &#x176F; TAGBANWA-LETTER-WA","dirTchInf/dirUcd/McshUcdU1760.last.html#idU1760U176F"],
+  ["char.5_53 U+0035 DIGIT-FIVE","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0035"],
   ["char.6 U+0006 control.ACKNOWLEDGE","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0006"],
   ["char.60 U+003C &#x003C; LESS-THAN-SIGN","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U003C"],
   ["char.600 U+0258 &#x0258; LATIN-SMALL-LETTER-REVERSED-E","dirTchInf/dirUcd/McshUcdU0250.last.html#idU0250U0258"],
@@ -21843,5 +21847,6 @@
   ["char.69996 U+1116C &#x1116C; MAHAJANI-LETTER-MA","dirTchInf/dirUcd/McshUcdU11150.last.html#idU11150U1116C"],
   ["char.69997 U+1116D &#x1116D; MAHAJANI-LETTER-RA","dirTchInf/dirUcd/McshUcdU11150.last.html#idU11150U1116D"],
   ["char.69998 U+1116E &#x1116E; MAHAJANI-LETTER-LA","dirTchInf/dirUcd/McshUcdU11150.last.html#idU11150U1116E"],
-  ["char.69999 U+1116F &#x1116F; MAHAJANI-LETTER-VA","dirTchInf/dirUcd/McshUcdU11150.last.html#idU11150U1116F"]
+  ["char.69999 U+1116F &#x1116F; MAHAJANI-LETTER-VA","dirTchInf/dirUcd/McshUcdU11150.last.html#idU11150U1116F"],
+  ["char.6_54 U+0036 DIGIT-SIX","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0036"]
 ]

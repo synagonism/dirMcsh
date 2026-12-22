@@ -1,5 +1,5 @@
 [
-  [";lagEngl03si_2_3","char.7..char.A",8939,"2026-10-28"],
+  [";lagEngl03si_2_3","char.7..char.A",8942,"2026-12-22"],
   ["char.7 U+0007 control.BELL","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0007"],
   ["char.70 U+0046 &#x0046; LATIN-CAPITAL-LETTER-F","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0046"],
   ["char.700 U+02BC &#x02BC; MODIFIER-LETTER-APOSTROPHE","dirTchInf/dirUcd/McshUcdU02B0.last.html#idU02B0U02BC"],
@@ -4912,6 +4912,7 @@
   ["char.7997 U+1F3D &#x1F3D; GREEK-CAPITAL-LETTER-IOTA-WITH-DASIA-AND-OXIA","dirTchInf/dirUcd/McshUcdU1F00.last.html#idU1F00U1F3D"],
   ["char.7998 U+1F3E &#x1F3E; GREEK-CAPITAL-LETTER-IOTA-WITH-PSILI-AND-PERISPOMENI","dirTchInf/dirUcd/McshUcdU1F00.last.html#idU1F00U1F3E"],
   ["char.7999 U+1F3F &#x1F3F; GREEK-CAPITAL-LETTER-IOTA-WITH-DASIA-AND-PERISPOMENI","dirTchInf/dirUcd/McshUcdU1F00.last.html#idU1F00U1F3F"],
+  ["char.7_55 U+0037 DIGIT-SEVEN","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0037"],
   ["char.8 U+0008 control.BACKSPACE","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0008"],
   ["char.80 U+0050 &#x0050; LATIN-CAPITAL-LETTER-P","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0050"],
   ["char.800 U+0320 &#x0320; COMBINING-MINUS-SIGN-BELOW","dirTchInf/dirUcd/McshUcdU0300.last.html#idU0300U0320"],
@@ -6539,6 +6540,7 @@
   ["char.8997 U+2325 &#x2325; OPTION-KEY","dirTchInf/dirUcd/McshUcdU2300.last.html#idU2300U2325"],
   ["char.8998 U+2326 &#x2326; ERASE-TO-THE-RIGHT","dirTchInf/dirUcd/McshUcdU2300.last.html#idU2300U2326"],
   ["char.8999 U+2327 &#x2327; X-IN-A-RECTANGLE-BOX","dirTchInf/dirUcd/McshUcdU2300.last.html#idU2300U2327"],
+  ["char.8_56 U+0038 DIGIT-EIGHT","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0038"],
   ["char.9 U+0009 control.CHARACTER TABULATION","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0009"],
   ["char.90 U+005A &#x005A; LATIN-CAPITAL-LETTER-Z","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U005A"],
   ["char.900 U+0384 &#x0384; GREEK-TONOS","dirTchInf/dirUcd/McshUcdU0370.last.html#idU0370U0384"],
@@ -8938,5 +8940,6 @@
   ["char.9996 U+270C &#x270C; VICTORY-HAND","dirTchInf/dirUcd/McshUcdU2700.last.html#idU2700U270C"],
   ["char.9997 U+270D &#x270D; WRITING-HAND","dirTchInf/dirUcd/McshUcdU2700.last.html#idU2700U270D"],
   ["char.9998 U+270E &#x270E; LOWER-RIGHT-PENCIL","dirTchInf/dirUcd/McshUcdU2700.last.html#idU2700U270E"],
-  ["char.9999 U+270F &#x270F; PENCIL","dirTchInf/dirUcd/McshUcdU2700.last.html#idU2700U270F"]
+  ["char.9999 U+270F &#x270F; PENCIL","dirTchInf/dirUcd/McshUcdU2700.last.html#idU2700U270F"],
+  ["char.9_57 U+0039 DIGIT-NINE","dirTchInf/dirUcd/McshUcdU0000.last.html#idU0000U0039"]
 ]
