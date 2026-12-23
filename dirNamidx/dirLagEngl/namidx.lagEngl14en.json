@@ -1,5 +1,5 @@
 [
-  [";lagEngl14en","N|n",2559,"2026-12-22"],
+  [";lagEngl14en","N|n",2558,"2026-12-23"],
   ["N-11@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrN_11"],
   ["N-Quads-Rdfzlago!⇒N_Quads_Rdfzlago","dirTchInf/McshTchInf000039.last.html#idLKnlg014Nqds"],
   ["N-Triple-Rdfzlago!⇒N_Triple_Rdfzlago","dirTchInf/McshTchInf000039.last.html#idLKnlg014Ntrpl"],
@@ -788,7 +788,6 @@
   ["nameTurk!⇒Turkname","dirLag/McshLag000030.last.html#idLTurkname"],
   ["nameUnique!⇒nameId","dirLag/McshLag000007.last.html#idLHnmdname003"],
   ["nameVerb!⇒Hmdlverb","dirLag/McshLag000007.last.html#idLHnmdverb"],
-  ["nameWord!⇒Hmdlterm","dirLag/McshLag000007.last.html#idLHnmdnameTrm"],
   ["nameZhon!⇒Zhonname","dirLag/McshLag000018.last.html#idLZhonname"],
   ["name_notation.time_{}!⇒McsnotnTime","dirCor/McshCor000006.last.html#idTimenmga"],
   ["name_notation.{time}!⇒McsnotnTime","dirCor/McshCor000006.last.html#idTimenmga"],
@@ -2221,7 +2220,7 @@
   ["nounOrdnRltnEngl:generic","dirLag/McshLag000011.last.html#idLEnglondombrOrdRlngntr"],
   ["nounReference!⇒Hmdlpron","dirLag/McshLag000007.last.html#idLHnmdpron"],
   ["nounRltnNoEspo","dirLag/McshLag000012.last.html#idLEspoondoAttNo"],
-  ["nounRltnNoEspo'32_last_inherited","dirLag/McshLag000012.last.html#idLEspoondoAttNo"],
+  ["nounRltnNoEspo'26_last_inherited","dirLag/McshLag000012.last.html#idLEspoondoAttNo"],
   ["nounSlv0!⇒Slv0noun","dirLag/McshLag000038.last.html#idLSlv0noun"],
   ["nounSms!⇒Hmdlsmargu","dirLag/McshLag000007.last.html#idLHnmdsmsondo"],
   ["nounSngu!⇒Snguargu","dirLag/McshLag000010.last.html#idL0014ondo"],
