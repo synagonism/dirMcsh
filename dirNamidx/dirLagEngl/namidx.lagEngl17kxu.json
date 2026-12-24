@@ -1,5 +1,5 @@
 [
-  [";lagEngl17kxu","Q|q",418,"2026-12-23"],
+  [";lagEngl17kxu","Q|q",418,"2026-12-24"],
   ["QA!=question-answering-system!⇒techQa","dirTchInf/McshTchInf000036.last.html#idTchNlp008"],
   ["QAPage@schema.org","dirStn/McshStn000023.last.html#idScmoQAPage"],
   ["QAR!=Qatar-Riyal-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
@@ -377,9 +377,9 @@
   ["quest@schema.org","dirStn/McshStn000023.last.html#idScmoquest"],
   ["question","dirLag/McshLag000018.last.html#idLZhonverbauxNe"],
   ["question!⇒HmdlsentAsk","dirLag/McshLag000007.last.html#idLHnmdsntcQtn"],
-  ["question-Semuargu!⇒AskArgoCnpt","dirLag/McshLag000007.last.html#idLHnmdsmsondoRfrcIrgv"],
   ["question-answering-system!⇒techQa","dirTchInf/McshTchInf000036.last.html#idTchNlp008"],
   ["question-mark!⇒question_mark","dirLag/McshLag000018.last.html#idLZhonuntNameN65311"],
+  ["question-semu-argu!⇒AskArgoCnpt","dirLag/McshLag000007.last.html#idLHnmdsmsondoRfrcIrgv"],
   ["question-word-HmdlsentAsk","dirLag/McshLag000007.last.html#idLHnmdsntcQtnQnwd"],
   ["question@schema.org","dirStn/McshStn000023.last.html#idScmoquestion"],
   ["questionNo!⇒HmdlsentAskNo","dirLag/McshLag000007.last.html#idLHnmdsntcQtnN"],
