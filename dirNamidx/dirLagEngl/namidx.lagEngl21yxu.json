@@ -1,5 +1,5 @@
 [
-  [";lagEngl21yxu","U|u",7836,"2026-12-24"],
+  [";lagEngl21yxu","U|u",7836,"2026-12-25"],
   ["U+0000..U+007F|0..127-Basic-Latin!⇒Ucbk000000_000127","dirTchInf/dirUcd/McshUcdU0000.last.html#idOverview"],
   ["U+0080..U+00FF|128..255|..&#x00FF;-Latin-1-Supplement!⇒Ucbk000128_000255","dirTchInf/dirUcd/McshUcdU0080.last.html#idOverview"],
   ["U+0100..U+017F|256..383|&#x0100;..&#x017F;-Latin-Extended-A!⇒Ucbk000256_000383","dirTchInf/dirUcd/McshUcdU0100.last.html#idOverview"],
@@ -7584,7 +7584,7 @@
   ["unit-of-length!⇒UomDistance","dirCor/McshCor000007.last.html#idSpc1Uom"],
   ["unit-of-measure!⇒UOM","dirCor/McshCor000009.last.html#idGnrcmsrguom"],
   ["unit-of-measurement!⇒UOM","dirCor/McshCor000009.last.html#idGnrcmsrguom"],
-  ["unit-of-measurement--Hmdlsmagatt","dirLag/McshLag000007.last.html#idLHnmdsmsondosmatUom"],
+  ["unit-of-measurement--Hmdlsmarguatt","dirLag/McshLag000007.last.html#idLHnmdsmsondosmatUom"],
   ["unit-of-measurement-of-distance!⇒UomDistance","dirCor/McshCor000007.last.html#idSpc1Uom"],
   ["unit-of-whole!⇒partUnit","dirCor/McshCor000008.last.html#idWhlprtUnit"],
   ["unit-structure--of-Spchlago!⇒Spchunitsrtr","dirLag/McshLag000009.last.html#idL0017utsr"],
