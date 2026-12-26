@@ -1,5 +1,5 @@
 [
-  [";lagEngl04di","D|d",8380,"2026-12-25"],
+  [";lagEngl04di","D|d",8380,"2026-12-26"],
   ["D-app!⇒Agntdapp","dirTchInf/McshTchInf000015.last.html#idDapp"],
   ["D-ledger!⇒Agntchain","dirTchInf/McshTchInf000015.last.html#idAlgntchn"],
   ["D-stroke-Bitcoin-network!⇒AgntBtcn","dirTchInf/McshTchInf000017.last.html#idOverview"],
@@ -5356,7 +5356,7 @@
   ["dependencies@schema.org","dirStn/McshStn000023.last.html#idScmodependencies"],
   ["dependent--blockchain-net!⇒BkcnDpdt","dirTchInf/McshTchInf000016.last.html#idDbcDpt"],
   ["dependent-clause!⇒subordinate_clause","dirLag/McshLag000007.last.html#idLHnmdsntcPtscIs"],
-  ["dependent-term!⇒Hmdlwordname","dirLag/McshLag000007.last.html#idLHnmdnameTrm001"],
+  ["dependent-term!⇒Hmdlwordterm","dirLag/McshLag000007.last.html#idLHnmdnameTrm001"],
   ["dependentNo-sentence","dirLag/McshLag000007.last.html#idLHnmdsntcPtscIsN"],
   ["dependent_variable//Mathfn","dirEdu/McshEdu000005.last.html#idSMathfnopvr"],
   ["depiction@foaf","dirTchInf/McshTchInf000039.last.html#idFoafdepiction"],

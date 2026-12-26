@@ -1,5 +1,5 @@
 [
-  [";lagEngl15ou","O|o",5201,"2026-12-24"],
+  [";lagEngl15ou","O|o",5201,"2026-12-26"],
   ["O8-Oxygen-ChmcElry!⇒ChmcElrO8","dirNtr/McshNtr000007.last.html#idChmElrOxygen"],
   ["OBO--ontology-language","dirTchInf/McshTchInf000039.last.html#idLKnlg010Obol"],
   ["OBOR!=one-belt-one-road!⇒Chnabri","dirStn/McshStn000031.last.html#idChnaEconatt033"],
@@ -4538,7 +4538,7 @@
   ["one-thousand-one","dirCor/McshCor000010.last.html#idQntNbr1001"],
   ["one-thousandth-first","dirCor/McshCor000011.last.html#idSys001ordr1000st"],
   ["one-word--conjunction!⇒HmdlconjWordOne","dirLag/McshLag000007.last.html#idLHnmdConjWrdone"],
-  ["one-word-name!⇒termOne","dirLag/McshLag000007.last.html#idLHnmdname005"],
+  ["one-word-term!⇒termOne","dirLag/McshLag000007.last.html#idLHnmdname005"],
   ["one-year-or-more@Sna8","dirStn/dirHitp/HitpStnStd000.last.html#idIndex-one-year-or-more"],
   ["one.definiteNo!⇒quantoDefiNoOne","dirCor/McshCor000010.last.html#idQntDftN1"],
   ["one.lagoArab!=واحد","dirLag/McshLag000036.last.html#idLArabsentBcexone"],
