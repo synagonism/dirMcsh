@@ -427,7 +427,7 @@
     </h3>
   <p id="idLHnmdipt1att002dsn">description::
     <br>× Mcsh-creation: {2026-12-08}
-    <br>1) the-mind-view is-transformed in a-sequence of directed-relations and directed-doings and are-writen as semu-sentences.
+    <br>1) the-mind-view is-transformed in a-sequence of sequenced-relations and sequenced-doings and are-written as semu-sentences.
     <a class="clsHide" href="#idLHnmdipt1att002dsn"></a></p>
   <p id="idLHnmdipt1att002nam">name::
     <br>* McshEngl.Hmdlmdview'12_mapping_method,
@@ -900,7 +900,7 @@
   <p id="idLHnmdsmsrltndsn">description::
     <br>× Mcsh-creation: {2026-07-06}
     <br>· <span class="clsColorRed">semu-relation</span> is any relation among semu-nodes.
-    <br>· it denotes mind-relations of mind-concepts, AND new relations such between semu-verbs and its <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmsvbat">arguments</a>, or between semu-sentences.
+    <br>· it encodes mind-relations of mind-concepts, AND denotes new relations such between semu-verbs and its <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmsvbat">arguments</a>, or between semu-sentences.
     <a class="clsHide" href="#idLHnmdsmsrltndsn"></a></p>
   <p id="idLHnmdsmsrltnnam">name::
     <br>* McshEngl.Hmdlsmnode'03_relation!⇒Hmdlsmrltn,
@@ -1832,6 +1832,8 @@
     <br>· one semu-concept\a\ can-have many values for its <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmscptatt">semu-concept-attributes</a>.
     <br>· thus, we have many semu-concepts\b\ that denote differentiations of this\a\ semu-concept.
     <br>· all these\b\ other semu-concepts are its\a\ <span class="clsColorRed">members</span>.
+    <br>· a-member of a-semu-concept is an-individual-semu-concept: it has ONE <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmscptattIdvl">individual value</a> for EACH member-attribute of the-language (no-value is also a-value, eg an-infinitive has no person). {2026-12-26}
+    <br>· individual is the-semu-concept, not the-entity it denotes: an-individual-semu-concept can denote a-generic-entity. {2026-12-26}
     <a class="clsHide" href="#idLHnmdsmscptmbrdsn"></a></p>
   <p id="idLHnmdsmscptmbrnam">name::
     <br>* McshEngl.Hmdlsmcnpt'25_member!⇒Hmdlsmcptmbr,
@@ -2332,6 +2334,7 @@
     <br>× Mcsh-creation: {2026-10-04}
     <br>· an-argument-concept\a\ is a-set of semu-view--concepts, its <span class="clsColorRed">members</span>.
     <br>· a-member is-created by giving values to its\a\ <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmscptatt">semu-concept-attributes</a>.
+    <br>· a-member of a-semu-argu is <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmscptmbr">an-individual-semu-concept</a>: it has ONE <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmscptattIdvl">individual value</a> for EACH member-attribute of semu-argu in the-language. {2026-12-26}
     <a class="clsHide" href="#idLHnmdsmsondombrdsn"></a></p>
   <p id="idLHnmdsmsondombrnam">name::
     <br>* McshEngl.Hmdlsmargu'25_member!⇒Hmdlsmagmb,
@@ -2368,7 +2371,6 @@
     <br>* specialNo-Hmdlsmagmb,
     <br>* main-Hmdlsmagmb,
     <br>* atom-Hmdlsmagmb,
-    <br>* atomNo-Hmdlsmagmb,
     <a class="clsHide" href="#idLHnmdsmsondombrsptr"></a></p>
   </section>
 
@@ -2520,14 +2522,17 @@
   </section>
 
   <section id="idLHnmdsmsondombrAtomN">
-  <h6 id="idLHnmdsmsondombrAtomNH6">Hmdlsmagmb.individualNo
+  <h6 id="idLHnmdsmsondombrAtomNH6">group of Hmdlsmagmb
     </h6>
   <p id="idLHnmdsmsondombrAtomNdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· atomicNo-semu-argu-member is a-semu-argu-member with generic semu-concept-attributes.
+    <br>· <span class="clsColorRed">group of semu-argu-members</span> is a-set of <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmsondombr">members</a> of ONE semu-argu that have the-same <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmscptattIdvl">individual value</a> in one or more member-attributes, eg the-singular-members of a-semu-argu (with any definiteness). {2026-12-26}
+    <br>· it is not a-member, because its members can-have ANY value in the-other member-attributes. {2026-12-26}
     <a class="clsHide" href="#idLHnmdsmsondombrAtomNdsn"></a></p>
   <p id="idLHnmdsmsondombrAtomNnam">name::
-    <br>* McshEngl.HmdlsmagmbAtmcNo,
+    <br>* McshEngl.Hmdlsmagmb'group!⇒HmdlsmagmbAtmcNo,
+    <br>* McshEngl.HmdlsmagmbAtmcNo!=Hmdlsmagmb'group,
+    <br>* McshEngl.group-of-semu-argu-members!⇒HmdlsmagmbAtmcNo,
     <br>* McshEngl.Hmdl-non-atomic-semu-argu-member!⇒HmdlsmagmbAtmcNo,
     <br>* McshEngl.semu_argu_mebrAtmcNo!⇒HmdlsmagmbAtmcNo,
     <br>* McshEngl.HnmdsmagmbAtmcNo!⇒HmdlsmagmbAtmcNo,
@@ -2596,7 +2601,7 @@
     <br>===
     <br>* Hmdlsmargu.Englsmargu!@McshLag000011.last.html#idLEnglsmsondo,
     <br>* Hmdlsmargu.Esposmargu!@McshLag000012.last.html#idLEsposmsondo,
-    <br>* Greek--semu-argu,
+    <br>* Hmdlsmargu.Ellnsmargu!@McshLag000020.last.html#idLEllnsmsondo,
     <br>* Hmdlsmargu.Sngusmargu!@McshLag000010.last.html#idL0014smsondo,
     <br>* Hmdlsmargu.Zhonsmargu!@McshLag000018.last.html#idLZhonsmsnun,
     <a class="clsHide" href="#idLHnmdsmsondosptr"></a></p>
@@ -3294,12 +3299,12 @@
     </h4>
   <p id="idLHnmdsmsvrbdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· <span class="clsColorRed">semu-verb</span> is a-semu-concept that denotes <a class="clsPreview" href="../dirCor/McshCor000003.last.html#idEntBodyNSqcd">a-DIRECTED--doing-or-relation</a> which together with its arguments create THE-MAIN-NODES of the-structures of semu-views. {2024-07-02}.
+    <br>· <span class="clsColorRed">semu-verb</span> is a-semu-concept that denotes <a class="clsPreview" href="../dirCor/McshCor000003.last.html#idEntBodyNSqcd">a-SEQUENCED--doing-or-relation</a> which together with its arguments create THE-MAIN-NODES of the-structures of semu-views. {2024-07-02}.
     <br>
     <br>· <span class="clsColorRed">semu-verb-of-human-mind-language</span> is a-SET of senso-semu-concepts that denote ONE <a class="clsPreview" href="../dirCor/McshCor000003.last.html#idEntBodyNSqcd">SEQUENCED--DOING-OR-RELATION-(bodyNo)</a> of a-MAIN-ENTITY|ARGUMENT that is-related, optionally, with one or two TARGET-ENTITIES, plus other entities.
     <br>Chinese-verbs do-not denote time by themselves. {2023-07-03}.
     <br>
-    <br>· <span class="clsColorRed">semu-verb-of-human-mind-language</span> is a-SET of senso-semu-concepts that denote <a class="clsPreview" href="../dirCor/McshCor000003.last.html#idEntBodyNSqcd">a-DIRECTED--DOING-OR-RELATION-(bodyNo)</a> in time (describes and the-time it happens) of a-MAIN-ENTITY that is-related, optionally, with one or two TARGET-ENTITIES, plus other entities.
+    <br>· <span class="clsColorRed">semu-verb-of-human-mind-language</span> is a-SET of senso-semu-concepts that denote <a class="clsPreview" href="../dirCor/McshCor000003.last.html#idEntBodyNSqcd">a-SEQUENCED--DOING-OR-RELATION-(bodyNo)</a> in time (describes and the-time it happens) of a-MAIN-ENTITY that is-related, optionally, with one or two TARGET-ENTITIES, plus other entities.
     <br>· the-main-entity and the-target-entities are language dependent.
     <a class="clsHide" href="#idLHnmdsmsvrbdsn"></a></p>
   <p id="idLHnmdsmsvrbnam">name::
@@ -4863,6 +4868,7 @@
     <br>× Mcsh-creation: {2026-10-04}
     <br>· a-semu-verb\a\ is a-set of semu-concepts, its <span class="clsColorRed">members</span>.
     <br>· each member is-created by giving values on its\a\ <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmsvrbatt">semu-concept-attributes</a>.
+    <br>· a-member of a-semu-verb is <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmscptmbr">an-individual-semu-concept</a>: it has ONE <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmscptattIdvl">individual value</a> for EACH member-attribute of semu-verb in the-language. {2026-12-26}
     <a class="clsHide" href="#idLHnmdsmsvrbmbrdsn"></a></p>
   <p id="idLHnmdsmsvrbmbrnam">name::
     <br>* McshEngl.Hmdlsmverb'11_member!⇒Hmdlsmvbmb,
@@ -15381,6 +15387,7 @@
     <br>===
     <br>* Hmdlsmverb.Zhonsmverb!@McshLag000018.last.html#idLZhonsmsvrb,
     <br>* Hmdlsmverb.Esposmverb!@McshLag000012.last.html#idLEsposmsvrb,
+    <br>* Hmdlsmverb.Ellnsmverb!@McshLag000020.last.html#idLEllnsmsvrb,
     <br>* Hmdlsmverb.Sngusmverb!@McshLag000010.last.html#idL0014smsvrb,
     <br>* Hmdlsmverb.Englsmverb!@McshLag000011.last.html#idLEnglsmsvrb,
     <a class="clsHide" href="#idLHnmdsmsvrbsptr"></a></p>
@@ -15549,11 +15556,7 @@
   <p id="idLHnmdsmscnjdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
     <br>× Hmdlsmsntx: Hmdlsmcnpt1 Hmdlsmconj Hmdlsmcnpt2
-    <br>· <span class="clsColorRed">semu-conjunction</span> is a-semu-concept that denotes a-semu-relation timelessly: a-relation that encodes a-mind-view-relation, or a-relation that exists only in the-semu-view, to structure it. {2026-12-24}
-    <br>
-    <br>· <span class="clsColorRed">semu-conjunction</span> is a-semu-concept that denotes a-semu-relation which together with its arguments create SUB-NODES in the-structures of semu-views. {2026-07-06} {2024-07-02}.
-    <br>
-    <br>· <span class="clsColorRed">semu-conjunction</span> is a-semu-concept that denotes a-sequenced-relation timelessly.
+    <br>· <span class="clsColorRed">semu-conjunction</span> is a-semu-concept that denotes a-SEQUENCED--semu-relation timelessly, which together with its arguments creates SUB-NODES of a-semu-view: a-relation that encodes a-mind-view-relation, or a-relation that exists only in the-semu-view, to structure it. {2026-12-26}
     <a class="clsHide" href="#idLHnmdsmscnjdsn"></a></p>
   <p id="idLHnmdsmscnjam">name::
     <br>* McshEngl.Hmdlsmcnpt.conjunction!⇒Hmdlsmconj,
@@ -15682,6 +15685,7 @@
     <br>===
     <br>* Hmdlsmconj.Zhonsmconj!@McshLag000018.last.html#idLZhonsmscnj,
     <br>* Hmdlsmconj.Esposmconj!@McshLag000012.last.html#idLEsposmscnj,
+    <br>* Hmdlsmconj.Ellnsmconj!@McshLag000020.last.html#idLEllnsmscnj,
     <br>* Hmdlsmconj.Sngusmconj!@McshLag000010.last.html#idL0014smscnj,
     <br>===
     <br>* Hmdlsmconj.Hmdlsmencdconj!@McshLag000007.last.html#idLHnmdsmscnjEnc,
@@ -22383,7 +22387,7 @@
     </h3>
   <p id="idLHnmdverbdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· <span class="clsColorRed">verb-of-human-mind-language</span> is <a class="clsPreview" href="../dirCor/McshCor000008.last.html#idWhl001Set">a-set</a> of <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdnameTrm">TERMS</a> that denote ONE <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmsvrb">semu-verb</a> (a-directed doing-or-relation in time).
+    <br>· <span class="clsColorRed">verb-of-human-mind-language</span> is <a class="clsPreview" href="../dirCor/McshCor000008.last.html#idWhl001Set">a-set</a> of <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdnameTrm">TERMS</a> that denote ONE <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmsvrb">semu-verb</a> (a-sequenced doing-or-relation in time).
     <a class="clsHide" href="#idLHnmdverbdsn"></a></p>
   <p id="idLHnmdverbnam">name::
     <br>* McshEngl.Hmdlname.verb!⇒Hmdlverb,
@@ -25101,7 +25105,7 @@
     </h3>
   <p id="idLHnmdconjdsn">description::
     <br>× Mcsh-creation: {2026-10-04}
-    <br>· <span class="clsColorRed">conjunction-of-human-mind-language</span> is a-Hmdl-term that denotes a-semu-conjunction (a-directed-timeless-relation).
+    <br>· <span class="clsColorRed">conjunction-of-human-mind-language</span> is a-Hmdl-term that denotes a-semu-conjunction (a-sequenced-timeless-relation).
     <br>===
     <br>"Conjunctions are **words (or affixes) that connect units of language**—words, phrases, clauses, or sentences. Every known human language has some way to express conjunction-like relationships, but **how they do it varies widely**.
     <br>Below is a **cross-linguistic overview** of conjunctions and how different languages handle them.

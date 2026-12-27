@@ -1,5 +1,5 @@
 [
-  [";lagEngl07ji","G|g",1925,"2026-12-25"],
+  [";lagEngl07ji","G|g",1926,"2026-12-27"],
   ["G!=1000^3!=Giga!=billion","dirCor/McshCor000010.last.html#idQntNbrK31"],
   ["G20@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrG20"],
   ["GAEC@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrGAEC"],
@@ -1776,6 +1776,7 @@
   ["group'food!⇒foodGroup","dirHlth/McshHlth000013.last.html#idFoodHmn224"],
   ["group'generic_specific_tree","dirStn/McshStn000005.last.html#idGrpOgm001gstr"],
   ["group-of-organisms!⇒groupOgsm","dirStn/McshStn000005.last.html#idOverview"],
+  ["group-of-semu-argu-members!⇒HmdlsmagmbAtmcNo","dirLag/McshLag000007.last.html#idLHnmdsmsondombrAtomN"],
   ["group-psychotherapy!⇒ThrpMindGroup","dirHlth/McshHlth000016.last.html#idThrpHmn012"],
   ["group.conference!⇒conference","dirStn/McshStn000005.last.html#idGrpOgm001Kfrs"],
   ["group.party!⇒party","dirStn/McshStn000005.last.html#idGrpOgm001Prty"],
