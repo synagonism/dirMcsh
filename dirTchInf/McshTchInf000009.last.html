@@ -3486,11 +3486,11 @@
     <br>· it changes the-word of an-attribute in its generic, and with it in every specific that inherits it with the-same word; the-numbers stay.
     <br>· use: click an-attribute "NN_x of G", the-command; it asks "the new name of this attribute (here and in its specifics); old: x — NN_x of G", with the-old name to edit {2026-12-02}; it shows the-plan (the-titles old → new), then writes.
     <br>· from any specific {2026-12-02}: on an-inherited attribute it asks "rename: inherited from G'NN_x — where?":
-    <br>1. from the generic (offered ONLY when its word is the-same as the-generic's): renamed from where the-word starts, up the-chain: on "09_mapping_unit (name) of Hmdllgview" the-plan starts "from its origin 09_mapping_unit of Mapgmodelsyst" and renames Mapgmodelsyst and every specific with that word (Brainconcept, Brainwv, Hmdllgview, Alfalgview, SpchviewSpeech),
-    <br>2. this concept and its specifics: the-new word only from here down, the-same number (Hmdllgview, Alfalgview, SpchviewSpeech); the-clicked one keeps the-old word as a-name (Hmdllgview'mapping_unit), because an-attribute matches its generic's by its words: without it, 09_name of Hmdllgview would count as own.
+    <br>1. from the generic (offered ONLY when its word is the-same as the-generic's): renamed from where the-word starts, up the-chain: on "09_decoding_unit (name) of Hmdllgview" the-plan starts "from its origin 09_decoding_unit of Mapgmodelsyst" and renames Mapgmodelsyst and every specific with that word (Hmdlname, Hmdlterm, Bioinfo, science, info, BrninfInsd, Brainconcept, Brainwv, sensation, Hmdllgview, Alfalgview, SpchviewSpeech),
+    <br>2. this concept and its specifics: the-new word only from here down (Hmdllgview, Alfalgview, SpchviewSpeech), the-numbers stay; the-clicked one keeps the-old word as a-name (Hmdllgview'decoding_unit), because an-attribute matches its generic's by its words: without it, 09_name of Hmdllgview would count as own.
     <br>· a-name line the-rename makes twice (X'old!⇒M renamed where X'new!⇒M was) is written once.
     <br>· it refuses when: the-line is NOT an-attribute "x of M"; the-new word is NOT a-name (spaces between words yes, no , ! &lt; &gt; ' ").
-    <br>· a-numbered title gets the-new word with "_" for space and "-" (INH-HYPHEN): "09_mapping unit" → "09_mapping_unit".
+    <br>· a-numbered title gets the-new word with "_" for space and "-" (INH-HYPHEN): "09_decoding unit" → "09_decoding_unit".
     <br>· it renames the-clicked attribute and every attribute:
     <br>1. in a-concept whose chain has G,
     <br>2. that matches it (inherited from it),
@@ -3740,7 +3740,8 @@
     <br>· the-report has the-issues of its section (with its nested sections) and of its parts described elsewhere, and of their parts: 2 levels.
     <br>  - followed: the-link-headings of an-attribute, "23_manager of Mcswv (link)", and of a-part, "earth//sympan (link)";
     <br>  - NOT followed: LAST_INHERITED, a-specific "Mcsmgr.Mcsh (link)", a-link to a-whole file.
-    <br>· the-fix changes only the-concept, NOT its parts described elsewhere, with 3 exceptions:
+    <br>· the-fix changes only the-concept, NOT its parts described elsewhere, with 4 exceptions:
+    <br>  - a-name-line written twice in one paragraph (MvreName01) is deleted once, in the-parts too;
     <br>  - MvrwGstr02 writes the-specific in the-specific-tree:: of its generic, in any file;
     <br>  - MvrwGstr03 fixes the-inherited-attributes of the-whole file;
     <br>  - the-renumbering of its attributes is followed by its specifics, in any file.
@@ -4495,7 +4496,7 @@
     <br>* Mvrl.MvrlGstr!@McshTchInf000009.last.html#idLMcshmngrvldgMcshruleGstr,
     <br>* Mvrl.MvrlId!@McshTchInf000009.last.html#idLMcshmngrvldgMcshruleWId,
     <br>* Mvrl.MvrlFmmn!@McshTchInf000009.last.html#idLMcshmngrvldgMcshruleFmmn,
-    <br>* Mvrl.MvrlImmn!@McshTchInf000009.last.html#idLMcshmngrvldgMcshruleImmn,
+    <br>* Mvrl.MvrlHmmn!@McshTchInf000009.last.html#idLMcshmngrvldgMcshruleHmmn,
     <br>* Mvrl.misc!@McshTchInf000009.last.html#idLMcshmngrvldgMcshruleMisc,
     <br>* Mvrl.MvrlName!@McshTchInf000009.last.html#idLMcshmngrvldgMcshruleName,
     <br>* Mvrl.sect_concept!@McshTchInf000009.last.html#idLMcshmngrvldgMcshruleSect,
@@ -4778,78 +4779,80 @@
   </section>
   </section>
 
-  <section id="idLMcshmngrvldgMcshruleImmn">
-  <h6 id="idLMcshmngrvldgMcshruleImmnH6">Mvrl.informal_main_mind_name
+  <section id="idLMcshmngrvldgMcshruleHmmn">
+  <h6 id="idLMcshmngrvldgMcshruleHmmnH6">Mvrl.human_main_mind_name
     </h6>
-  <p id="idLMcshmngrvldgMcshruleImmndsn">description::
+  <p id="idLMcshmngrvldgMcshruleHmmndsn">description::
     <br>× Mcsh-creation: {2026-12-27}
-    <br>· rules of the-<a class="clsPreview" href="../dirCor/McshCor000002.last.html#idMcsattNamDzrMain004">informal--main-mind-name</a>, the-human-readable main-name of a-concept, used in sentences, references and titles.
-    <br>· it is-denoted in name:: with the-line <code>* McshEngl.I!Immn!⇒M,</code> (I the-informal name, M the-formal--main-mind-name).
-    <br>* 🔴ERROR, search_for:MvreImmn.
-    <br>* 🔶WARN, search_for:MvrwImmn.
-    <a class="clsHide" href="#idLMcshmngrvldgMcshruleImmndsn"></a></p>
-  <p id="idLMcshmngrvldgMcshruleImmnnam">name::
-    <br>* McshEngl.Mvrl.informal_main_mind_name!⇒MvrlImmn,
-    <br>* McshEngl.MvrlImmn!=Mvrl.informal_main_mind_name,
-    <br>* McshEngl.Immn--Mcsh--validation-rule!⇒MvrlImmn,
-    <br>* McshEngl.Mvrl.Immn!⇒MvrlImmn,
-    <br>* McshEngl.MvrlImmn'19_last_inherited,
-    <a class="clsHide" href="#idLMcshmngrvldgMcshruleImmnnam"></a></p>
+    <br>· rules of the-<a class="clsPreview" href="../dirCor/McshCor000002.last.html#idMcsattNamDzrMain004">human--main-mind-name</a>, the-human-readable main-name of a-concept, used in sentences, references and titles.
+    <br>· it is-denoted in name:: with the-line <code>* McshEngl.I!Hmmn!⇒M,</code> (I the-human name, M the-formal--main-mind-name).
+    <br>* 🔴ERROR, search_for:MvreHmmn.
+    <br>* 🔶WARN, search_for:MvrwHmmn.
+    <a class="clsHide" href="#idLMcshmngrvldgMcshruleHmmndsn"></a></p>
+  <p id="idLMcshmngrvldgMcshruleHmmnnam">name::
+    <br>* McshEngl.Mvrl.human_main_mind_name!⇒MvrlHmmn,
+    <br>* McshEngl.MvrlHmmn!=Mvrl.human_main_mind_name,
+    <br>* McshEngl.MvrlImmn!⇒MvrlHmmn,
+    <br>* McshEngl.Mvrl.informal_main_mind_name!⇒MvrlHmmn,
+    <br>* McshEngl.Hmmn--Mcsh--validation-rule!⇒MvrlHmmn,
+    <br>* McshEngl.Mvrl.Hmmn!⇒MvrlHmmn,
+    <br>* McshEngl.MvrlHmmn'19_last_inherited,
+    <a class="clsHide" href="#idLMcshmngrvldgMcshruleHmmnnam"></a></p>
 
-  <section id="idLMcshmngrvldgMcshruleImmn01e">
-  <h7 id="idLMcshmngrvldgMcshruleImmn01eH7">MvrlImmn.MvreImmn01_char
+  <section id="idLMcshmngrvldgMcshruleHmmn01e">
+  <h7 id="idLMcshmngrvldgMcshruleHmmn01eH7">MvrlHmmn.MvreHmmn01_char
     </h7>
-  <p id="idLMcshmngrvldgMcshruleImmn01edsn">description::
+  <p id="idLMcshmngrvldgMcshruleHmmn01edsn">description::
     <br>× Mcsh-creation: {2026-12-27}
     <br>· 🔴ERROR
-    <br>· the-informal-name line is written <code>* McshEngl.I!Immn!⇒M,</code>
-    <br>· the-informal-name I has only words (letters, digits) joined with '-': no formal separators (' . : ; / _) and no space.
-    <br>· example: <code>* McshEngl.Engl-semu-conj!Immn!⇒Englsmconj,</code> is correct; <code>Engl_semu_conj!Immn!⇒Englsmconj</code> is an-error.
-    <a class="clsHide" href="#idLMcshmngrvldgMcshruleImmn01edsn"></a></p>
-  <p id="idLMcshmngrvldgMcshruleImmn01enam">name::
-    <br>* McshEngl.Mvrl.MvreImmn01_char,
-    <br>* McshEngl.MvreImmn01_char,
-    <br>* McshEngl.MvrlImmn.MvreImmn01_char,
-    <a class="clsHide" href="#idLMcshmngrvldgMcshruleImmn01enam"></a></p>
+    <br>· the-human-name line is written <code>* McshEngl.I!Hmmn!⇒M,</code>
+    <br>· the-human-name I has only words (letters, digits) joined with '-': no formal separators (' . : ; / _) and no space.
+    <br>· example: <code>* McshEngl.Engl-semu-conj!Hmmn!⇒Englsmconj,</code> is correct; <code>Engl_semu_conj!Hmmn!⇒Englsmconj</code> is an-error.
+    <a class="clsHide" href="#idLMcshmngrvldgMcshruleHmmn01edsn"></a></p>
+  <p id="idLMcshmngrvldgMcshruleHmmn01enam">name::
+    <br>* McshEngl.Mvrl.MvreHmmn01_char,
+    <br>* McshEngl.MvreHmmn01_char,
+    <br>* McshEngl.MvrlHmmn.MvreHmmn01_char,
+    <a class="clsHide" href="#idLMcshmngrvldgMcshruleHmmn01enam"></a></p>
   </section>
 
-  <section id="idLMcshmngrvldgMcshruleImmn02w">
-  <h7 id="idLMcshmngrvldgMcshruleImmn02wH7">MvrlImmn.MvrwImmn02_line
+  <section id="idLMcshmngrvldgMcshruleHmmn02w">
+  <h7 id="idLMcshmngrvldgMcshruleHmmn02wH7">MvrlHmmn.MvrwHmmn02_line
     </h7>
-  <p id="idLMcshmngrvldgMcshruleImmn02wdsn">description::
+  <p id="idLMcshmngrvldgMcshruleHmmn02wdsn">description::
     <br>× Mcsh-creation: {2026-12-27}
     <br>· 🔶WARN
-    <br>· a-concept has at most ONE informal-name line, and it points to the-formal--main-mind-name of the-concept itself.
+    <br>· a-concept has at most ONE human-name line, and it points to the-formal--main-mind-name of the-concept itself.
     <br>· the-line is:
     <br>a) the-third line of name::, right after the-second line (main-name!=descriptive-name), or after the-file line (main-name!@McshXxx) of a-file-concept,
-    <br>b) the-first line, when the-descriptive-name is the-informal one; the-second line is then main-name!=informal-name.
+    <br>b) the-first line, when the-descriptive-name is the-human one; the-second line is then main-name!=human-name.
     <br>· an-Attrbase line comes after it.
     <br>· example:
     <br><code>* McshEngl.semu-conjunction--of-Engllago!⇒Englsmconj,</code>
     <br><code>* McshEngl.Englsmconj!=semu-conjunction--of-Engllago,</code>
-    <br><code>* McshEngl.Engl-semu-conj!Immn!⇒Englsmconj,</code>
-    <a class="clsHide" href="#idLMcshmngrvldgMcshruleImmn02wdsn"></a></p>
-  <p id="idLMcshmngrvldgMcshruleImmn02wnam">name::
-    <br>* McshEngl.Mvrl.MvrwImmn02_line,
-    <br>* McshEngl.MvrwImmn02_line,
-    <br>* McshEngl.MvrlImmn.MvrwImmn02_line,
-    <a class="clsHide" href="#idLMcshmngrvldgMcshruleImmn02wnam"></a></p>
+    <br><code>* McshEngl.Engl-semu-conj!Hmmn!⇒Englsmconj,</code>
+    <a class="clsHide" href="#idLMcshmngrvldgMcshruleHmmn02wdsn"></a></p>
+  <p id="idLMcshmngrvldgMcshruleHmmn02wnam">name::
+    <br>* McshEngl.Mvrl.MvrwHmmn02_line,
+    <br>* McshEngl.MvrwHmmn02_line,
+    <br>* McshEngl.MvrlHmmn.MvrwHmmn02_line,
+    <a class="clsHide" href="#idLMcshmngrvldgMcshruleHmmn02wnam"></a></p>
   </section>
 
-  <section id="idLMcshmngrvldgMcshruleImmn03w">
-  <h7 id="idLMcshmngrvldgMcshruleImmn03wH7">MvrlImmn.MvrwImmn03_unique
+  <section id="idLMcshmngrvldgMcshruleHmmn03w">
+  <h7 id="idLMcshmngrvldgMcshruleHmmn03wH7">MvrlHmmn.MvrwHmmn03_unique
     </h7>
-  <p id="idLMcshmngrvldgMcshruleImmn03wdsn">description::
+  <p id="idLMcshmngrvldgMcshruleHmmn03wdsn">description::
     <br>× Mcsh-creation: {2026-12-27}
     <br>· 🔶WARN
-    <br>· an-informal-name is unique in the-worldview: only ONE concept has it in an-informal-name line.
+    <br>· an-human-name is unique in the-worldview: only ONE concept has it in an-human-name line.
     <br>· the-warning lists every concept that has it.
-    <a class="clsHide" href="#idLMcshmngrvldgMcshruleImmn03wdsn"></a></p>
-  <p id="idLMcshmngrvldgMcshruleImmn03wnam">name::
-    <br>* McshEngl.Mvrl.MvrwImmn03_unique,
-    <br>* McshEngl.MvrwImmn03_unique,
-    <br>* McshEngl.MvrlImmn.MvrwImmn03_unique,
-    <a class="clsHide" href="#idLMcshmngrvldgMcshruleImmn03wnam"></a></p>
+    <a class="clsHide" href="#idLMcshmngrvldgMcshruleHmmn03wdsn"></a></p>
+  <p id="idLMcshmngrvldgMcshruleHmmn03wnam">name::
+    <br>* McshEngl.Mvrl.MvrwHmmn03_unique,
+    <br>* McshEngl.MvrwHmmn03_unique,
+    <br>* McshEngl.MvrlHmmn.MvrwHmmn03_unique,
+    <a class="clsHide" href="#idLMcshmngrvldgMcshruleHmmn03wnam"></a></p>
   </section>
   </section>
 
