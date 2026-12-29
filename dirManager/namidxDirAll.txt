@@ -17,3 +17,4 @@ dirTchInf/dirHitp/
 dirTchInf/dirUcd/
 dirTchPrgm/
 dirWrdidx/
+dirWrdidx/dirLagElln/
