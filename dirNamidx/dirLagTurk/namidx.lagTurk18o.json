@@ -1,5 +1,5 @@
 [
-  [";lagTurk18o","O|o",40,"2026-12-29"],
+  [";lagTurk18o","O|o",40,"2026-12-30"],
   ["o!=he-she-it-absolute","dirLag/McshLag000030.last.html#idLTurkpronPrsn"],
   ["o!=that!⇒pronTurkHumanNo","dirLag/McshLag000030.last.html#idLTurkpronHmnN"],
   ["o!⇒HumnNoDeictic","dirCor/McshCor000003.last.html#idEntHmnNRfrcDctc"],
@@ -10,8 +10,8 @@
   ["olacak!~verbTurk!⇒RltnPossessorThenPosserssum","dirCor/McshCor000005.last.html#idRlnPssnofpsr"],
   ["olgunlaşmak!=to-mature","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
   ["olmak!=to-become","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
-  ["olumlu!⇒affirmative_mVTurk","dirLag/McshLag000030.last.html#idLTurkverbMbrNegaN"],
-  ["olumsuz!⇒negative_mVTurk","dirLag/McshLag000030.last.html#idLTurkverbMbrNega"],
+  ["olumlu!⇒affirmative_mVTurk","dirLag/McshLag000030.last.html#idLTurkverbGncNegaN"],
+  ["olumsuz!⇒negative_mVTurk","dirLag/McshLag000030.last.html#idLTurkverbGncNega"],
   ["oluşmak!=to-consist-of","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
   ["oluşturmak!=to-consist","dirLag/McshLag000030.last.html#idLTurkverbsptr"],
   ["on!⇒10","dirCor/McshCor000010.last.html#idQntNbr10"],

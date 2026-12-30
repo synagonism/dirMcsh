@@ -1,5 +1,5 @@
 [
-  [";lagEngl10jei","J|j",4187,"2026-12-29"],
+  [";lagEngl10jei","J|j",4188,"2026-12-30"],
   ["JCI-of-Chna_med_trsm","dirStn/McshStn000031.last.html#idChnaEconatt016mdcljci"],
   ["JEP!=Jersey-Pound-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
   ["JMD!=Jamaica-Dollar-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
@@ -253,6 +253,7 @@
   ["Jpns-semu-view!Hmmn!⇒Jpnssmview","dirStn/McshStn000048.last.html#idLJpnsipt2"],
   ["Jpns-syllable!Hmmn!⇒Jpnssylb","dirStn/McshStn000048.last.html#idLJpnssylb"],
   ["Jpns-unit-system!Hmmn!⇒Jpnsuntsys","dirStn/McshStn000048.last.html#idLJpnsutsm"],
+  ["Jpns-verb!Hmmn!⇒Jpnsverb","dirStn/McshStn000048.last.html#idLJpnsverb"],
   ["Jpns-word!Hmmn!⇒Jpnsword","dirStn/McshStn000048.last.html#idLJpnsword"],
   ["JpnsChar!=character-of-Jpnslago","dirStn/McshStn000048.last.html#idLJpnsunitChar"],
   ["JpnsChar'Unicode_codepoint!⇒JpnsChar_Unicode_codepoint","dirStn/McshStn000048.last.html#idLJpnsunitCharuccp"],
