@@ -1,5 +1,5 @@
 [
-  [";lagEngl14en","N|n",2539,"2026-12-30"],
+  [";lagEngl14en","N|n",2540,"2026-12-31"],
   ["N-11@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrN_11"],
   ["N-Quads-Rdfzlago!⇒N_Quads_Rdfzlago","dirTchInf/McshTchInf000039.last.html#idLKnlg014Nqds"],
   ["N-Triple-Rdfzlago!⇒N_Triple_Rdfzlago","dirTchInf/McshTchInf000039.last.html#idLKnlg014Ntrpl"],
@@ -607,7 +607,7 @@
   ["name-att--of-Mcs!⇒Mcsname","dirCor/McshCor000002.last.html#idMcsattNam"],
   ["name-creation!⇒Hmdlname_creating","dirLag/McshLag000007.last.html#idLHnmdsmcnptatt023att003"],
   ["name-element--of-Mcs!⇒McsnameSyno","dirCor/McshCor000002.last.html#idMcsattNamIdvl"],
-  ["name-entirety-of-Elln-word","dirLag/McshLag000020.last.html#idLEllnwrdname"],
+  ["name-entirety-of-Greek-word","dirLag/McshLag000020.last.html#idLEllnwrdname"],
   ["name-formation!⇒Hmdlname_creating","dirLag/McshLag000007.last.html#idLHnmdsmcnptatt023att003"],
   ["name-index-content-file!⇒namidxjsonLangNmbr","dirTchInf/McshTchInf000009.last.html#idLMcshwvdnixl4jf"],
   ["name-index-file","dirTchInf/McshTchInf000009.last.html#idLMcshwvdnixfile"],
@@ -1612,6 +1612,7 @@
   ["non-human--Banmlago!⇒Ogmilago","dirLag/McshLag000005.last.html#idLHumnN"],
   ["non-human--society!⇒SocoHumanNo","dirStn/McshStn000007.last.html#idSoctOgsm002"],
   ["non-human-organization!⇒OgznHmnNo","dirStn/McshStn000006.last.html#idOznOgm002"],
+  ["non-individual-semu-concept-attribute-of-Hnmdlago","dirLag/McshLag000007.last.html#idLHnmdsmcnptattIdvlN"],
   ["non-infectious-disease!⇒DissInfectiousNo","dirHlth/McshHlth000011.last.html#idDssHmn002"],
   ["non-interrogative-Turkmbverb!⇒Turkgnverb.interrogativeNo","dirLag/McshLag000030.last.html#idLTurkverbGncInteN"],
   ["non-legal-act--of-EulawSecondary!⇒EulawScdrNlact","dirStnlaw/McshStnlaw000003.last.html#idLawEus026"],
