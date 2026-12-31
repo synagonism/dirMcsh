@@ -304,8 +304,7 @@
     <br>* no grammatical-gender, like Greek,
     <br>* no units-of-measurements, like Chinese,
     <br>===
-    <br>* <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmargusmatGns">genericness</a>: generic, individual,
-    <br>* <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmargusmatDfnt">definiteness</a>: definite, indefinite,
+    <br>* <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmargusmatGns">genericness</a>: generic, individual-definite, individual-indefinite,
     <br>* <a class="clsPreview" href="../dirCor/McshCor000010.last.html#idQntSms">number</a>: singular, plural,
     <br>* <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmargusmatRln">relation</a>: relations with other semu-concepts,
     <a class="clsHide" href="#idL0014smarguattdsn"></a></p>
@@ -2448,7 +2447,7 @@
   </section>
 
   <section id="idL0014wrdcrtr">
-  <h4 id="idL0014wrdcrtrH4">WordCreator of Snguword
+  <h4 id="idL0014wrdcrtrH4">word-creator of Snguword
     </h4>
   <p id="idL0014wrdcrtrdsn">description::
     <br>× Mcsh_creation: {2025-11-08}
@@ -2467,6 +2466,16 @@
     <option>5</option>
     </select>
     <br>· start: &nbsp; &nbsp; <input id="idWCStart" type="text" size="18">
+    <br>· voice: &nbsp; &nbsp;
+    <select id="idWCSlctVoice" style="width:157px">
+    <option>francesca</option>
+    <option>alessandro</option>
+    <option>giorgio</option>
+    <option>davide</option>
+    <option>espeak</option>
+    </select>
+    <button id="idWCBtnSpeak" type="button">🗣</button>
+    <span id="idWCSpanVoice"></span>
     <br>
     <br> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<button id="idWCBtn" type="button" style="width:151px">Create Word</button>
     <br>
@@ -2619,15 +2628,17 @@
     <br>- <a href="espeakng/demo.html">eSpeak-ng demo-page with all languages</a>.
     <br>- <a href="wasm/demo.html">eSpeak-ng demo-page with 7 languages</a>.
     <br>- <a class="clsPreview" href="../dirTchInf/McshTchInf000036.last.html#idTchNlp004Espkng">local eSpeak-ng page</a>.
+    <br>- the voices francesca, alessandro, giorgio, davide (Italian) are of Kitten-TTS-2-Pico (https://huggingface.co/KittenML/kitten-tts-2-pico) and run locally. {2026-12-31}
     <br>- I used https://github.com/espeak-ng/espeak-ng to create the sinago voice.
     <br>- I used https://emscripten.org/ to compile it in WebAssembly with the-help of chatgpt.
     <a class="clsHide" href="#idL0014wrdcrtrdsn"></a></p>
   <p id="idL0014wrdcrtrnam">name::
-    <br>* McshEngl.Sinagu_word_creator,
+    <br>* McshEngl.Sinagu-word-creator,
     <br>* McshEngl.Sngu_name_mngr'word_creator,
     <br>* McshEngl.Snguword'creator,
     <br>* McshEngl.Sngu_word_creator,
     <br>* McshEngl.word_creator.sinagu,
+    <br>* McshEngl.word-creator-of-sinagu-language,
     <br>* McshEngl.Snguword'WordCreator,
     <a class="clsHide" href="#idL0014wrdcrtrnam"></a></p>
   </section>
@@ -5241,7 +5252,7 @@
     <br>
     <br>· it ends in -u: As the-world most common vowels are a,i,u. [Humn1959Sinagu.{2025-11-30}]
     <br>
-    <br>· Sngu-argu is <a class="clsPreview" href="../dirCor/McshCor000008.last.html#idWhl001Set">a-SET</a> of names that denote ONE <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmargu">semu-argu\a\ (any entity)</a>, with or without some relations of it\a\, and differ only in the-member-attributes of Sngulagu (number, definiteness, attribute-relation).
+    <br>· Sngu-argu is <a class="clsPreview" href="../dirCor/McshCor000008.last.html#idWhl001Set">a-SET</a> of names that denote ONE <a class="clsPreview" href="../dirLag/McshLag000007.last.html#idLHnmdsmargu">semu-argu\a\ (any entity)</a>, with or without some relations of it\a\, and differ only in the-member-attributes of Sngulagu (number, genericness, attribute-relation).
     <br>· how Sngulagu makes the-comparison is to be defined.
     <br>· it has no adjectives and adverbs, only nouns.
     <br>· it ends in -u.
@@ -6801,11 +6812,15 @@
       oSpan = document.getElementById('idWCSpan')
     // This comes from espeakng.js
     oSpan.innerHTML = ''
-    tts = new eSpeakNG('wasm/espeakng.worker.js',
-      function cb1() {
-        oSpan.innerHTML = ''
-      }
-    )
+    // espeak must not be asked before it is loaded
+    const oEspeakReadyP = new Promise(function(fReady) {
+      tts = new eSpeakNG('wasm/espeakng.worker.js',
+        function cb1() {
+          oSpan.innerHTML = ''
+          fReady()
+        }
+      )
+    })
     function speak() {
       if (ctx.state === 'suspended') {
         ctx.resume();
@@ -6847,6 +6862,51 @@
       )
     }
 
+    // Kitten-TTS voices, local files in dirLag/kitten
+    const
+      oSlctVoice = document.getElementById('idWCSlctVoice'),
+      oSpanVoice = document.getElementById('idWCSpanVoice')
+    let
+      oKittenWorker = null,
+      oKittenSource = null,
+      nKittenId = 0
+
+    function fSpeakWord() {
+      const nId = ++nKittenId
+      if (oKittenSource) oKittenSource.stop()
+      oKittenSource = null
+      oSpanVoice.textContent = ''
+      if (ctx.state === 'suspended') ctx.resume()
+      if (oSlctVoice.value === 'espeak') {
+        oEspeakReadyP.then(function() {
+          if (nId === nKittenId) speak()
+        })
+        return
+      }
+      oSpanVoice.textContent = 'preparing the voice...'
+      if (!oKittenWorker) {
+        oKittenWorker = new Worker('kitten/mKittenWorker.js', {type: 'module'})
+        oKittenWorker.onerror = function() {
+          oSpanVoice.textContent = 'the voice did not load'
+          oKittenWorker = null
+        }
+        oKittenWorker.onmessage = function(oEvtIn) {
+          const {nId, aSamples, sError} = oEvtIn.data
+          if (nId !== nKittenId) return // a newer word was asked
+          oSpanVoice.textContent = sError || ''
+          if (sError) return
+          const oBuffer = ctx.createBuffer(1, aSamples.length, 24000)
+          oBuffer.copyToChannel(aSamples, 0)
+          oKittenSource = ctx.createBufferSource()
+          oKittenSource.buffer = oBuffer
+          oKittenSource.connect(ctx.destination)
+          oKittenSource.start()
+        }
+      }
+      oKittenWorker.postMessage({nId, sText: oEltOut.value, sVoice: oSlctVoice.value, nSpeed: 1})
+    }
+    document.getElementById('idWCBtnSpeak').addEventListener('click', fSpeakWord)
+
     // create new words
     document.getElementById('idWCBtn').addEventListener('click', function(oEvtIn) {
       const
@@ -6859,9 +6919,12 @@
         sWord = omLagSngu.fCreateNewWord(sType, nSylb, sStart)
 
       oEltOut.value = sWord + ',  ' + sWord
-      speak()
-      tts.synthesize_ipa(sWord, function(result) {
-        document.getElementById('idWCSpan').innerHTML = result.ipa
+      fSpeakWord()
+      oEspeakReadyP.then(function() {
+        tts.set_voice('sngo')
+        tts.synthesize_ipa(sWord, function(result) {
+          document.getElementById('idWCSpan').innerHTML = result.ipa
+        })
       })
     })
 
