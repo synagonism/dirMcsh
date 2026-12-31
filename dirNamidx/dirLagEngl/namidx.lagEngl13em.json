@@ -1,5 +1,5 @@
 [
-  [";lagEngl13em","M|m",8692,"2026-12-31"],
+  [";lagEngl13em","M|m",8691,"2026-12-31"],
   ["M!=1000^2!=Mega!=million","dirCor/McshCor000010.last.html#idQntNbrK21"],
   ["MAD!=Morocco-Dirham-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
   ["MAID-(MaidSafeCoin-token)","dirTchInf/McshTchInf000016.last.html#idMAIDexvuCN"],
@@ -7099,8 +7099,7 @@
   ["member-of-semu-verb!⇒Hmdlsmmbverb","dirLag/McshLag000007.last.html#idLHnmdsmverbMbr"],
   ["member-of-socialitation","dirStn/McshStn000002.last.html#idStnOgmatt001"],
   ["member-of-verb!⇒Hmdlmbverb","dirLag/McshLag000007.last.html#idLHnmdverbMbr"],
-  ["member-semu-argu!⇒HmdlsmmbarguAtmc","dirLag/McshLag000007.last.html#idLHnmdsmarguMbr"],
-  ["member-semu-argu-member!⇒HmdlsmmbarguAtmc","dirLag/McshLag000007.last.html#idLHnmdsmarguMbr"],
+  ["member-semu-argu!⇒Hmdlsmmbargu","dirLag/McshLag000007.last.html#idLHnmdsmarguMbr"],
   ["member-semu-concept!⇒Hmdlsmmbcnpt","dirLag/McshLag000007.last.html#idLHnmdsmcnptMbr"],
   ["member-state--of-Eu!⇒Euzzmbr","dirStn/McshStn000020.last.html#idEuzzmbr"],
   ["member-state-of-Eu!⇒Euzzmbr","dirStn/McshStn000020.last.html#idEuzzmbr"],

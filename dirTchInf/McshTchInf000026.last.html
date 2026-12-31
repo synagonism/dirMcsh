@@ -21,7 +21,7 @@
   <h1 id="idOverviewH1">overview of AgntBksk
     </h1>
   <p id="idDescription">description::
-    <br>× Mcsh-creation: {2018-12-15} {2017-03-14}
+    <br>× Mcsh_creation: {2018-12-15} {2017-03-14}
     <br>Blockstack-network is A-DECENTRALIZED-NETWORK on top of a-blockchain-network for <a class="clsPreview" href="#idBkskDap">decentralized-apps</a> that let you own your data and maintain your privacy, security and freedom.
     <br>[Humn1959Sinagu.2018-12-16]
     <br>===
@@ -52,7 +52,7 @@
   <h1 id="idAttributeH1">01_attribute of AgntBksk
     </h1>
   <p id="idAttributedsn">description::
-    <br>× Mcsh-creation: {2026-12-06}
+    <br>× Mcsh_creation: {2026-12-06}
     <br>===
     <br>* AgntBksk'attributeInherited,
     <br>===
@@ -84,7 +84,7 @@
   <h1 id="idBkskpclH1">protocol of AgntBksk
     </h1>
   <p id="idBkskpcldsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <a class="clsHide" href="#idBkskpcldsn"></a></p>
   <p id="idBkskpclnam">name::
     <br>* McshEngl.protocol-of-AgntBksk!⇒Bkskproto,
@@ -99,7 +99,7 @@
   <h2 id="idBkskpclarcrH2">architecture of Bkskproto
     </h2>
   <p id="idBkskpclarcrdsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"Blockstack’s  architecture  has  three  layers  as  shown  in  Figure  1),  with  one  layer  (the blockchain layer) in the control plane and two layers (the peer network and data-storage) in the data plane.
     <br>The control plane deals with smaller volumes of data and is mostly concerned  with  bootstrapping  trust  [11]  and  defining  the  mapping  between  human-readable names and network resources.
     <br>The data plane contains information on how to  discover  data  (routes/pointers  to  data)  and  the  actual  storage  backends.
@@ -116,7 +116,7 @@
   <h3 id="idBkskclpnH3">control-plane of AgntBksk
     </h3>
   <p id="idBkskclpndsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>· the-control-plane contains <a class="clsPreview" href="#idBkskbclr">the-blockchain-layer</a>.
     <br>"The control plane deals with smaller volumes of data and is mostly concerned  with  bootstrapping  trust  [11]  and  defining  the  mapping  between  human-readable names and network resources"
     <br>[https://blockstack.org/whitepaper.pdf {2017-10-12}]
@@ -133,7 +133,7 @@
   <h3 id="idBkskdtpnH3">data-plane of AgntBksk
     </h3>
   <p id="idBkskdtpndsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>· the-data-plane contains <a class="clsPreview" href="#idBkskpnlr">the-peer-network-layer</a> and <a class="clsPreview" href="#idBkskdslr">the-data-storage-layer</a>.
     <br>"  The data plane contains information on how to  discover  data  (routes/pointers  to  data)  and  the  actual  storage  backends.   Data  is widely replicated and it doesn’t matter from what source clients read data; clients can independently verify from the control plane if they received the correct data or not."
     <br>[https://blockstack.org/whitepaper.pdf {2017-10-12}]
@@ -150,7 +150,7 @@
   <h3 id="idBkskbclrH3">blockchain-layer of AgntBksk
     </h3>
   <p id="idBkskbclrdsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"the-blockchain-layer contains the-blockchain and <a class="clsPreview" href="#idBkskvlcn">the-virtualchain</a>."
     <br>[https://blockstack.org/whitepaper.pdf {2017-10-12}]
     <a class="clsHide" href="#idBkskbclrdsn"></a></p>
@@ -167,7 +167,7 @@
   <h3 id="idBkskpnlrH3">peer-network--layer of AgntBksk
     </h3>
   <p id="idBkskpnlrdsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"Layer 2: Peer Network
     <br>Blockstack  uses  a  peer  network  for  discovery.   The  peer  network  is  part  of  the  data plane.  Our architecture separates the task of discovering resources (i.e., routes to data) from  the  actual  storage  of  data.   This  avoids  the  need  for  the  system  to  adopt  any particular storage service from the onset, and instead allows multiple storage providers to coexist, including both cloud storage and P2P systems.
     <br>The Blockstack implementation uses zone files for storing routing information, which are identical to DNS zone files in their format.  The zone files are stored in the discovery layer, implemented as a peer network by Blockstack. Users do not need to trust the discovery layer because the integrity of any data record in the discovery layer can be verified by checking the respective hash of that data record in the control plane.
@@ -186,7 +186,7 @@
   <h3 id="idBkskdslrH3">data-storage-layer of AgntBksk
     </h3>
   <p id="idBkskdslrdsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"Layer 3: Storage
     <br>The top-most layer (layer-3) is the storage layer, which hosts the actual data values and is part of the data plane.  All stored data values are signed by an owner key defined in the control plane.  By storing data values outside of the blockchain, Blockstack allows values  of arbitrary size  and allows for  a variety of storage  backends. Users do not need to trust the storage layer and can verify their integrity in the control plane. Our design benefits from the performance and reliability of the backend cloud storage systems used and offers comparable performance to traditional internet services."
     <br>[https://blockstack.org/whitepaper.pdf {2017-10-12}]
@@ -213,7 +213,7 @@
   <h1 id="idBksknodeH1">node of AgntBksk
     </h1>
   <p id="idBksknodedsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"Blockstack Core nodes form the backbone of the Blockstack network. Each node indexes the Bitcoin blockchain and maintains a full replica of all names, public keys, and storage routing information. This makes the Blockstack network particularly resilient to node failure---applications only need to talk to a single Blockstack Core node to work, and a new or recovering node can quickly reconstruct all of its missing state from its peers.
     <br>Power users are encouraged to run local Blockstack Core nodes on their laptops or home/office networks in order to have reliable access to the Blockstack network. Your local node maintains the same state as the rest of the Blockstack Core nodes, so it will keep serving names, public keys, and storage routes even if upstream nodes are unreachable or go offline."
     <br>[https://github.com/blockstack/blockstack-core#what-is-blockstack-core]
@@ -237,7 +237,7 @@
   <h1 id="idBkskBcnetH1">blockchain-network of AgntBksk
     </h1>
   <p id="idBkskBcnetdsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"the-Blockstack-network works on top of a-blockchain-network.
     <br>Blockstack started using the-Namecoin-blockchain and migrated to Bitcoin-blockchain when it discovered that it could-be under the-control on one miner.
     <br>then the-system re-architectured to be portable across blockchains."
@@ -260,7 +260,7 @@
   <h2 id="idBkskvlcnH2">virtualchain of Agntbksk
     </h2>
   <p id="idBkskvlcndsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"The blockchain layer also includes a virtualchain, which defines new operations without requiring changes to the underlying blockchain. Nodes of the underlying blockchains are  not  aware  of  this  layer.   Virtualchains  are  like  virtual  machines,  where  a  specific VM like Debian 8.7 can run on top of a specific physical machine.  Different types of virtualchains can be defined and they run on top of the specific underlying blockchain. Virtualchain operations are encoded in valid blockchain transactions as additional metadata. Blockchain nodes do see the raw transactions, but the logic to process virtualchain operations only exists at the virtualchain level.
     <br>The rules for accepting or rejecting virtualchain operations are defined in the specific virtualchain, e.g., a virtualchain which defines a single state machine implementing operations  for  a  global  naming  system.   Operations  accepted  by  rules  defined  in  our virtualchain are processed to construct a database that stores information on the global state of the naming system along with state changes at any given blockchain block."
     <br>[https://blockstack.org/whitepaper.pdf {2017-10-12}]
@@ -274,7 +274,7 @@
   <h2 id="idBkskbcmgnH2">blockchain-migration
     </h2>
   <p id="idBkskbcmgndsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"We believe that enabling the ability to migrate from one blockchain to another is important as it allows for the larger system to survive, even when the underlying blockchain is compromised."
     <br>[https://blockstack.org/whitepaper.pdf {2017-10-12}]
     <a class="clsHide" href="#idBkskbcmgndsn"></a></p>
@@ -287,7 +287,7 @@
   <h2 id="idBkskStxnetH2">Stacks-blockchain-network of Agntbksk
     </h2>
   <p id="idBkskStxnetdsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"The launch of the Stacks blockchain marks a new era for the Blockstack ecosystem:  it is custom designed for the Blockstack network with the goal of enabling developers to easily build decentralized apps that can scale. The hard fork is scheduled to occur on October 30th."
     <br>[https://blog.blockstack.org/the-launch-of-the-stacks-genesis-block/]
     <a class="clsHide" href="#idBkskStxnetdsn"></a></p>
@@ -303,7 +303,7 @@
   <h3 id="idBkskStxnetStxH3">Stacks-token
     </h3>
   <p id="idBkskStxnetStxdsn">description::
-    <br>× Mcsh-creation: {2026-10-04}
+    <br>× Mcsh_creation: {2026-10-04}
     <br>"Stacks is the name of a token developed by Blockstack Token LLC in 2017 and activated in the third quarter of 2018."
     <br>[https://docs.blockstack.org/org/token.html]
     <a class="clsHide" href="#idBkskStxnetStxdsn"></a></p>

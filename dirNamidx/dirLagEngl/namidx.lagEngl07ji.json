@@ -1,5 +1,5 @@
 [
-  [";lagEngl07ji","G|g",1942,"2026-12-31"],
+  [";lagEngl07ji","G|g",1943,"2026-12-31"],
   ["G!=1000^3!=Giga!=billion","dirCor/McshCor000010.last.html#idQntNbrK31"],
   ["G20@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrG20"],
   ["GAEC@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrGAEC"],
@@ -1094,6 +1094,7 @@
   ["gemistá!⇒foodStuffed_tomatoes","dirHlth/McshHlth000013.last.html#idFoodHmn137"],
   ["gender-Greek-word","dirLag/McshLag000020.last.html#idLEllnwrdgdr"],
   ["gender-semu-argu-attribute--of-Hnmdlago","dirLag/McshLag000007.last.html#idLHnmdsmargusmatGdr"],
+  ["gender-semu-attribute","dirLag/McshLag000007.last.html#idLHnmdsmargusmatGdr"],
   ["gender@foaf","dirTchInf/McshTchInf000039.last.html#idFoafgender"],
   ["gender@schema.org","dirStn/McshStn000023.last.html#idScmogender"],
   ["genderMany-Ellnnoun","dirLag/McshLag000020.last.html#idLEllnnounRglr4"],
