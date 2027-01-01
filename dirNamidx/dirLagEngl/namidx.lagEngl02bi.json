@@ -1,5 +1,5 @@
 [
-  [";lagEngl02bi","B|b",4967,"2026-12-31"],
+  [";lagEngl02bi","B|b",4968,"2027-01-01"],
   ["B2B@bookPpm","dirStn/dirHitp/HitpStnEcon001.last.html#idNameBusiness-to-business-systemdsn"],
   ["B5-Boron-ChmcElry!⇒ChmcElrB5","dirNtr/McshNtr000007.last.html#idChmElrBoron"],
   ["BAM!=Bosnia-and-Herzegovina-Convertible-Marka-currency","dirStn/McshStn000029.last.html#idSfrFin019Untsptr"],
@@ -215,6 +215,7 @@
   ["Bcms-semu-concept!Hmmn!⇒Bcmssmcnpt","dirLag/McshLag000034.last.html#idLBcmssmcnpt"],
   ["Bcms-semu-concept-member!⇒Bcmssmmbcnpt","dirLag/McshLag000034.last.html#idLBcmssmcnptMbr"],
   ["Bcms-semu-conj!Hmmn!⇒Bcmssmconj","dirLag/McshLag000034.last.html#idLBcmssmconj"],
+  ["Bcms-semu-conjunction!⇒Bcmssmconj","dirLag/McshLag000034.last.html#idLBcmssmconj"],
   ["Bcms-semu-generic-concept!Hmmn!⇒Bcmssmgncnpt","dirLag/McshLag000034.last.html#idLBcmssmcnptGnc"],
   ["Bcms-semu-member-concept!Hmmn!⇒Bcmssmmbcnpt","dirLag/McshLag000034.last.html#idLBcmssmcnptMbr"],
   ["Bcms-semu-verb!Hmmn!⇒Bcmssmverb","dirLag/McshLag000034.last.html#idLBcmssmverb"],

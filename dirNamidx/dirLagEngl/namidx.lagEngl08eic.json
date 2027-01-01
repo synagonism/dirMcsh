@@ -1,5 +1,5 @@
 [
-  [";lagEngl08eic","H|h",15549,"2026-12-31"],
+  [";lagEngl08eic","H|h",15551,"2027-01-01"],
   ["H1-Hydrogen-ChmcElry!⇒ChmcElrH1","dirNtr/McshNtr000007.last.html#idChmElrHydrogen"],
   ["HBS'(household-budget-survey-of-Eu)","dirStn/McshStn000020.last.html#idEuzzadmninfsyssHbt"],
   ["HBS@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrHBS"],
@@ -2500,6 +2500,7 @@
   ["Hiur-semu-concept!Hmmn!⇒Hiursmcnpt","dirLag/McshLag000037.last.html#idLHiursmcnpt"],
   ["Hiur-semu-concept-member!⇒Hiursmmbcnpt","dirLag/McshLag000037.last.html#idLHiursmcnptMbr"],
   ["Hiur-semu-conj!Hmmn!⇒Hiursmconj","dirLag/McshLag000037.last.html#idLHiursmconj"],
+  ["Hiur-semu-conjunction!⇒Hiursmconj","dirLag/McshLag000037.last.html#idLHiursmconj"],
   ["Hiur-semu-generic-concept!Hmmn!⇒Hiursmgncnpt","dirLag/McshLag000037.last.html#idLHiursmcnptGnc"],
   ["Hiur-semu-member-concept!Hmmn!⇒Hiursmmbcnpt","dirLag/McshLag000037.last.html#idLHiursmcnptMbr"],
   ["Hiur-semu-verb!Hmmn!⇒Hiursmverb","dirLag/McshLag000037.last.html#idLHiursmverb"],
@@ -3202,6 +3203,7 @@
   ["Hmdl-semu-concept-mapping-relation!⇒Hmdlsmcptmpgrln","dirLag/McshLag000007.last.html#idLHnmdsmcnptrntmcMap"],
   ["Hmdl-semu-concept-member!⇒Hmdlsmmbcnpt","dirLag/McshLag000007.last.html#idLHnmdsmcnptMbr"],
   ["Hmdl-semu-conj!Hmmn!⇒Hmdlsmconj","dirLag/McshLag000007.last.html#idLHnmdsmconj"],
+  ["Hmdl-semu-conjunction!⇒Hmdlsmconj","dirLag/McshLag000007.last.html#idLHnmdsmconj"],
   ["Hmdl-semu-generic-argu!Hmmn!⇒Hmdlsmgnargu","dirLag/McshLag000007.last.html#idLHnmdsmarguGnc"],
   ["Hmdl-semu-generic-concept!Hmmn!⇒Hmdlsmgncnpt","dirLag/McshLag000007.last.html#idLHnmdsmcnptGnc"],
   ["Hmdl-semu-generic-verb!Hmmn!⇒Hmdlsmgnverb","dirLag/McshLag000007.last.html#idLHnmdsmverbGnc"],

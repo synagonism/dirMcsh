@@ -1,5 +1,5 @@
 [
-  [";lagEngl09ai","I|i",3179,"2026-12-31"],
+  [";lagEngl09ai","I|i",3180,"2027-01-01"],
   ["I","dirLag/McshLag000007.last.html#idLHnmdprsnA2"],
   ["I!~nounEnglC1.I'1","dirLag/McshLag000024.last.html#idLEnglnounC1_252"],
   ["I!~pronEnglExophoric","dirLag/McshLag000011.last.html#idLEnglpronExfcI"],
@@ -761,6 +761,7 @@
   ["Ide0-semu-concept!Hmmn!⇒Ide0smcnpt","dirLag/McshLag000039.last.html#idLIde0smcnpt"],
   ["Ide0-semu-concept-member!⇒Ide0smmbcnpt","dirLag/McshLag000039.last.html#idLIde0smcnptMbr"],
   ["Ide0-semu-conj!Hmmn!⇒Ide0smconj","dirLag/McshLag000039.last.html#idLIde0smconj"],
+  ["Ide0-semu-conjunction!⇒Ide0smconj","dirLag/McshLag000039.last.html#idLIde0smconj"],
   ["Ide0-semu-generic-concept!Hmmn!⇒Ide0smgncnpt","dirLag/McshLag000039.last.html#idLIde0smcnptGnc"],
   ["Ide0-semu-member-concept!Hmmn!⇒Ide0smmbcnpt","dirLag/McshLag000039.last.html#idLIde0smcnptMbr"],
   ["Ide0-semu-verb!Hmmn!⇒Ide0smverb","dirLag/McshLag000039.last.html#idLIde0smverb"],

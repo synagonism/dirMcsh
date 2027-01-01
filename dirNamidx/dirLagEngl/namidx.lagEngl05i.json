@@ -1,5 +1,5 @@
 [
-  [";lagEngl05i","E|e",15661,"2026-12-31"],
+  [";lagEngl05i","E|e",15662,"2027-01-01"],
   ["E-REVs!=Extended-Range-Electric-Vehicles!⇒carReev","dirTch/McshTch000003.last.html#idMchn002Reev"],
   ["E-business@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrE_business"],
   ["E-commerce@EuvocStat","dirStn/McshStn000020.last.html#idEuoStatglsrE_commerce"],
@@ -5064,6 +5064,7 @@
   ["English-semu-argu!Hmmn!⇒Englsmargu","dirLag/McshLag000011.last.html#idLEnglsmargu"],
   ["English-semu-concept!Hmmn!⇒Englsmcnpt","dirLag/McshLag000011.last.html#idLEnglsmcnpt"],
   ["English-semu-conj!Hmmn!⇒Englsmconj","dirLag/McshLag000011.last.html#idLEnglsmconj"],
+  ["English-semu-conjunction!⇒Englsmconj","dirLag/McshLag000011.last.html#idLEnglsmconj"],
   ["English-semu-generic-argu!Hmmn!⇒Englsmgnargu","dirLag/McshLag000011.last.html#idLEnglsmarguGnc"],
   ["English-semu-generic-concept!Hmmn!⇒Englsmgncnpt","dirLag/McshLag000011.last.html#idLEnglsmcnptGnc"],
   ["English-semu-member-argu!Hmmn!⇒Englsmmbargu","dirLag/McshLag000011.last.html#idLEnglsmarguMbr"],
